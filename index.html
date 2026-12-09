@@ -48,8 +48,15 @@
 .filtros button.on{border-color:var(--pc);background:color-mix(in srgb,var(--pc) 12%,transparent)}
 .cursos{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .cursos a{font:700 14px/1 var(--body);padding:10px 14px;border-radius:12px;border:1px solid var(--line);text-decoration:none;color:var(--fg);background:var(--surface)}
-.curso{margin:24px 0 8px;scroll-margin-top:80px}
-.curso h3{margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.curso{margin:14px 0;scroll-margin-top:80px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--surface) 60%,transparent)}
+.curso>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 18px;font:800 1.08em/1.3 var(--body);min-height:48px}
+.curso>summary::-webkit-details-marker{display:none}
+.curso>summary::before{content:'▸';color:var(--pc);font-size:1.1em;transition:transform .2s}
+.curso[open]>summary::before{transform:rotate(90deg)}
+.curso>summary small{font:600 .78em/1 var(--mono);color:var(--muted);margin-left:auto}
+.curso>.mats,.curso>.vacio{padding:0 16px 16px}
+.plegar{display:flex;gap:8px;margin:0 0 6px}
+.plegar button{font:700 13.5px/1 var(--body);padding:8px 13px;min-height:38px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
 .mats{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
 .mat{position:relative;display:flex;flex-direction:column;gap:6px;padding:14px 16px 14px 18px;border-radius:16px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none;border-left:6px solid var(--c)}
 .mat.lista{box-shadow:var(--shadow)}
@@ -108,12 +115,12 @@ Sin cuentas, sin cookies y sin analítica: tus favoritas y tu progreso se guarda
 <script>
 (function () {
   'use strict';
-  var KF = 'ae-favs', KP = 'ae-progreso', KU = 'ae-ultimo', KE = 'ae-etapa';
+  var KF = 'ae-favs', KP = 'ae-progreso', KU = 'ae-ultimo', KE = 'ae-etapa', KPL = 'ae-plegados';
   function lee(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
   function guarda(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
-  var CUR = null, filtro = 'todas', etapa = null, favs = lee(KF, []), prog = lee(KP, {});
+  var CUR = null, filtro = 'todas', etapa = null, favs = lee(KF, []), prog = lee(KP, {}), plg = lee(KPL, {});
 
   /* continuar donde lo dejé */
   var u = lee(KU, null), sg = document.getElementById('sigue');
@@ -124,12 +131,14 @@ Sin cuentas, sin cookies y sin analítica: tus favoritas y tu progreso se guarda
     if (!CUR) return;
     var E = CUR.etapas.filter(function (e) { return e.id === etapa; })[0], h = '';
     h += '<div class="cursos">' + E.cursos.map(function (c) { return '<a href="#' + c.id + '">' + esc(c.nombre) + '</a>'; }).join('') + '</div>';
+    h += '<div class="plegar"><button type="button" data-p="1">▾ Desplegar todos</button><button type="button" data-p="0">▸ Plegar todos</button></div>';
     E.cursos.forEach(function (C) {
       var ms = C.materias.filter(function (m) {
         var k = C.id + '/' + m.id;
         return filtro === 'todas' || (filtro === 'lista' && m.estado === 'lista') || (filtro === 'fav' && favs.indexOf(k) >= 0) || (filtro === 'pau' && m.pau) || (filtro === 'instr' && m.instrumental);
       });
-      h += '<section class="curso" id="' + C.id + '"><h3>' + esc(C.nombre) + '</h3>';
+      var nl = C.materias.filter(function (m) { return m.estado === 'lista'; }).length, abierto = plg[C.id] !== undefined ? plg[C.id] : (nl > 0 || filtro !== 'todas');
+      h += '<details class="curso" id="' + C.id + '"' + (abierto ? ' open' : '') + '><summary>' + esc(C.nombre) + '<small>' + ms.length + ' materias' + (nl ? ' · ' + nl + ' disponible' + (nl > 1 ? 's' : '') : '') + '</small></summary>';
       if (!ms.length) h += '<p class="vacio">Ninguna materia con este filtro en este curso.</p>';
       h += '<div class="mats">' + ms.map(function (m) {
         var k = C.id + '/' + m.id, lista = m.estado === 'lista', p = lista && m.clave ? prog[m.clave] || {} : {}, hechos = Object.keys(p).filter(function (x) { return /^tema-/.test(x); }).length;
@@ -138,9 +147,11 @@ Sin cuentas, sin cookies y sin analítica: tus favoritas y tu progreso se guarda
         return '<' + tag + ' class="mat ' + (lista ? 'lista' : 'pend') + '"' + href + ' style="--c:' + m.color + '"><span class="mt"><span class="mi" aria-hidden="true">' + m.icono + '</span>' + esc(m.nombre) + '</span><span class="bd">' + bd + '</span>' +
           (lista && m.temas ? '<span class="pr" title="Tu progreso"><i style="width:' + Math.round(100 * hechos / m.temas) + '%"></i></span>' : '') +
           '<button type="button" class="fav' + (favs.indexOf(k) >= 0 ? ' on' : '') + '" data-k="' + k + '" aria-pressed="' + (favs.indexOf(k) >= 0) + '" aria-label="Marcar ' + esc(m.nombre) + ' como favorita">★</button></' + tag + '>';
-      }).join('') + '</div></section>';
+      }).join('') + '</div></details>';
     });
     var v = document.getElementById('vista'); v.innerHTML = h;
+    [].forEach.call(v.querySelectorAll('details.curso'), function (d) { d.addEventListener('toggle', function () { plg[d.id] = d.open; guarda(KPL, plg); }); });
+    [].forEach.call(v.querySelectorAll('.plegar button'), function (b) { b.addEventListener('click', function () { var o = b.getAttribute('data-p') === '1'; [].forEach.call(v.querySelectorAll('details.curso'), function (d) { d.open = o; plg[d.id] = o; }); guarda(KPL, plg); }); });
     [].forEach.call(v.querySelectorAll('.fav'), function (b) { b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); var k = b.getAttribute('data-k'), i = favs.indexOf(k); if (i >= 0) favs.splice(i, 1); else favs.push(k); guarda(KF, favs); pinta(); }); });
   }
   function ponEtapa(id) { etapa = id; guarda(KE, id); [].forEach.call(document.querySelectorAll('#etapas button'), function (b) { var on = b.getAttribute('data-e') === id; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); }); pinta(); }
@@ -153,7 +164,8 @@ Sin cuentas, sin cookies y sin analítica: tus favoritas y tu progreso se guarda
     var h = location.hash.slice(1), ini = lee(KE, 'bachillerato');
     c.etapas.forEach(function (e) { if (h === e.id || e.cursos.some(function (x) { return x.id === h; })) ini = e.id; });
     ponEtapa(ini);
-    if (h && document.getElementById(h)) setTimeout(function () { document.getElementById(h).scrollIntoView(); }, 50);
+    if (h && document.getElementById(h)) setTimeout(function () { var t = document.getElementById(h); if (t.tagName === 'DETAILS') t.open = true; t.scrollIntoView(); }, 50);
+    document.getElementById('vista').addEventListener('click', function (e) { var a = e.target.closest('.cursos a'); if (!a) return; var d = document.getElementById(a.getAttribute('href').slice(1)); if (d) d.open = true; });
     document.getElementById('mapa-r').innerHTML = '<div class="ruta h"><b></b><span>Primaria</span><span>ESO</span><span>Bachillerato</span><span>Universidad</span></div>' +
       c.mapa.map(function (m) { return '<div class="ruta"><b>' + esc(m.rama) + '</b>' + m.pasos.map(function (p) { return '<span>' + esc(p) + '</span>'; }).join('') + '</div>'; }).join('');
   }).catch(function () { document.getElementById('vista').innerHTML = '<p class="vacio">No se pudo cargar la lista de cursos. Recarga la página.</p>'; });
