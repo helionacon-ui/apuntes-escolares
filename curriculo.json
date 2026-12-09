@@ -430,7 +430,60 @@
        "nombre": "Conocimiento del Medio Natural, Social y Cultural",
        "color": "#15803d",
        "icono": "🌍",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "primaria/6/conocimiento-medio/",
+       "clave": "primaria6-conocimiento-medio",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         2,
+         5
+        ],
+        "A3": [
+         3,
+         4
+        ],
+        "A4": [
+         6,
+         7
+        ],
+        "A5": [
+         8
+        ],
+        "B1": [
+         9
+        ],
+        "B2": [
+         9
+        ],
+        "C1": [
+         10
+        ],
+        "C2": [
+         11
+        ],
+        "C3": [
+         12
+        ],
+        "C4": [
+         5,
+         7,
+         10,
+         12
+        ]
+       }
       },
       {
        "id": "ingles",
