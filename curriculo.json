@@ -875,7 +875,59 @@
        "nombre": "Biología y Geología",
        "color": "#16a34a",
        "icono": "🧬",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/4/biologia/",
+       "clave": "eso4-biologia",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "B1": [
+         8
+        ],
+        "B2": [
+         9,
+         10
+        ],
+        "B3": [
+         11
+        ],
+        "C1": [
+         7,
+         8
+        ],
+        "D1": [
+         2,
+         3
+        ],
+        "E1": [
+         4,
+         5,
+         6
+        ],
+        "E2": [
+         7
+        ],
+        "E3": [
+         6
+        ],
+        "F1": [
+         12
+        ],
+        "F2": [
+         12
+        ]
+       }
       },
       {
        "id": "fisica-quimica",
