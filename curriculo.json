@@ -354,8 +354,79 @@
        "nombre": "Lengua Castellana y Literatura",
        "color": "#c2410c",
        "icono": "📖",
-       "estado": "pendiente",
-       "instrumental": true
+       "estado": "lista",
+       "instrumental": true,
+       "url": "eso/1/lengua/",
+       "clave": "eso1-lengua",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         1,
+         12
+        ],
+        "B1": [
+         2,
+         5
+        ],
+        "B2": [
+         3
+        ],
+        "B3": [
+         2
+        ],
+        "B4": [
+         3,
+         4,
+         5
+        ],
+        "B5": [
+         4,
+         5,
+         7
+        ],
+        "C1": [
+         9,
+         10,
+         11,
+         12
+        ],
+        "C2": [
+         9
+        ],
+        "C3": [
+         10
+        ],
+        "C4": [
+         11
+        ],
+        "C5": [
+         12
+        ],
+        "D1": [
+         6
+        ],
+        "D2": [
+         6
+        ],
+        "D3": [
+         8
+        ],
+        "D4": [
+         7
+        ]
+       }
       },
       {
        "id": "matematicas",
@@ -370,8 +441,76 @@
        "nombre": "Lengua Extranjera: Inglés",
        "color": "#0e7490",
        "icono": "🇬🇧",
-       "estado": "pendiente",
-       "instrumental": true
+       "estado": "lista",
+       "instrumental": true,
+       "url": "eso/1/ingles/",
+       "clave": "eso1-ingles",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         12
+        ],
+        "A2": [
+         12
+        ],
+        "A3": [
+         1,
+         2,
+         3,
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "A4": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10
+        ],
+        "A5": [
+         1,
+         2,
+         4,
+         11
+        ],
+        "A6": [
+         10,
+         12
+        ],
+        "A7": [
+         6,
+         12
+        ],
+        "B1": [
+         11
+        ],
+        "B2": [
+         12
+        ],
+        "C1": [
+         11
+        ],
+        "C2": [
+         12
+        ]
+       }
       },
       {
        "id": "biologia",
@@ -392,7 +531,59 @@
        "nombre": "Música",
        "color": "#db2777",
        "icono": "🎵",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/1/musica/",
+       "clave": "eso1-musica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         3,
+         5,
+         6
+        ],
+        "A2": [
+         7,
+         8,
+         9,
+         10
+        ],
+        "A3": [
+         5,
+         8,
+         9
+        ],
+        "A4": [
+         7,
+         10,
+         11
+        ],
+        "B1": [
+         2,
+         3,
+         4
+        ],
+        "B2": [
+         2
+        ],
+        "B3": [
+         12
+        ],
+        "C1": [
+         1
+        ],
+        "C2": [
+         9
+        ]
+       }
       },
       {
        "id": "plastica",
@@ -406,21 +597,194 @@
        "nombre": "Tecnología y Digitalización",
        "color": "#475569",
        "icono": "⚙️",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/1/tecnologia/",
+       "clave": "eso1-tecnologia",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         3
+        ],
+        "A3": [
+         4
+        ],
+        "A4": [
+         5,
+         6
+        ],
+        "B1": [
+         2
+        ],
+        "B2": [
+         1
+        ],
+        "C1": [
+         7
+        ],
+        "C2": [
+         6,
+         8
+        ],
+        "C3": [
+         9
+        ],
+        "D1": [
+         12
+        ],
+        "E1": [
+         10
+        ],
+        "E2": [
+         11
+        ]
+       }
       },
       {
        "id": "ed-fisica",
        "nombre": "Educación Física",
        "color": "#ea580c",
        "icono": "🏃",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/1/ed-fisica/",
+       "clave": "eso1-ed-fisica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         6,
+         7
+        ],
+        "A2": [
+         2,
+         3,
+         4,
+         5
+        ],
+        "B1": [
+         3,
+         5,
+         6
+        ],
+        "B2": [
+         4,
+         5,
+         8,
+         11
+        ],
+        "C1": [
+         9
+        ],
+        "D1": [
+         9,
+         10,
+         12
+        ],
+        "E1": [
+         10,
+         12
+        ],
+        "F1": [
+         11
+        ]
+       }
       },
       {
        "id": "frances",
        "nombre": "Segunda Lengua Extranjera: Francés",
        "color": "#1d4ed8",
        "icono": "🇫🇷",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/1/frances/",
+       "clave": "eso1-frances",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         12
+        ],
+        "A2": [
+         12
+        ],
+        "A3": [
+         1,
+         2,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "A4": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "A5": [
+         3,
+         4,
+         6,
+         10,
+         11
+        ],
+        "A6": [
+         1,
+         5,
+         10,
+         12
+        ],
+        "A7": [
+         12
+        ],
+        "B1": [
+         10
+        ],
+        "B2": [
+         12
+        ],
+        "C1": [
+         7,
+         11
+        ],
+        "C2": [
+         11
+        ]
+       }
       }
      ]
     },
