@@ -55,6 +55,7 @@ Fase 0 (hecha): portal + plantilla común + guía piloto de Matemáticas II. Fas
 - Guía Lengua 3.º ESO publicada (scripts/gen/lcl3e; adaptada de lcl1: el currículo de 3.º ESO coincide en literatura de la Edad Media al s. XVIII).
 - Guías Inglés, Educación Física y Francés 3.º ESO publicadas (ing3e, ef3e, fr3e; copias de las de 4.º con scripts/adapta_guia.py: metadatos, ids de reel; el RD 217/2022 agrupa los saberes de 3.º y 4.º en estas materias). Posible mejora: diferenciar niveles.
 - Guías Tecnología y Digitalización y Plástica 3.º ESO publicadas (tec3e, epv3e; adaptadas de tec4e y epv4e con scripts/adapta_guia.py).
+- Guía Biología y Geología 3.º ESO publicada (scripts/gen/bg3e; base bg4e con t01, t11, t12; t02-t10 nuevos sobre el cuerpo humano y la salud; sims niveles, dieta, digestion, corazon, rinon, reflejo, glucosa, embarazo, rebano).
 - Corrección general: el test de cada tema mostraba siempre la respuesta correcta en primer lugar. `genera_guia.py` ahora baraja las opciones con semilla fija (el texto de la pregunta) y la función `quiz()` de cada `sims-guia.js` baraja al cargar. Todas las guías regeneradas.
 - Portal con las 111 materias-curso; disponibles Matemáticas II, MACCSS II, Física, Química, Lengua II, Inglés II, Historia de España, Biología, Historia de la Filosofía, Dibujo Técnico II, Empresa y Diseño de Modelos de Negocio, Geografía, Historia del Arte, Latín II y Griego II, Tecnología e Ingeniería II, Matemáticas I, MACCSS I, Física y Química 1.º, Lengua I, Inglés I; el resto «En preparación».
 
