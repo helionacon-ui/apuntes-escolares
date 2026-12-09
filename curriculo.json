@@ -1201,8 +1201,74 @@
        "nombre": "Historia de España",
        "color": "#b45309",
        "icono": "🏛️",
-       "estado": "pendiente",
-       "pau": true
+       "estado": "lista",
+       "pau": true,
+       "url": "bachillerato/2/historia-espana/",
+       "clave": "bach2-historia-espana",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         5,
+         7,
+         9
+        ],
+        "A2": [
+         1,
+         2
+        ],
+        "A3": [
+         3,
+         4
+        ],
+        "A4": [
+         5
+        ],
+        "A5": [
+         6
+        ],
+        "A6": [
+         7
+        ],
+        "A7": [
+         6,
+         8
+        ],
+        "A8": [
+         9
+        ],
+        "A9": [
+         10,
+         11
+        ],
+        "A10": [
+         12
+        ],
+        "B1": [
+         9,
+         10,
+         11,
+         12
+        ],
+        "C1": [
+         1,
+         2,
+         4,
+         6,
+         8,
+         10,
+         12
+        ]
+       }
       },
       {
        "id": "historia-filosofia",
