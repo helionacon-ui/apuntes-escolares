@@ -789,7 +789,73 @@
        "nombre": "Matemáticas Aplicadas a las CC. SS. I",
        "color": "#7a4fd6",
        "icono": "📊",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "bachillerato/1/matematicas-ccss/",
+       "clave": "bach1-matematicas-ccss",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         2
+        ],
+        "B1": [
+         7
+        ],
+        "B2": [
+         8
+        ],
+        "C1": [
+         3
+        ],
+        "C2": [
+         4
+        ],
+        "C3": [
+         5
+        ],
+        "C4": [
+         6
+        ],
+        "C5": [
+         2
+        ],
+        "D1": [
+         9
+        ],
+        "D2": [
+         10
+        ],
+        "D3": [
+         11
+        ],
+        "D4": [
+         12
+        ],
+        "D5": [
+         1,
+         9
+        ],
+        "E1": [
+         7
+        ],
+        "E2": [
+         5
+        ],
+        "E3": [
+         11
+        ]
+       }
       },
       {
        "id": "lengua",
