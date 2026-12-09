@@ -1485,7 +1485,57 @@
        "nombre": "Griego I",
        "color": "#be123c",
        "icono": "🏛",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "bachillerato/1/griego/",
+       "clave": "bach1-griego",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         2
+        ],
+        "A2": [
+         3,
+         4,
+         7
+        ],
+        "A3": [
+         8
+        ],
+        "A4": [
+         5,
+         6
+        ],
+        "A5": [
+         4,
+         9
+        ],
+        "B1": [
+         2,
+         10
+        ],
+        "C1": [
+         12
+        ],
+        "D1": [
+         11
+        ],
+        "D2": [
+         12
+        ],
+        "E1": [
+         12
+        ]
+       }
       },
       {
        "id": "literatura-universal",
