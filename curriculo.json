@@ -1555,8 +1555,62 @@
        "nombre": "Dibujo Técnico II",
        "color": "#57534e",
        "icono": "📐",
-       "estado": "pendiente",
-       "pau": true
+       "estado": "lista",
+       "pau": true,
+       "url": "bachillerato/2/dibujo-tecnico/",
+       "clave": "bach2-dibujo-tecnico",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         2
+        ],
+        "A2": [
+         2,
+         3
+        ],
+        "A3": [
+         3,
+         4
+        ],
+        "A4": [
+         5
+        ],
+        "B1": [
+         6
+        ],
+        "B2": [
+         7,
+         8
+        ],
+        "B3": [
+         8
+        ],
+        "B4": [
+         9
+        ],
+        "B5": [
+         10
+        ],
+        "B6": [
+         11
+        ],
+        "C1": [
+         12
+        ],
+        "D1": [
+         12
+        ]
+       }
       },
       {
        "id": "tecnologia-ingenieria",
