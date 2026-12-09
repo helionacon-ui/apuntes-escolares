@@ -15,6 +15,7 @@ function btn(t, attr) { return '<button type="button" class="btn" ' + attr + ' s
 /* quiz genérico: items [{q, o:[...], a, why}] */
 function quiz(root, items, titulo) {
   var i = 0, ok = 0, done = 0;
+  items = items.map(function (it) { var ix = it.o.map(function (_, k) { return k; }); for (var k = ix.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)), t = ix[k]; ix[k] = ix[j]; ix[j] = t; } return { q: it.q, o: ix.map(function (k) { return it.o[k]; }), a: ix.indexOf(it.a), why: it.why }; });
   root.innerHTML += '<div data-q></div><div class="out" data-out></div>';
   function draw() { var it = items[i % items.length];
     $(root, '[data-q]').innerHTML = '<p><b>' + (titulo || 'Pregunta') + ' ' + (i % items.length + 1) + '/' + items.length + '.</b> ' + it.q + '</p><div>' + it.o.map(function (o, j) { return btn(esc(o), 'data-j="' + j + '"'); }).join('') + '</div>';

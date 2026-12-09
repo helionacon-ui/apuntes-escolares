@@ -6,6 +6,7 @@ Uso (desde la raíz del repositorio):
 Cada tema es un módulo con un diccionario T (ver scripts/gen/mat2/t01.py) y sigue
 la estructura común: objetivo, resumen flash, desde cero, a fondo, en imágenes, reel,
 simulador, 3 ejemplos, autoevaluación, trucos, vídeos y «para ir más allá»."""
+import random
 import html, importlib, json, os, re, shutil, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -132,8 +133,10 @@ def tema_html(G, T, prev, nxt):
     # 9 test
     P.append('<h2 id="test">Autoevaluación</h2><p class="muted">Elige una opción: verás por qué es correcta o por qué fallan las demás.</p><div class="quiz">')
     for q in T['test']:
+        ops = list(q['o'])
+        random.Random(q['q']).shuffle(ops)  # orden estable entre generaciones, pero la correcta no siempre va primero
         P.append(f'<div class="qz"><p class="qq">{q["q"]}</p>' + ''.join(
-            f'<button type="button" class="qz-o"{" data-ok" if ok else ""}>{o}<span class="why">{"✓ " if ok else "✗ "}{w}</span></button>' for o, ok, w in q['o'])
+            f'<button type="button" class="qz-o"{" data-ok" if ok else ""}>{o}<span class="why">{"✓ " if ok else "✗ "}{w}</span></button>' for o, ok, w in ops)
                  + '<p class="qz-res" aria-live="polite"></p></div>')
     P.append('</div><p class="quiz-total" aria-live="polite"></p><button type="button" class="btn quiz-reset">Volver a empezar el test</button>')
     # 10 trucos
