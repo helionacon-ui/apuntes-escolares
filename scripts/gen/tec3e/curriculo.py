@@ -1,8 +1,8 @@
 """Saberes básicos y competencias específicas de Tecnología y Digitalización (3.º de ESO).
 
 Redactados con palabras propias a partir del currículo LOMLOE (Real Decreto 217/2022 y Decreto 235/2022
-de la Región de Murcia). En 3.º de ESO la materia se llama Tecnología; la guía incluye también los contenidos
-básicos de Digitalización (redes, datos y seguridad). Los códigos son una numeración interna de la guía;
+de la Región de Murcia). Tecnología y Digitalización se cursa de 1.º a 3.º de ESO con los mismos saberes básicos;
+esta guía los recorre completos. Los códigos son una numeración interna de la guía;
 el texto oficial está en el BORM."""
 
 SENTIDOS = [('A', 'Proceso de resolución de problemas'), ('B', 'Comunicación y difusión de ideas'), ('C', 'Pensamiento computacional, programación y robótica'),

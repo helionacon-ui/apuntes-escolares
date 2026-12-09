@@ -520,7 +520,64 @@
        "nombre": "Física y Química",
        "color": "#0369a1",
        "icono": "⚗️",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/2/fisica-quimica/",
+       "clave": "eso2-fisica-quimica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         2,
+         3,
+         4,
+         6,
+         10
+        ],
+        "B0": [
+         2
+        ],
+        "B1": [
+         4
+        ],
+        "B3": [
+         3
+        ],
+        "C1": [
+         8
+        ],
+        "C2": [
+         8,
+         11
+        ],
+        "D1": [
+         6
+        ],
+        "D2": [
+         7
+        ],
+        "E1": [
+         5
+        ],
+        "E2": [
+         12
+        ],
+        "C3": [
+         9,
+         10
+        ],
+        "F1": [
+         11
+        ]
+       }
       },
       {
        "id": "geografia-historia",
@@ -541,7 +598,59 @@
        "nombre": "Tecnología y Digitalización",
        "color": "#475569",
        "icono": "⚙️",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/2/tecnologia/",
+       "clave": "eso2-tecnologia",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         3
+        ],
+        "A3": [
+         4
+        ],
+        "A4": [
+         5,
+         6
+        ],
+        "B1": [
+         2
+        ],
+        "B2": [
+         1
+        ],
+        "C1": [
+         7
+        ],
+        "C2": [
+         6,
+         8
+        ],
+        "C3": [
+         9
+        ],
+        "D1": [
+         12
+        ],
+        "E1": [
+         10
+        ],
+        "E2": [
+         11
+        ]
+       }
       },
       {
        "id": "ed-fisica",

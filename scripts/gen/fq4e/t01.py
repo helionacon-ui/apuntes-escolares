@@ -3,8 +3,8 @@ from ._fig import eje, tabla
 
 
 def figs():
-    f1 = eje([(1808, 'Dalton: esferas', MU, 0), (1897, 'Thomson: electrón', C2, 1), (1911, 'Rutherford: núcleo', C4, 2), (1913, 'Bohr: niveles', AC, 3),
-              (1926, 'Modelo actual: orbitales', C6, 0)], 1800, 1935, w=560, label='Evolución de los modelos atómicos')
+    f1 = tabla([('1808 Dalton', 'esferas macizas e indivisibles', MU), ('1897 Thomson', 'descubre el electrón: «pudin de pasas»', C2), ('1911 Rutherford', 'núcleo pequeño y positivo; electrones alrededor', C4),
+                ('1913 Bohr', 'electrones en niveles de energía', AC), ('h. 1926 actual', 'orbitales: zonas de probabilidad', C6)], x2=130, size=12.5, label='Evolución de los modelos atómicos')
     rows = [('Grupo 1', 'alcalinos: 1 e⁻ de valencia (Na, K)', C4), ('Grupo 2', 'alcalinotérreos: 2 e⁻ (Mg, Ca)', C3), ('Grupos 3-12', 'metales de transición (Fe, Cu, Zn)', MU),
             ('Grupo 17', 'halógenos: 7 e⁻ (F, Cl)', C2), ('Grupo 18', 'gases nobles: capa llena', C6), ('Periodo', 'nº de capas ocupadas', AC)]
     f2 = tabla(rows, x2=110, size=12.5, label='Organización del sistema periódico')
