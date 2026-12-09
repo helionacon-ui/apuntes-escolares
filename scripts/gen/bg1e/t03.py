@@ -6,9 +6,9 @@ def figs():
     rows = [('1 Talco', 'se raya con la uña', AC), ('2 Yeso', 'se raya con la uña', AC), ('3 Calcita', 'la raya una moneda de cobre', C2), ('4 Fluorita', 'la raya una navaja', C2),
             ('5 Apatito', 'la raya una navaja', C3), ('6 Ortosa', 'raya el vidrio', C4), ('7 Cuarzo', 'raya el acero', C4), ('8 Topacio', '', C5), ('9 Corindón', '', C5), ('10 Diamante', 'raya a todos', C6)]
     f1 = tabla(rows, x2=120, size=12, label='Escala de dureza de Mohs')
-    rows2 = [('Magmáticas', 'se forman al enfriarse el magma: granito, basalto', C4), ('Sedimentarias', 'sedimentos que se compactan: caliza, arenisca, yeso', C2),
-             ('Metamórficas', 'rocas transformadas por presión y calor: mármol, pizarra', C5), ('En la Región', 'galena y blenda (sierra minera), sal (San Pedro del Pinatar)', AC)]
-    f2 = tabla(rows2, x2=125, size=12, label='Tipos de rocas')
+    rows2 = [('Magmáticas', 'magma enfriado: granito', C4), ('Sedimentarias', 'sedimentos: caliza, arenisca', C2),
+             ('Metamórficas', 'presión y calor: mármol', C5), ('En la Región', 'galena, blenda, sal', AC)]
+    f2 = tabla(rows2, x2=125, size=13, label='Tipos de rocas')
     return [('Dureza', f1, 'Un mineral raya a los que tienen menor dureza.'),
             ('Rocas', f2, 'Las rocas están formadas por minerales; cambian de un tipo a otro en el ciclo de las rocas.')]
 

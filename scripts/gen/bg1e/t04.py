@@ -5,9 +5,8 @@ from ._fig import tabla
 def figs():
     capas = [('Troposfera', '0-12 km · tiempo atmosférico, nubes', AC), ('Estratosfera', '12-50 km · capa de ozono', C2), ('Mesosfera', '50-85 km · se queman los meteoros', C3), ('Termosfera', '85-600 km · auroras, satélites', C5), ('Exosfera', '> 600 km · se pierde en el espacio', MU)]
     f1 = tabla(capas[::-1], x2=130, size=12.5, label='Capas de la atmósfera')
-    rows = [('Océanos y mares', '≈ 97 % (agua salada)', AC), ('Hielo y glaciares', '≈ 2 %', C2), ('Aguas subterráneas', '≈ 1 %', C3), ('Ríos, lagos, atmósfera', 'menos del 0,1 %', C4),
-            ('Ciclo del agua', 'evaporación → condensación → precipitación → escorrentía e infiltración', C5)]
-    f2 = tabla(rows, x2=150, size=12, label='La hidrosfera')
+    rows = [('Océanos y mares', '≈ 97 % (agua salada)', AC), ('Hielo y glaciares', '≈ 2 %', C2), ('Aguas subterráneas', '≈ 1 %', C3), ('Ríos, lagos, atmósfera', 'menos del 0,1 %', C4)]
+    f2 = tabla(rows, x2=170, size=13, label='La hidrosfera')
     return [('Atmósfera', f1, 'El aire es nitrógeno (78 %), oxígeno (21 %) y otros gases (1 %).'),
             ('Hidrosfera', f2, 'Solo una parte muy pequeña es agua dulce disponible.')]
 
