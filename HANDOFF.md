@@ -49,6 +49,7 @@ Fase 0 (hecha): portal + plantilla común + guía piloto de Matemáticas II. Fas
 - Guía Tecnología y Digitalización 4.º ESO publicada (scripts/gen/tec4e; sims de tec1 + nuevos led, domotica, binario; incluye contenidos de Digitalización; faltan vídeos t01, t03, t07, t09, t10, t12).
 - Guía Música 4.º ESO publicada (scripts/gen/mus4e; 12 sims nuevos con Web Audio: metrónomo, teclado, timbre, blues, tempo, secuenciador…; solo vídeo en t09).
 - Guía Educación Plástica, Visual y Audiovisual 4.º ESO publicada (scripts/gen/epv4e; en 4.º es Expresión Artística; sims de arte2 (luz, canon, perspectiva, ismos) + 8 nuevos; sin vídeos).
+- Guía Educación Física 4.º ESO publicada (scripts/gen/ef4e, commit f1e2b73; adaptada de ef1 con metadatos de 4.º ESO).
 - Corrección general: el test de cada tema mostraba siempre la respuesta correcta en primer lugar. `genera_guia.py` ahora baraja las opciones con semilla fija (el texto de la pregunta) y la función `quiz()` de cada `sims-guia.js` baraja al cargar. Todas las guías regeneradas.
 - Portal con las 111 materias-curso; disponibles Matemáticas II, MACCSS II, Física, Química, Lengua II, Inglés II, Historia de España, Biología, Historia de la Filosofía, Dibujo Técnico II, Empresa y Diseño de Modelos de Negocio, Geografía, Historia del Arte, Latín II y Griego II, Tecnología e Ingeniería II, Matemáticas I, MACCSS I, Física y Química 1.º, Lengua I, Inglés I; el resto «En preparación».
 
