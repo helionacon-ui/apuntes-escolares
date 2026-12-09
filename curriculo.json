@@ -786,7 +786,65 @@
        "nombre": "Física y Química",
        "color": "#0369a1",
        "icono": "⚗️",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/3/fisica-quimica/",
+       "clave": "eso3-fisica-quimica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         2,
+         4,
+         8
+        ],
+        "B0": [
+         2
+        ],
+        "B1": [
+         4
+        ],
+        "B2": [
+         5
+        ],
+        "B3": [
+         3
+        ],
+        "C1": [
+         12
+        ],
+        "C2": [
+         10,
+         12
+        ],
+        "D1": [
+         8,
+         11
+        ],
+        "D2": [
+         9
+        ],
+        "D3": [
+         11
+        ],
+        "E1": [
+         6
+        ],
+        "E2": [
+         7
+        ],
+        "F1": [
+         10
+        ]
+       }
       },
       {
        "id": "geografia-historia",
