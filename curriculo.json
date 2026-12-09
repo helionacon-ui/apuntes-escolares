@@ -885,7 +885,62 @@
        "nombre": "Física y Química",
        "color": "#0369a1",
        "icono": "⚗️",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "bachillerato/1/fisica-quimica/",
+       "clave": "bach1-fisica-quimica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         2
+        ],
+        "A3": [
+         3
+        ],
+        "A4": [
+         4
+        ],
+        "B1": [
+         5
+        ],
+        "B2": [
+         5
+        ],
+        "C1": [
+         6
+        ],
+        "D1": [
+         7
+        ],
+        "D2": [
+         7,
+         8
+        ],
+        "E1": [
+         9,
+         10
+        ],
+        "E2": [
+         10
+        ],
+        "F1": [
+         11
+        ],
+        "F2": [
+         12
+        ]
+       }
       },
       {
        "id": "biologia",
