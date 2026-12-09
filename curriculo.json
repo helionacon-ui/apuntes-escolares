@@ -1743,8 +1743,76 @@
        "nombre": "Historia del Arte",
        "color": "#9d174d",
        "icono": "🎨",
-       "estado": "pendiente",
-       "pau": true
+       "estado": "lista",
+       "pau": true,
+       "url": "bachillerato/2/historia-arte/",
+       "clave": "bach2-historia-arte",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         2
+        ],
+        "A2": [
+         1
+        ],
+        "B1": [
+         2,
+         3,
+         4,
+         5,
+         6
+        ],
+        "B2": [
+         7,
+         8,
+         9
+        ],
+        "B3": [
+         10,
+         11
+        ],
+        "B4": [
+         12
+        ],
+        "C1": [
+         1,
+         5,
+         6,
+         7,
+         9,
+         10,
+         11
+        ],
+        "C2": [
+         7,
+         8,
+         9,
+         11,
+         12
+        ],
+        "D1": [
+         3,
+         4,
+         6,
+         8,
+         9,
+         11,
+         12
+        ],
+        "D2": [
+         12
+        ]
+       }
       },
       {
        "id": "latin",
