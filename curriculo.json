@@ -1625,8 +1625,58 @@
        "nombre": "Empresa y Diseño de Modelos de Negocio",
        "color": "#065f46",
        "icono": "🏢",
-       "estado": "pendiente",
-       "pau": true
+       "estado": "lista",
+       "pau": true,
+       "url": "bachillerato/2/empresa/",
+       "clave": "bach2-empresa",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         2
+        ],
+        "A3": [
+         3
+        ],
+        "B1": [
+         4
+        ],
+        "B2": [
+         5
+        ],
+        "B3": [
+         6
+        ],
+        "C1": [
+         7
+        ],
+        "C2": [
+         8
+        ],
+        "C3": [
+         9
+        ],
+        "D1": [
+         10
+        ],
+        "D2": [
+         11
+        ],
+        "D3": [
+         12
+        ]
+       }
       },
       {
        "id": "geografia",
