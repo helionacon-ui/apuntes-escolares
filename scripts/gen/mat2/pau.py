@@ -1,6 +1,10 @@
 """PAU de Matemáticas II de la Región de Murcia (2025). Enunciados redactados con palabras propias
 conservando los datos; soluciones propias. Todos los resultados se comprueban en scripts/verifica_mat2.py."""
 
+TITULO = 'PAU de Murcia 2025 resueltas'
+INTRO = 'Cuatro cuestiones (una por bloque: álgebra, análisis, geometría y probabilidad) de 2,5 puntos cada una. En cada cuestión eliges la opción A o la B. Tiempo: 90 minutos.'
+VERIFICADO = ' y cada resultado está comprobado con Python (SymPy)'
+
 FUENTES = [
     ('PAU 2025 ordinaria (PDF)', 'https://www.ebaumatematicas.com/wp-content/uploads/2025/06/2oBachCC_EBAU_Murcia_2025-Ordinaria_Resuelto_Oficial.pdf'),
     ('PAU 2025 extraordinaria (PDF)', 'https://www.ebaumatematicas.com/wp-content/uploads/2025/07/2oBachCC_EBAU_Murcia_2025-Extraordinaria.pdf'),

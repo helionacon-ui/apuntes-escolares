@@ -63,7 +63,7 @@ PAU = {'matematicas', 'matematicas-ccss', 'lengua', 'ingles', 'historia-espana',
 INSTRUMENTAL = {'matematicas', 'lengua', 'ingles'}
 
 # guías publicadas: (etapa, curso, materia) → módulo del generador
-GUIAS = {('bachillerato', 2, 'matematicas'): 'mat2'}
+GUIAS = {('bachillerato', 2, 'matematicas'): 'mat2', ('bachillerato', 2, 'matematicas-ccss'): 'mccss2'}
 
 # del cole a la uni: itinerarios de cada materia por etapas
 MAPA = [

@@ -2,15 +2,18 @@
 
 ## Objetivo
 Web gratuita de guías de estudio (1º Primaria → 2º Bachillerato, LOMLOE Región de Murcia) en GitHub Pages.
-Fase 0: portal + plantilla común + guía piloto de Matemáticas II (2º Bach) y enseñarla antes de seguir.
+Fase 0 (hecha): portal + plantilla común + guía piloto de Matemáticas II. Fase 1 (en curso): resto de materias de PAU de 2º Bach.
 
 ## Dónde me quedé (9 de diciembre de 2026)
-- Fase 0 terminada y publicada en `main` y `gh-pages`. Pendiente de revisión del usuario antes de la Fase 1.
+- Fase 0 publicada. El usuario pidió seguir con las guías en este mismo repo: Fase 1 en curso.
+- Portal: los cursos se pliegan y despliegan (`<details class="curso">`, estado en localStorage `ae-plegados`).
+- Guía Matemáticas Aplicadas a las CC. SS. II publicada (`scripts/gen/mccss2/`): 10 temas, 10 reels, 10 simuladores (5 propios en `sims-guia.js`: gauss3, plineal, beneficio, muestras, intervalo), PAU 2025 ordinaria y extraordinaria (solo las cuestiones legibles), chuleta. `scripts/verifica_mccss2.py`: 59 comprobaciones correctas; cobertura 21/21.
 - Guía Matemáticas II: 12 temas con las 12 partes, 12 reels, 12 simuladores, PAU 2025 ordinaria y extraordinaria resueltas, chuleta, currículo, imprimible.
 - Portal con las 111 materias-curso; solo Matemáticas II está «Disponible», el resto «En preparación».
 
 ## Archivos en uso
-- Contenido: `scripts/gen/mat2/*.py` (un módulo por tema, `pau.py`, `curriculo.py`, `paginas.py`).
+- Contenido: `scripts/gen/<guía>/` (`mat2`, `mccss2`): `guia.py`, `tNN.py`, `pau.py`, `curriculo.py`, `paginas.py` (llama a `scripts/gen/paginas_comunes.py`), y opcionalmente `reels-data.js` y `sims-guia.js` (se copian a la carpeta publicada).
+- Simuladores comunes en `comun/sims.js`; los propios de una guía se registran en `window.AE_SIMS` usando `window.AE_SIMS_H`.
 - Plantilla: `scripts/gen/genera_guia.py`, `comun/*`.
 - Portal: `index.html`, `scripts/gen/genera_portal.py` → `curriculo.json`, `scripts/build-busqueda.js` → `busqueda.json`.
 - Verificación: `scripts/verifica_mat2.py` (59 comprobaciones SymPy, todas correctas), `scripts/cobertura.py` (30/30 saberes).
@@ -22,9 +25,10 @@ Fase 0: portal + plantilla común + guía piloto de Matemáticas II (2º Bach) y
 ## Qué falló y por qué
 - Desde el contenedor no se puede abrir borm.es, um.es ni youtube.com (proxy). Los saberes de Matemáticas II están resumidos a partir del Real Decreto 243/2022 y hay que **cotejarlos con el Anexo del Decreto 251/2022 (BORM)**; los códigos A1…F3 son numeración propia.
 - Las listas de materias por curso en `genera_portal.py` son orientativas: revisar con cada decreto al preparar cada guía.
-- PAU 2025 extraordinaria, 2A b): expresión ambigua en el PDF, no incluida.
+- MACCSS II: saberes también resumidos del RD 243/2022 (cotejar con BORM). PAU extraordinaria 2025: 1.1, 2.1 y primitivas de 3.x ilegibles en el PDF de ebaumatematicas, no incluidas; de la ordinaria 3.2 solo el área.
+- Mat II PAU 2025 extraordinaria, 2A b): expresión ambigua en el PDF, no incluida.
 - Los vídeos se verificaron con oEmbed (25/25 existen); MathJax y fuentes no se pudieron ver en las capturas locales (CDN bloqueada), sí en la web publicada.
 - El Worker de sugerencias no está desplegado: necesita `wrangler deploy` en Cloudflare con el secreto `GITHUB_TOKEN` (permiso de *issues* en este repo). Hasta entonces, «Enviar» falla y queda «Guardar solo aquí».
 
 ## Siguiente paso
-Fase 1 (tras el visto bueno): resto de materias de PAU de 2º Bach (Lengua II, Inglés II, Historia de España, Física, Química, Biología, MACCSS II, Dibujo Técnico II…), cada una como `scripts/gen/<clave>/`, añadida a `GUIAS` en `genera_portal.py`. Después 1º Bach → ESO 4º→1º → Primaria 6º→1º (instrumentales primero).
+Seguir la Fase 1 en este orden: Física, Química, Lengua II, Inglés II, Historia de España; después Biología, Historia de la Filosofía, Dibujo Técnico II, Empresa, Geografía, Historia del Arte, Latín II, Griego II, cada una como `scripts/gen/<clave>/`, añadida a `GUIAS` en `genera_portal.py`. Después 1º Bach → ESO 4º→1º → Primaria 6º→1º (instrumentales primero).

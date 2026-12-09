@@ -258,6 +258,9 @@ function monta() {
     try { fn(root); } catch (e) { root.insertAdjacentHTML('beforeend', '<p class="muted">No se pudo cargar el simulador.</p>'); if (window.console) console.error(e); }
   });
 }
+/* las guías pueden añadir simuladores propios en sims-guia.js: window.AE_SIMS.id = function (root) {…} */
 window.AE_SIMS = SIMS;
-if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', monta); else monta();
+window.AE_SIMS_H = { N: N, el: el, $: $, $$: $$, num: num, slider: slider, box: box, grid: grid, readM: readM, V: V, O: O, Plot: Plot, CSS: CSS, comb: comb, Phi: Phi, rank: rank, det3: det3 };
+window.AE_simsMonta = monta;
+if (document.readyState === 'complete') monta(); else document.addEventListener('DOMContentLoaded', monta);
 })();

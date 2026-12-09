@@ -6,13 +6,13 @@ Uso (desde la raíz del repositorio):
 Cada tema es un módulo con un diccionario T (ver scripts/gen/mat2/t01.py) y sigue
 la estructura común: objetivo, resumen flash, desde cero, a fondo, en imágenes, reel,
 simulador, 3 ejemplos, autoevaluación, trucos, vídeos y «para ir más allá»."""
-import html, importlib, json, os, re, sys
+import html, importlib, json, os, re, shutil, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..'))
 sys.path.insert(0, AQUI)
 
-V = '20261209a'  # versión de los recursos comunes (cambia para saltar la caché)
+V = '20261209b'  # versión de los recursos comunes (cambia para saltar la caché)
 
 
 def esc(s):
@@ -95,7 +95,8 @@ def tema_html(G, T, prev, nxt):
            ('videos', 'Vídeos'), ('mas', 'Para ir más allá')]
     P = [cabeza(G, f'T{n} {T["titulo"]} · {G["nombre"]} · Apuntes Escolares',
                 f'{G["nombre"]} ({G["curso"]}), tema {n}: {T["titulo"]}. Explicación, reel, simulador, ejemplos resueltos y test.',
-                f'<script defer src="reels-data.js?v={V}"></script>\n<script defer src="{G["raiz"]}comun/reels.js?v={V}"></script>\n<script defer src="{G["raiz"]}comun/sims.js?v={V}"></script>\n'),
+                f'<script defer src="reels-data.js?v={V}"></script>\n<script defer src="{G["raiz"]}comun/reels.js?v={V}"></script>\n<script defer src="{G["raiz"]}comun/sims.js?v={V}"></script>\n'
+                + (f'<script defer src="sims-guia.js?v={V}"></script>\n' if G.get('sims_propios') else '')),
          '<body>', crumb(G, f'<a href="index.html">{esc(G["nombre"])}</a>', f'T{n} · {T["titulo"]}'),
          '<div class="wrap" id="top">', toc(G), f'<main data-saberes="{" ".join(T["saberes"])}">']
     P.append(f'<div class="sh"><span class="badge" aria-hidden="true">{n}</span><div><p class="kick">{esc(G["nombre"])} · {esc(T["bloque"])} · Tema {n}</p>'
@@ -195,6 +196,12 @@ def main(nombre):
     for T in G['temas']:
         T['figs'] = importlib.import_module(f'{nombre}.t{T["n"]:02d}').figs()
     out = os.path.join(RAIZ, G['dir'])
+    pkg = os.path.join(AQUI, nombre)
+    os.makedirs(out, exist_ok=True)
+    for f in ('reels-data.js', 'sims-guia.js'):  # recursos propios de la guía: se copian tal cual
+        if os.path.exists(os.path.join(pkg, f)):
+            shutil.copy(os.path.join(pkg, f), os.path.join(out, f))
+    G['sims_propios'] = os.path.exists(os.path.join(pkg, 'sims-guia.js'))
     escribe(os.path.join(out, 'datos-guia.js'), datos_js(G))
     for i, T in enumerate(G['temas']):
         prev = G['temas'][i - 1] if i else None
