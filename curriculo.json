@@ -1819,8 +1819,61 @@
        "nombre": "Latín II",
        "color": "#9f1239",
        "icono": "🏺",
-       "estado": "pendiente",
-       "pau": true
+       "estado": "lista",
+       "pau": true,
+       "url": "bachillerato/2/latin/",
+       "clave": "bach2-latin",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         2,
+         3
+        ],
+        "A2": [
+         4,
+         5
+        ],
+        "A3": [
+         3,
+         5,
+         6,
+         7,
+         8
+        ],
+        "A4": [
+         1,
+         7,
+         8
+        ],
+        "B1": [
+         9
+        ],
+        "B2": [
+         10
+        ],
+        "C1": [
+         11,
+         12
+        ],
+        "D1": [
+         12
+        ],
+        "E1": [
+         10,
+         11,
+         12
+        ]
+       }
       },
       {
        "id": "griego",
