@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T1 Trazados fundamentales en el plano · Dibujo Técnico I · Apuntes Escolares</title>
+<meta name="description" content="Dibujo Técnico I (1º Bachillerato), tema 1: Trazados fundamentales en el plano. Explicación, reel, simulador, ejemplos resueltos y test.">
+<meta name="robots" content="index,follow">
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");var o={cuaderno:1,poster:1,parciales:1};if(p==="min"||o[p])d.setAttribute("data-piel",p);var t=s.getItem("apuntes-tema");if(o[p])t="dark";if(t==="dark"||t==="light")d.setAttribute("data-theme",t);if(s.getItem("apuntes-indice")==="oculto")d.setAttribute("data-sin-indice","");var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);d.style.setProperty("--mc","#57534e");d.setAttribute("data-nivel","bach")}catch(e){}})();</script>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code','svg']}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<meta name="theme-color" content="#57534e">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<script src="datos-guia.js?v=20261209b"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
+<script defer src="../../../comun/piel.js?v=20261209b"></script>
+<script defer src="../../../comun/guia.js?v=20261209b"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
+<script defer src="reels-data.js?v=20261209b"></script>
+<script defer src="../../../comun/reels.js?v=20261209b"></script>
+<script defer src="../../../comun/sims.js?v=20261209b"></script>
+<script defer src="sims-guia.js?v=20261209b"></script>
+</head>
+
+<body>
+<div class="crumb"><a href="../../../index.html">Inicio</a><span class="sep">›</span><a href="../../../index.html#bachillerato">Bachillerato</a><span class="sep">›</span><a href="../../../index.html#bach1-dibujo-tecnico">1º Bachillerato</a><span class="sep">›</span><a href="index.html">Dibujo Técnico I</a><span class="sep">›</span>T1 · Trazados fundamentales en el plano</div>
+<div class="wrap" id="top">
+<nav class="toc" aria-label="Índice de la guía">
+<div class="grp">Empezar</div>
+<a href="index.html">Portada de la guía</a>
+<a href="index.html#progreso">Tu progreso</a>
+<div class="grp">Fundamentos geométricos</div>
+<a href="tema-01.html">T1 Trazados fundamentales en el plano</a>
+<a href="tema-02.html">T2 Proporcionalidad, semejanza y escalas</a>
+<a href="tema-03.html">T3 Triángulos, cuadriláteros y polígonos regulares</a>
+<a href="tema-04.html">T4 Transformaciones geométricas</a>
+<a href="tema-05.html">T5 Tangencias y enlaces</a>
+<a href="tema-06.html">T6 Curvas técnicas y cónicas</a>
+<div class="grp">Sistemas de representación</div>
+<a href="tema-07.html">T7 Sistemas de representación y diédrico: punto y recta</a>
+<a href="tema-08.html">T8 Sistema diédrico: el plano, pertenencia e intersecciones</a>
+<a href="tema-09.html">T9 Perspectiva isométrica y caballera</a>
+<a href="tema-10.html">T10 Perspectiva cónica frontal</a>
+<div class="grp">Normalización y CAD</div>
+<a href="tema-11.html">T11 Normalización: vistas, acotación y escalas</a>
+<a href="tema-12.html">T12 Proceso de diseño y CAD</a>
+<div class="grp">Repasar y examinarse</div>
+<a href="reels.html">▶ Reels de la guía</a>
+<a href="chuleta.html">✎ Chuleta de trazados</a>
+<a href="curriculo.html">☑ Qué pide el currículo</a>
+<a href="imprimir.html">🖨 PDF imprimible</a>
+</nav>
+<main data-saberes="A1">
+<div class="sh"><span class="badge" aria-hidden="true">1</span><div><p class="kick">Dibujo Técnico I · Fundamentos geométricos · Tema 1</p><h1 id="t1">Trazados fundamentales en el plano</h1><div class="tags"><a class="pill p-reel" href="#reel">▶ Reel</a><a class="pill p-sim" href="#sim">🎛 Simulador</a><a class="pill p-ex" href="#ej">✎ 3 ejemplos</a><a class="pill" href="#test">✔ Test</a></div></div></div>
+<nav class="secnav" aria-label="Partes del tema"><a href="#obj">1. Objetivo</a><a href="#flash">2. Resumen flash</a><a href="#cero">3. Desde cero</a><a href="#fondo">4. A fondo</a><a href="#img">5. En imágenes</a><a href="#reel">6. Reel</a><a href="#sim">7. Simulador</a><a href="#ej">8. Ejemplos</a><a href="#test">9. Autoevaluación</a><a href="#trucos">10. Trucos y errores</a><a href="#videos">11. Vídeos</a><a href="#mas">12. Para ir más allá</a></nav>
+<p class="obj" id="obj"><b>Objetivo</b>Trazar con regla y compás paralelas, perpendiculares, mediatrices, bisectrices y ángulos, y entender los lugares geométricos que los definen.</p>
+<div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Mediatriz: lugar de los puntos que equidistan de los extremos de un segmento.</li><li>Bisectriz: lugar de los puntos que equidistan de los lados de un ángulo.</li><li>Circunferencia: lugar de los puntos a igual distancia de un centro.</li><li>Perpendicular por un punto: arco que corta la recta y mediatriz de esa cuerda.</li><li>Ángulos de 60°, 30°, 90°, 45° con compás, sin transportador.</li></ul></div>
+<h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Dibujo técnico es dibujar con precisión: regla, escuadra, cartabón y compás.</p><p>Casi todos los trazados se basan en arcos de igual radio.</p><p>Un lugar geométrico es el conjunto de puntos que cumplen una condición.</p></div>
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<h4 id="f1-1"><span class="hn">1</span>Instrumentos y precisión</h4><p>Se usan escuadra (45°) y cartabón (30° y 60°) para paralelas y perpendiculares, compás para arcos y transportador solo para medir. Las líneas auxiliares se trazan finas; el resultado, más grueso. Combinando escuadra y cartabón se obtienen ángulos de 15°, 75°, 105°…</p>
+<h4 id="f1-2"><span class="hn">2</span>Mediatriz y perpendiculares</h4><p><b>Mediatriz</b> de AB: con centro en A y en B y el mismo radio (mayor que la mitad de AB) se trazan dos arcos que se cortan en P y Q; la recta PQ es la mediatriz y pasa por el punto medio M. Para la <b>perpendicular</b> a una recta por un punto, se traza un arco con centro en el punto que corte la recta en dos puntos y se halla la mediatriz de ellos.</p>
+<h4 id="f1-3"><span class="hn">3</span>Bisectriz y ángulos</h4><p><b>Bisectriz</b>: con centro en el vértice se traza un arco que corta los lados en 1 y 2; desde 1 y 2, con el mismo radio, dos arcos que se cortan en un punto X; VX es la bisectriz. Con compás: 60° (arco de radio igual al lado), 30° (bisectriz de 60°), 90° (perpendicular), 45° (bisectriz de 90°). Si el vértice queda fuera del papel, se usan paralelas a igual distancia de los lados.</p>
+<h4 id="f1-4"><span class="hn">4</span>Lugares geométricos</h4><p>La mediatriz, la bisectriz y la circunferencia son lugares geométricos. Otro importante es el <b>arco capaz</b>: el lugar de los puntos desde los que un segmento se ve con el mismo ángulo. Sirven para resolver problemas: por ejemplo, encontrar un punto que esté a igual distancia de dos pueblos (mediatriz) y a 5 km de un tercero (circunferencia).</p>
+<div class="box trap"><b>Cuidado</b> En la mediatriz los dos arcos deben tener el mismo radio; si no, los puntos no equidistan.</div>
+</div></div></details>
+<h2 id="img">En imágenes</h2><div class="figs2"><figure class="fig"><p class="ft">Mediatriz</p><svg viewBox="0 0 380 260" role="img" aria-label="Construcción de la mediatriz de un segmento" xmlns="http://www.w3.org/2000/svg" font-family="Atkinson Hyperlegible Next,Verdana,sans-serif" font-size="15"><line x1="90.0" y1="130.0" x2="290.0" y2="130.0" stroke="var(--fg,#16202a)" stroke-width="2.2" stroke-linecap="round"/><circle cx="90.0" cy="130.0" r="3.5" fill="var(--fg,#16202a)"/><text x="74.0" y="124.0" fill="var(--fg,#16202a)" font-size="12.5" text-anchor="start" font-weight="700">A</text><circle cx="290.0" cy="130.0" r="3.5" fill="var(--fg,#16202a)"/><text x="296.0" y="124.0" fill="var(--fg,#16202a)" font-size="12.5" text-anchor="start" font-weight="700">B</text><path d="M173.6,229.6 A130.0,130.0 0 0 0 173.6,30.4" fill="none" stroke="var(--muted,#53606b)" stroke-width="1" stroke-dasharray="4 3"/><path d="M206.4,30.4 A130.0,130.0 0 0 0 206.4,229.6" fill="none" stroke="var(--muted,#53606b)" stroke-width="1" stroke-dasharray="4 3"/><circle cx="190.0" cy="46.9" r="3.5" fill="var(--c4,#c2410c)"/><text x="198.0" y="50.9" fill="var(--c4,#c2410c)" font-size="12.5" text-anchor="start" font-weight="700">P</text><circle cx="190.0" cy="213.1" r="3.5" fill="var(--c4,#c2410c)"/><text x="198.0" y="217.1" fill="var(--c4,#c2410c)" font-size="12.5" text-anchor="start" font-weight="700">Q</text><line x1="190.0" y1="38.9" x2="190.0" y2="221.1" stroke="var(--tc,#1f4fd1)" stroke-width="2.2" stroke-linecap="round"/><circle cx="190.0" cy="130.0" r="3.5" fill="var(--tc,#1f4fd1)"/><text x="198.0" y="146.0" fill="var(--tc,#1f4fd1)" font-size="12.5" text-anchor="start" font-weight="700">M</text></svg><figcaption>Todos sus puntos equidistan de A y de B.</figcaption></figure><figure class="fig"><p class="ft">Bisectriz</p><svg viewBox="0 0 360 240" role="img" aria-label="Construcción de la bisectriz de un ángulo" xmlns="http://www.w3.org/2000/svg" font-family="Atkinson Hyperlegible Next,Verdana,sans-serif" font-size="15"><line x1="70.0" y1="210.0" x2="330.0" y2="210.0" stroke="var(--fg,#16202a)" stroke-width="2.2" stroke-linecap="round"/><line x1="70.0" y1="210.0" x2="237.1" y2="10.8" stroke="var(--fg,#16202a)" stroke-width="2.2" stroke-linecap="round"/><path d="M179.6,219.6 A110.0,110.0 0 0 0 133.1,119.9" fill="none" stroke="var(--muted,#53606b)" stroke-width="1" stroke-dasharray="4 3"/><circle cx="180.0" cy="210.0" r="3.5" fill="var(--c4,#c2410c)"/><text x="184.0" y="226.0" fill="var(--c4,#c2410c)" font-size="12.5" text-anchor="start" font-weight="700">1</text><circle cx="140.7" cy="125.7" r="3.5" fill="var(--c4,#c2410c)"/><text x="126.7" y="121.7" fill="var(--c4,#c2410c)" font-size="12.5" text-anchor="start" font-weight="700">2</text><path d="M220.0,140.7 A80.0,80.0 0 0 0 140.0,140.7" fill="none" stroke="var(--muted,#53606b)" stroke-width="1" stroke-dasharray="4 3"/><path d="M210.0,165.7 A80.0,80.0 0 0 0 210.0,85.7" fill="none" stroke="var(--muted,#53606b)" stroke-width="1" stroke-dasharray="4 3"/><line x1="70.0" y1="210.0" x2="296.6" y2="104.3" stroke="var(--tc,#1f4fd1)" stroke-width="2.2" stroke-linecap="round"/><circle cx="70.0" cy="210.0" r="3.5" fill="var(--fg,#16202a)"/><text x="56.0" y="214.0" fill="var(--fg,#16202a)" font-size="12.5" text-anchor="start" font-weight="700">V</text></svg><figcaption>Todos sus puntos equidistan de los dos lados del ángulo.</figcaption></figure></div>
+<h2 id="reel">Reel paso a paso</h2><p class="muted">Vídeo vertical hecho con código: se reproduce en la página y no se descarga. Activa la voz con 🔈 (usa la voz en español de tu navegador); hay pausa, repetir y velocidad.</p><article class="reel" data-reel="dt1-t1-trazados"></article><p style="text-align:center"><a href="reels.html">Ver todos los reels de la guía →</a></p>
+<h2 id="sim">Simulador interactivo</h2><div class="sim" data-sim="mediatriz"><p class="ft">Mediatriz y bisectriz</p><p class="muted">Cargando el simulador… (necesita JavaScript)</p></div><p class="muted">Mueve los puntos y el radio de los arcos: verás cómo se construye la mediatriz y comprobarás que cualquier punto suyo equidista de A y B.</p>
+<h2 id="ej">Ejemplos resueltos</h2><p class="muted">Intenta cada uno en papel antes de abrir la solución.</p>
+<div class="prob" id="ej1"><div class="enun"><p class="et">Ejemplo 1 · Lugar geométrico</p><p>Se quiere poner una farola a igual distancia de dos portales A y B. ¿Dónde puede ir?</p></div><details class="paso"><summary>✓ Ver la solución paso a paso</summary><div class="inner"><p class="sol-ok">En cualquier punto de la mediatriz del segmento AB.</p></div></details></div>
+<div class="prob" id="ej2"><div class="enun"><p class="et">Ejemplo 2 · Ángulos</p><p>¿Cómo trazarías un ángulo de 75° con escuadra y cartabón?</p></div><details class="paso"><summary>✓ Ver la solución paso a paso</summary><div class="inner"><p class="sol-ok">Sumando 45° (escuadra) y 30° (cartabón).</p></div></details></div>
+<div class="prob" id="ej3"><div class="enun"><p class="et">Ejemplo 3 · Circunferencia por tres puntos</p><p>¿Cómo hallas el centro de la circunferencia que pasa por tres puntos no alineados?</p></div><details class="paso"><summary>✓ Ver la solución paso a paso</summary><div class="inner"><p class="sol-ok">Es el corte de las mediatrices de dos de los segmentos que los unen (equidista de los tres).</p></div></details></div>
+<h2 id="test">Autoevaluación</h2><p class="muted">Elige una opción: verás por qué es correcta o por qué fallan las demás.</p><div class="quiz">
+<div class="qz"><p class="qq">La bisectriz equidista de…</p><button type="button" class="qz-o">un centro<span class="why">✗ Circunferencia.</span></button><button type="button" class="qz-o">nada<span class="why">✗ No.</span></button><button type="button" class="qz-o">los extremos de un segmento<span class="why">✗ Mediatriz.</span></button><button type="button" class="qz-o" data-ok>los lados del ángulo<span class="why">✓ Lugar geométrico.</span></button><p class="qz-res" aria-live="polite"></p></div>
+<div class="qz"><p class="qq">Con escuadra y cartabón NO se obtiene directamente…</p><button type="button" class="qz-o" data-ok>20°<span class="why">✓ No es combinación de 30, 45, 60, 90.</span></button><button type="button" class="qz-o">15°<span class="why">✗ 45 − 30.</span></button><button type="button" class="qz-o">105°<span class="why">✗ 60 + 45.</span></button><button type="button" class="qz-o">75°<span class="why">✗ 45 + 30.</span></button><p class="qz-res" aria-live="polite"></p></div>
+<div class="qz"><p class="qq">En la mediatriz, el radio de los arcos debe ser…</p><button type="button" class="qz-o" data-ok>mayor que la mitad del segmento<span class="why">✓ Para que se corten.</span></button><button type="button" class="qz-o">menor que la mitad<span class="why">✗ No se cortarían.</span></button><button type="button" class="qz-o">cualquiera<span class="why">✗ No.</span></button><button type="button" class="qz-o">cero<span class="why">✗ No.</span></button><p class="qz-res" aria-live="polite"></p></div>
+<div class="qz"><p class="qq">El ángulo de 60° con compás se obtiene…</p><button type="button" class="qz-o">no se puede<span class="why">✗ Sí.</span></button><button type="button" class="qz-o">con la bisectriz de 90°<span class="why">✗ 45°.</span></button><button type="button" class="qz-o" data-ok>con un arco de radio igual al lado desde ambos extremos<span class="why">✓ Triángulo equilátero.</span></button><button type="button" class="qz-o">con una mediatriz<span class="why">✗ 90°.</span></button><p class="qz-res" aria-live="polite"></p></div>
+</div><p class="quiz-total" aria-live="polite"></p><button type="button" class="btn quiz-reset">Volver a empezar el test</button>
+<h2 id="trucos">Trucos de examen y errores típicos</h2><div class="trucos"><div class="box key"><b>Trucos de examen</b><ul><li>Arcos auxiliares finos; resultado grueso.</li><li>Mismo radio desde los dos extremos.</li><li>Piensa en lugares geométricos para cada condición.</li></ul></div><div class="box trap"><b>Errores típicos</b><ul><li>Usar radios distintos en la mediatriz.</li><li>Medir ángulos con transportador cuando se pide construirlos.</li><li>Borrar las construcciones auxiliares (se valoran).</li></ul></div></div>
+<h2 id="videos">Vídeos del tema</h2><div class="vids"><p class="muted">Vídeos de YouTube de otros autores que explican lo mismo. Se cargan desde youtube-nocookie.com solo cuando pulsas. Compara siempre con lo de esta guía.</p><div class="vgrid">
+<p class="muted">Todavía no hemos encontrado un vídeo de este tema que cumpla nuestros criterios. Mientras tanto, usa el reel y el simulador.</p>
+</div></div>
+<h2 id="mas">Para ir más allá</h2><div class="mas"><p>Mira un plano de Cartagena: ¿dónde colocarías un punto equidistante del Teatro Romano, el puerto y la Muralla del Mar? Resuélvelo con mediatrices.</p></div>
+<div class="hecho-b"><button type="button" class="btn pri" data-hecho>Marcar este tema como estudiado</button><span class="muted">Se guarda solo en este navegador.</span></div>
+<nav class="pager" aria-label="Páginas"><a href="index.html"><small>← Volver</small>Portada de la guía</a><a class="nx" href="tema-02.html"><small>Siguiente →</small>T2 · Proporcionalidad, semejanza y escalas</a></nav>
+<p class="pie">Material de estudio personal, gratuito, no oficial y sin ánimo de lucro. Dibujo Técnico I · 1º Bachillerato.
+Basado en el currículo LOMLOE de la Región de Murcia (<a href="https://www.borm.es/eli/es-mc/d/2022/12/22/251/dof/spa/pdf" rel="noopener" target="_blank">Decreto 251/2022, BORM n.º 296 de 24/12/2022</a>).
+Página creada en diciembre de 2026. Sin cuentas, sin cookies y sin analítica: tu progreso se guarda solo en este navegador.
+<a href="../../../aviso.html">Aviso legal y privacidad</a>.</p>
+</main></div></body></html>
