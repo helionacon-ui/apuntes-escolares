@@ -1340,7 +1340,76 @@
        "nombre": "Segunda Lengua Extranjera: Francés",
        "color": "#1d4ed8",
        "icono": "🇫🇷",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/4/frances/",
+       "clave": "eso4-frances",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         12
+        ],
+        "A2": [
+         12
+        ],
+        "A3": [
+         1,
+         2,
+         3,
+         4,
+         6,
+         8,
+         9
+        ],
+        "A4": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "A5": [
+         5,
+         6,
+         10,
+         11
+        ],
+        "A6": [
+         7,
+         8,
+         10,
+         12
+        ],
+        "A7": [
+         3,
+         12
+        ],
+        "B1": [
+         10
+        ],
+        "B2": [
+         12
+        ],
+        "C1": [
+         9,
+         11
+        ],
+        "C2": [
+         11
+        ]
+       }
       }
      ]
     }
