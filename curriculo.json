@@ -1090,7 +1090,57 @@
        "nombre": "Educación en Valores Cívicos y Éticos",
        "color": "#0f766e",
        "icono": "🤝",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/3/valores/",
+       "clave": "eso3-valores",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         2
+        ],
+        "A3": [
+         3
+        ],
+        "A4": [
+         4
+        ],
+        "B1": [
+         5
+        ],
+        "B2": [
+         6
+        ],
+        "B3": [
+         7
+        ],
+        "B4": [
+         8
+        ],
+        "B5": [
+         9
+        ],
+        "B6": [
+         10
+        ],
+        "C1": [
+         11
+        ],
+        "C2": [
+         12
+        ]
+       }
       },
       {
        "id": "frances",
