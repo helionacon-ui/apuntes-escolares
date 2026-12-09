@@ -934,7 +934,61 @@
        "nombre": "Física y Química",
        "color": "#0369a1",
        "icono": "⚗️",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/4/fisica-quimica/",
+       "clave": "eso4-fisica-quimica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         8
+        ],
+        "B1": [
+         1
+        ],
+        "B2": [
+         2
+        ],
+        "B3": [
+         3
+        ],
+        "B4": [
+         4
+        ],
+        "C1": [
+         12
+        ],
+        "C2": [
+         12
+        ],
+        "D1": [
+         8,
+         9
+        ],
+        "D2": [
+         10
+        ],
+        "D3": [
+         9,
+         11
+        ],
+        "E1": [
+         5
+        ],
+        "E2": [
+         6,
+         7
+        ]
+       }
       },
       {
        "id": "economia",
