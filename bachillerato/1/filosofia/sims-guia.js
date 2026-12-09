@@ -61,7 +61,7 @@ S.validez = function (root) {
   wire(root, function () { var f = F[SV(root, 'f')], bad = 0, T = function (b) { return b ? 'V' : 'F'; };
     var h = '<table style="border-collapse:collapse;text-align:center"><tr><th>p</th><th>q</th><th>Premisa 1</th><th>Premisa 2</th><th>Conclusión</th></tr>';
     [[true, true], [true, false], [false, true], [false, false]].forEach(function (r) { var pr = f[1](r[0], r[1]), c = f[2](r[0], r[1]), mal = pr[0] && pr[1] && !c; if (mal) bad++;
-      h += '<tr style="' + (mal ? 'background:' + CSS.c5 + '33' : pr[0] && pr[1] ? 'background:' + CSS.ac + '22' : '') + '">' + [r[0], r[1], pr[0], pr[1], c].map(function (x) { return '<td style="padding:3px 12px;border:1px solid #8884">' + T(x) + '</td>'; }).join('') + '</tr>'; });
+      h += '<tr style="' + (mal ? 'background:rgba(239,68,68,.22)' : pr[0] && pr[1] ? 'background:rgba(34,197,94,.16)' : '') + '">' + [r[0], r[1], pr[0], pr[1], c].map(function (x) { return '<td style="padding:3px 12px;border:1px solid #8884">' + T(x) + '</td>'; }).join('') + '</tr>'; });
     h += '</table><p>' + (bad ? '✗ <b>Inválido:</b> hay una fila con las premisas verdaderas y la conclusión falsa (en rojo).' : '✓ <b>Válido:</b> siempre que las premisas son verdaderas (filas sombreadas), la conclusión también.') + '</p>';
     $(root, '[data-out]').innerHTML = h; });
 };

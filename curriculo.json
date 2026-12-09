@@ -1130,7 +1130,57 @@
        "nombre": "Biología, Geología y Ciencias Ambientales",
        "color": "#16a34a",
        "icono": "🧬",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "bachillerato/1/biologia/",
+       "clave": "bach1-biologia",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "B1": [
+         2
+        ],
+        "B2": [
+         3
+        ],
+        "C1": [
+         4
+        ],
+        "D1": [
+         5
+        ],
+        "D2": [
+         6
+        ],
+        "D3": [
+         7
+        ],
+        "D4": [
+         8
+        ],
+        "E1": [
+         9
+        ],
+        "E2": [
+         10
+        ],
+        "F1": [
+         11
+        ],
+        "G1": [
+         12
+        ]
+       }
       },
       {
        "id": "dibujo-tecnico",
