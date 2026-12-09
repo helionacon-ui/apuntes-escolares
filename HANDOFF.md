@@ -44,6 +44,7 @@ Fase 0 (hecha): portal + plantilla común + guía piloto de Matemáticas II. Fas
 - Guía Geografía e Historia 4.º ESO publicada (scripts/gen/gh4e; sims reutilizados de hmc1 + espana19, restauracion, republica; vídeos verificados en los 12 temas). Siguiente: Biología y Geología 4.º ESO.
 - Guía Biología y Geología 4.º ESO publicada (scripts/gen/bg4e; sims de bgca1 + bio2 (osmosis, ciclo, complementaria, punnett, pcr) + nuevo «seleccion»; vídeos en los 12 temas). Siguiente: Física y Química 4.º ESO.
 - Guía Física y Química 4.º ESO publicada (scripts/gen/fq4e; sims de fq1 + nuevos reaccion, ph, mcu, flota; vídeos en los 12 temas, canal AntonioProfe con serie de 4.º ESO). Siguiente: Economía 4.º ESO.
+- Guía Economía y Emprendimiento 4.º ESO publicada (scripts/gen/eco4e; sims de eco1 + nuevos scamper, forma, presupuesto, lienzo; faltan vídeos en t07 y t08). Siguiente: Latín 4.º ESO.
 - Corrección general: el test de cada tema mostraba siempre la respuesta correcta en primer lugar. `genera_guia.py` ahora baraja las opciones con semilla fija (el texto de la pregunta) y la función `quiz()` de cada `sims-guia.js` baraja al cargar. Todas las guías regeneradas.
 - Portal con las 111 materias-curso; disponibles Matemáticas II, MACCSS II, Física, Química, Lengua II, Inglés II, Historia de España, Biología, Historia de la Filosofía, Dibujo Técnico II, Empresa y Diseño de Modelos de Negocio, Geografía, Historia del Arte, Latín II y Griego II, Tecnología e Ingeniería II, Matemáticas I, MACCSS I, Física y Química 1.º, Lengua I, Inglés I; el resto «En preparación».
 

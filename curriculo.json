@@ -995,7 +995,56 @@
        "nombre": "Economía",
        "color": "#047857",
        "icono": "💶",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/4/economia/",
+       "clave": "eso4-economia",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         12
+        ],
+        "B1": [
+         2
+        ],
+        "B2": [
+         3,
+         4
+        ],
+        "B3": [
+         5,
+         6
+        ],
+        "B4": [
+         7
+        ],
+        "C1": [
+         8
+        ],
+        "C2": [
+         9
+        ],
+        "D1": [
+         10
+        ],
+        "D2": [
+         11
+        ],
+        "D3": [
+         12
+        ]
+       }
       },
       {
        "id": "latin",
