@@ -234,7 +234,7 @@ S.verbo = function (root) {
     var raiz = m[1], c = m[2], conj = c === 'ar' ? '1.ª' : c === 'er' ? '2.ª' : '3.ª', D = TIEMPOS[t][c];
     var aviso = IRREG[v] ? '<br>⚠ <b>' + esc(v) + '</b> es irregular: algunas formas reales son distintas (por ejemplo, ' + ({ ser: 'soy, fui', ir: 'voy, fui', tener: 'tengo, tuve', hacer: 'hago, hice', decir: 'digo, dije', jugar: 'juego', pensar: 'pienso', dormir: 'duermo, durmió', andar: 'anduve', poder: 'puedo, pude', querer: 'quiero, quise', venir: 'vengo, vine', poner: 'pongo, puse', saber: 'sé, supe', estar: 'estoy, estuve', dar: 'doy, di', ver: 'veo, vi', salir: 'salgo, saldré' }[v] || 'mira el diccionario') + '). Aquí ves cómo sería si fuera regular.' : '';
     $(root, '[data-out]').innerHTML = '<b>' + esc(v) + '</b> · ' + conj + ' conjugación · ' + t + (t === 'presente de subjuntivo' ? ' (modo subjuntivo)' : ' (modo indicativo)') + '<br>' +
-      PERS.map(function (p, i) { return '<span class="muted" style="display:inline-block;width:8.5em">' + p + '</span><b>' + esc(raiz) + '</b><span style="color:' + CSS.c4 + ';font-weight:700">' + D[i] + '</span>'; }).join('<br>') +
+      PERS.map(function (p, i) { return '<span class="muted" style="display:inline-block;width:8.5em">' + p + '</span><span style="color:var(--fg);font-weight:700">' + esc(raiz) + '</span><span style="color:' + CSS.c4 + ';font-weight:700">' + D[i] + '</span>'; }).join('<br>') +
       '<br><span class="muted">En negro, la raíz; en naranja, la desinencia (persona, número, tiempo y modo).</span>' + aviso; });
 };
 
