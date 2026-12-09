@@ -1,0 +1,1125 @@
+{
+ "nombre": "Apuntes Escolares",
+ "base": "Currículo LOMLOE de la Región de Murcia",
+ "etapas": [
+  {
+   "id": "primaria",
+   "nombre": "Primaria",
+   "color": "#1f9d55",
+   "decreto": "Decreto 209/2022 (BORM n.º 267, 18/11/2022)",
+   "decreto_url": "https://www.borm.es/eli/es-mc/d/2022/11/17/209/dof/spa/pdf",
+   "cursos": [
+    {
+     "id": "primaria-1",
+     "n": 1,
+     "nombre": "1º de Primaria",
+     "nivel": "p12",
+     "materias": [
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "conocimiento-medio",
+       "nombre": "Conocimiento del Medio Natural, Social y Cultural",
+       "color": "#15803d",
+       "icono": "🌍",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "artistica",
+       "nombre": "Educación Artística",
+       "color": "#e11d48",
+       "icono": "🎨",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      }
+     ]
+    },
+    {
+     "id": "primaria-2",
+     "n": 2,
+     "nombre": "2º de Primaria",
+     "nivel": "p12",
+     "materias": [
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "conocimiento-medio",
+       "nombre": "Conocimiento del Medio Natural, Social y Cultural",
+       "color": "#15803d",
+       "icono": "🌍",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "artistica",
+       "nombre": "Educación Artística",
+       "color": "#e11d48",
+       "icono": "🎨",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      }
+     ]
+    },
+    {
+     "id": "primaria-3",
+     "n": 3,
+     "nombre": "3º de Primaria",
+     "nivel": "p34",
+     "materias": [
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "conocimiento-medio",
+       "nombre": "Conocimiento del Medio Natural, Social y Cultural",
+       "color": "#15803d",
+       "icono": "🌍",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "artistica",
+       "nombre": "Educación Artística",
+       "color": "#e11d48",
+       "icono": "🎨",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      }
+     ]
+    },
+    {
+     "id": "primaria-4",
+     "n": 4,
+     "nombre": "4º de Primaria",
+     "nivel": "p34",
+     "materias": [
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "conocimiento-medio",
+       "nombre": "Conocimiento del Medio Natural, Social y Cultural",
+       "color": "#15803d",
+       "icono": "🌍",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "artistica",
+       "nombre": "Educación Artística",
+       "color": "#e11d48",
+       "icono": "🎨",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      }
+     ]
+    },
+    {
+     "id": "primaria-5",
+     "n": 5,
+     "nombre": "5º de Primaria",
+     "nivel": "p56",
+     "materias": [
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "conocimiento-medio",
+       "nombre": "Conocimiento del Medio Natural, Social y Cultural",
+       "color": "#15803d",
+       "icono": "🌍",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "artistica",
+       "nombre": "Educación Artística",
+       "color": "#e11d48",
+       "icono": "🎨",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      },
+      {
+       "id": "valores",
+       "nombre": "Educación en Valores Cívicos y Éticos",
+       "color": "#0f766e",
+       "icono": "🤝",
+       "estado": "pendiente"
+      }
+     ]
+    },
+    {
+     "id": "primaria-6",
+     "n": 6,
+     "nombre": "6º de Primaria",
+     "nivel": "p56",
+     "materias": [
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "conocimiento-medio",
+       "nombre": "Conocimiento del Medio Natural, Social y Cultural",
+       "color": "#15803d",
+       "icono": "🌍",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "artistica",
+       "nombre": "Educación Artística",
+       "color": "#e11d48",
+       "icono": "🎨",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eso",
+   "nombre": "ESO",
+   "color": "#d97706",
+   "decreto": "Decreto 235/2022 (BORM n.º 283, 09/12/2022)",
+   "decreto_url": "https://www.borm.es/services/anuncio/ano/2022/numero/6346/pdf",
+   "cursos": [
+    {
+     "id": "eso-1",
+     "n": 1,
+     "nombre": "1º de ESO",
+     "nivel": "eso12",
+     "materias": [
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "biologia",
+       "nombre": "Biología y Geología",
+       "color": "#16a34a",
+       "icono": "🧬",
+       "estado": "pendiente"
+      },
+      {
+       "id": "geografia-historia",
+       "nombre": "Geografía e Historia",
+       "color": "#a16207",
+       "icono": "🗺️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "musica",
+       "nombre": "Música",
+       "color": "#db2777",
+       "icono": "🎵",
+       "estado": "pendiente"
+      },
+      {
+       "id": "plastica",
+       "nombre": "Educación Plástica, Visual y Audiovisual",
+       "color": "#e11d48",
+       "icono": "🖌️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "tecnologia",
+       "nombre": "Tecnología y Digitalización",
+       "color": "#475569",
+       "icono": "⚙️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      },
+      {
+       "id": "frances",
+       "nombre": "Segunda Lengua Extranjera: Francés",
+       "color": "#1d4ed8",
+       "icono": "🇫🇷",
+       "estado": "pendiente"
+      }
+     ]
+    },
+    {
+     "id": "eso-2",
+     "n": 2,
+     "nombre": "2º de ESO",
+     "nivel": "eso12",
+     "materias": [
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "fisica-quimica",
+       "nombre": "Física y Química",
+       "color": "#0369a1",
+       "icono": "⚗️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "geografia-historia",
+       "nombre": "Geografía e Historia",
+       "color": "#a16207",
+       "icono": "🗺️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "musica",
+       "nombre": "Música",
+       "color": "#db2777",
+       "icono": "🎵",
+       "estado": "pendiente"
+      },
+      {
+       "id": "tecnologia",
+       "nombre": "Tecnología y Digitalización",
+       "color": "#475569",
+       "icono": "⚙️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      },
+      {
+       "id": "frances",
+       "nombre": "Segunda Lengua Extranjera: Francés",
+       "color": "#1d4ed8",
+       "icono": "🇫🇷",
+       "estado": "pendiente"
+      }
+     ]
+    },
+    {
+     "id": "eso-3",
+     "n": 3,
+     "nombre": "3º de ESO",
+     "nivel": "eso34",
+     "materias": [
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "biologia",
+       "nombre": "Biología y Geología",
+       "color": "#16a34a",
+       "icono": "🧬",
+       "estado": "pendiente"
+      },
+      {
+       "id": "fisica-quimica",
+       "nombre": "Física y Química",
+       "color": "#0369a1",
+       "icono": "⚗️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "geografia-historia",
+       "nombre": "Geografía e Historia",
+       "color": "#a16207",
+       "icono": "🗺️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "plastica",
+       "nombre": "Educación Plástica, Visual y Audiovisual",
+       "color": "#e11d48",
+       "icono": "🖌️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "tecnologia",
+       "nombre": "Tecnología y Digitalización",
+       "color": "#475569",
+       "icono": "⚙️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      },
+      {
+       "id": "valores",
+       "nombre": "Educación en Valores Cívicos y Éticos",
+       "color": "#0f766e",
+       "icono": "🤝",
+       "estado": "pendiente"
+      },
+      {
+       "id": "frances",
+       "nombre": "Segunda Lengua Extranjera: Francés",
+       "color": "#1d4ed8",
+       "icono": "🇫🇷",
+       "estado": "pendiente"
+      }
+     ]
+    },
+    {
+     "id": "eso-4",
+     "n": 4,
+     "nombre": "4º de ESO",
+     "nivel": "eso34",
+     "materias": [
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "geografia-historia",
+       "nombre": "Geografía e Historia",
+       "color": "#a16207",
+       "icono": "🗺️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "biologia",
+       "nombre": "Biología y Geología",
+       "color": "#16a34a",
+       "icono": "🧬",
+       "estado": "pendiente"
+      },
+      {
+       "id": "fisica-quimica",
+       "nombre": "Física y Química",
+       "color": "#0369a1",
+       "icono": "⚗️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "economia",
+       "nombre": "Economía",
+       "color": "#047857",
+       "icono": "💶",
+       "estado": "pendiente"
+      },
+      {
+       "id": "latin",
+       "nombre": "Latín",
+       "color": "#9f1239",
+       "icono": "🏺",
+       "estado": "pendiente"
+      },
+      {
+       "id": "tecnologia",
+       "nombre": "Tecnología y Digitalización",
+       "color": "#475569",
+       "icono": "⚙️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "musica",
+       "nombre": "Música",
+       "color": "#db2777",
+       "icono": "🎵",
+       "estado": "pendiente"
+      },
+      {
+       "id": "plastica",
+       "nombre": "Educación Plástica, Visual y Audiovisual",
+       "color": "#e11d48",
+       "icono": "🖌️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      },
+      {
+       "id": "frances",
+       "nombre": "Segunda Lengua Extranjera: Francés",
+       "color": "#1d4ed8",
+       "icono": "🇫🇷",
+       "estado": "pendiente"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bachillerato",
+   "nombre": "Bachillerato",
+   "color": "#1f4fd1",
+   "decreto": "Decreto 251/2022 (BORM n.º 296, 24/12/2022)",
+   "decreto_url": "https://www.borm.es/eli/es-mc/d/2022/12/22/251/dof/spa/pdf",
+   "cursos": [
+    {
+     "id": "bachillerato-1",
+     "n": 1,
+     "nombre": "1º de Bachillerato",
+     "nivel": "bach",
+     "materias": [
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas I",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "matematicas-ccss",
+       "nombre": "Matemáticas Aplicadas a las CC. SS. I",
+       "color": "#7a4fd6",
+       "icono": "📊",
+       "estado": "pendiente"
+      },
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura I",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés I",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "instrumental": true
+      },
+      {
+       "id": "filosofia",
+       "nombre": "Filosofía",
+       "color": "#6b21a8",
+       "icono": "💭",
+       "estado": "pendiente"
+      },
+      {
+       "id": "fisica-quimica",
+       "nombre": "Física y Química",
+       "color": "#0369a1",
+       "icono": "⚗️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "biologia",
+       "nombre": "Biología y Geología",
+       "color": "#16a34a",
+       "icono": "🧬",
+       "estado": "pendiente"
+      },
+      {
+       "id": "dibujo-tecnico",
+       "nombre": "Dibujo Técnico I",
+       "color": "#57534e",
+       "icono": "📐",
+       "estado": "pendiente"
+      },
+      {
+       "id": "tecnologia-ingenieria",
+       "nombre": "Tecnología e Ingeniería I",
+       "color": "#334155",
+       "icono": "🛠️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "economia",
+       "nombre": "Economía",
+       "color": "#047857",
+       "icono": "💶",
+       "estado": "pendiente"
+      },
+      {
+       "id": "historia-mundo",
+       "nombre": "Historia del Mundo Contemporáneo",
+       "color": "#92400e",
+       "icono": "🕰️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "latin",
+       "nombre": "Latín I",
+       "color": "#9f1239",
+       "icono": "🏺",
+       "estado": "pendiente"
+      },
+      {
+       "id": "griego",
+       "nombre": "Griego I",
+       "color": "#be123c",
+       "icono": "🏛",
+       "estado": "pendiente"
+      },
+      {
+       "id": "literatura-universal",
+       "nombre": "Literatura Universal",
+       "color": "#b91c1c",
+       "icono": "✒️",
+       "estado": "pendiente"
+      },
+      {
+       "id": "ed-fisica",
+       "nombre": "Educación Física",
+       "color": "#ea580c",
+       "icono": "🏃",
+       "estado": "pendiente"
+      }
+     ]
+    },
+    {
+     "id": "bachillerato-2",
+     "n": 2,
+     "nombre": "2º de Bachillerato",
+     "nivel": "bach",
+     "materias": [
+      {
+       "id": "matematicas",
+       "nombre": "Matemáticas II",
+       "color": "#5b3fd6",
+       "icono": "➗",
+       "estado": "lista",
+       "pau": true,
+       "instrumental": true,
+       "url": "bachillerato/2/matematicas/",
+       "clave": "bach2-matematicas",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         2,
+         4
+        ],
+        "A2": [
+         1,
+         2
+        ],
+        "B1": [
+         4,
+         6,
+         10
+        ],
+        "B2": [
+         10
+        ],
+        "B3": [
+         9,
+         10
+        ],
+        "B4": [
+         11
+        ],
+        "B5": [
+         7,
+         8
+        ],
+        "B6": [
+         7,
+         8
+        ],
+        "B7": [
+         8
+        ],
+        "C1": [
+         4
+        ],
+        "C2": [
+         5,
+         6
+        ],
+        "C3": [
+         5
+        ],
+        "C4": [
+         5
+        ],
+        "C5": [
+         6
+        ],
+        "C6": [
+         6
+        ],
+        "C7": [
+         4
+        ],
+        "D1": [
+         1,
+         8
+        ],
+        "D2": [
+         7,
+         8
+        ],
+        "D3": [
+         3
+        ],
+        "D4": [
+         3
+        ],
+        "D5": [
+         2,
+         3
+        ],
+        "D6": [
+         7,
+         8
+        ],
+        "D7": [
+         1,
+         3
+        ],
+        "E1": [
+         11
+        ],
+        "E2": [
+         11
+        ],
+        "E3": [
+         12
+        ],
+        "E4": [
+         12
+        ],
+        "F1": [
+         8
+        ],
+        "F2": [
+         3,
+         6
+        ],
+        "F3": [
+         7,
+         11
+        ]
+       }
+      },
+      {
+       "id": "matematicas-ccss",
+       "nombre": "Matemáticas Aplicadas a las CC. SS. II",
+       "color": "#7a4fd6",
+       "icono": "📊",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "lengua",
+       "nombre": "Lengua Castellana y Literatura II",
+       "color": "#c2410c",
+       "icono": "📖",
+       "estado": "pendiente",
+       "pau": true,
+       "instrumental": true
+      },
+      {
+       "id": "ingles",
+       "nombre": "Lengua Extranjera: Inglés II",
+       "color": "#0e7490",
+       "icono": "🇬🇧",
+       "estado": "pendiente",
+       "pau": true,
+       "instrumental": true
+      },
+      {
+       "id": "historia-espana",
+       "nombre": "Historia de España",
+       "color": "#b45309",
+       "icono": "🏛️",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "historia-filosofia",
+       "nombre": "Historia de la Filosofía",
+       "color": "#7e22ce",
+       "icono": "🦉",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "fisica",
+       "nombre": "Física",
+       "color": "#0284c7",
+       "icono": "🧲",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "quimica",
+       "nombre": "Química",
+       "color": "#0891b2",
+       "icono": "🧪",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "biologia",
+       "nombre": "Biología y Geología",
+       "color": "#16a34a",
+       "icono": "🧬",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "dibujo-tecnico",
+       "nombre": "Dibujo Técnico II",
+       "color": "#57534e",
+       "icono": "📐",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "tecnologia-ingenieria",
+       "nombre": "Tecnología e Ingeniería II",
+       "color": "#334155",
+       "icono": "🛠️",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "empresa",
+       "nombre": "Empresa y Diseño de Modelos de Negocio",
+       "color": "#065f46",
+       "icono": "🏢",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "geografia",
+       "nombre": "Geografía",
+       "color": "#a16207",
+       "icono": "⛰️",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "historia-arte",
+       "nombre": "Historia del Arte",
+       "color": "#9d174d",
+       "icono": "🎨",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "latin",
+       "nombre": "Latín II",
+       "color": "#9f1239",
+       "icono": "🏺",
+       "estado": "pendiente",
+       "pau": true
+      },
+      {
+       "id": "griego",
+       "nombre": "Griego II",
+       "color": "#be123c",
+       "icono": "🏛",
+       "estado": "pendiente",
+       "pau": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": [
+  {
+   "rama": "Matemáticas",
+   "pasos": [
+    "Matemáticas (Primaria)",
+    "Matemáticas (ESO)",
+    "Matemáticas I y II",
+    "Grados de Matemáticas, Ingeniería, Física, Economía…"
+   ]
+  },
+  {
+   "rama": "Lengua",
+   "pasos": [
+    "Lengua (Primaria)",
+    "Lengua y Literatura (ESO)",
+    "Lengua I y II",
+    "Filología, Periodismo, Derecho, Magisterio…"
+   ]
+  },
+  {
+   "rama": "Ciencias",
+   "pasos": [
+    "Conocimiento del Medio",
+    "Biología y Geología · Física y Química",
+    "Física, Química, Biología",
+    "Medicina, Biología, Química, Ingenierías…"
+   ]
+  },
+  {
+   "rama": "Humanidades",
+   "pasos": [
+    "Conocimiento del Medio",
+    "Geografía e Historia",
+    "Historia, Filosofía, Latín, Griego, Arte",
+    "Historia, Filosofía, Bellas Artes, Arqueología…"
+   ]
+  },
+  {
+   "rama": "Tecnología",
+   "pasos": [
+    "Conocimiento del Medio",
+    "Tecnología y Digitalización",
+    "Tecnología e Ingeniería, Dibujo Técnico",
+    "Ingenierías, Arquitectura, Informática…"
+   ]
+  }
+ ]
+}

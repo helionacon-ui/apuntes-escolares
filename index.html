@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apuntes Escolares · Guías de estudio gratuitas de Primaria, ESO y Bachillerato</title>
+<meta name="description" content="Guías de estudio gratuitas de 1º de Primaria a 2º de Bachillerato basadas en el currículo LOMLOE de la Región de Murcia: explicaciones desde cero, reels, simuladores, ejemplos resueltos y exámenes.">
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");var o={cuaderno:1,poster:1,parciales:1};if(p==="min"||o[p])d.setAttribute("data-piel",p);var t=s.getItem("apuntes-tema");if(o[p])t="dark";if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);d.style.setProperty("--mc","#1f4fd1");d.setAttribute("data-nivel","bach")}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="comun/guia.css?v=20261209a">
+<link rel="stylesheet" href="comun/piel.css?v=20261209a">
+<link rel="stylesheet" href="comun/piel-temas.css?v=20261209a">
+<meta name="theme-color" content="#1f4fd1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>window.AE = {raiz: '', nivel: 'bach', materia: {id: 'portal', nombre: 'Portal', color: '#1f4fd1', icono: 'ᛃ', fondo: ['∑', '✎', 'π', '★', 'A', '∞']}, guia: {}, temas: [], extra: []};</script>
+<script defer src="comun/asig-nav.js?v=20261209a"></script>
+<script defer src="comun/piel.js?v=20261209a"></script>
+<script defer src="comun/guia.js?v=20261209a"></script>
+<script defer src="comun/sugerencias.js?v=20261209a"></script>
+<style>
+:root{--pc:#1f4fd1}
+[data-theme=dark]{--pc:#7ea4ff}
+.portal{max-width:1180px;margin:0 auto;padding:10px 22px 60px}
+.hero{display:grid;grid-template-columns:1fr;gap:10px;padding:26px 0 8px}
+.hero h1{font-size:clamp(1.9em,4.5vw,2.8em);line-height:1.15;margin:0}
+.hero h1 span{color:var(--pc)}
+.hero p{max-width:66ch;margin:0}
+.busca{display:flex;align-items:center;gap:8px;max-width:640px;margin:14px 0 4px;border:2px solid var(--pc);border-radius:999px;padding:6px 8px 6px 18px;background:var(--surface)}
+.busca input{flex:1;font:inherit;font-size:1em;border:0;background:transparent;color:var(--fg);outline:none;min-width:0}
+.busca button{font:700 20px/1 var(--body);border:0;background:transparent;color:var(--muted);cursor:pointer;width:40px;height:40px;border-radius:50%}
+.busca button:hover{background:color-mix(in srgb,var(--pc) 12%,transparent)}
+#res{list-style:none;padding:0;margin:6px 0 0;max-width:760px}
+#res li a{display:block;padding:10px 14px;border-radius:12px;text-decoration:none;color:var(--fg)}
+#res li a:hover{background:color-mix(in srgb,var(--pc) 10%,transparent)}
+#res small{display:block;color:var(--muted);font-size:.8em}
+.sigue{display:none;align-items:center;gap:14px;padding:14px 18px;border-radius:16px;border:1px solid var(--line);background:var(--surface);text-decoration:none;color:var(--fg);max-width:640px;margin:14px 0;box-shadow:var(--shadow)}
+.sigue.on{display:flex}
+.sigue .ic{font-size:1.6em;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.sigue small{display:block;color:var(--muted)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 10px}
+.tabs button,.filtros button{font:700 15px/1 var(--body);padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;min-height:44px}
+.tabs button.on{background:var(--ec,var(--pc));border-color:transparent;color:#fff}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.filtros button{font-size:13.5px;padding:8px 13px;min-height:38px}
+.filtros button.on{border-color:var(--pc);background:color-mix(in srgb,var(--pc) 12%,transparent)}
+.cursos{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.cursos a{font:700 14px/1 var(--body);padding:10px 14px;border-radius:12px;border:1px solid var(--line);text-decoration:none;color:var(--fg);background:var(--surface)}
+.curso{margin:24px 0 8px;scroll-margin-top:80px}
+.curso h3{margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.mats{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.mat{position:relative;display:flex;flex-direction:column;gap:6px;padding:14px 16px 14px 18px;border-radius:16px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none;border-left:6px solid var(--c)}
+.mat.lista{box-shadow:var(--shadow)}
+.mat.lista:hover{border-color:var(--c)}
+.mat.pend{opacity:.72}
+.mat .mt{display:flex;gap:10px;align-items:flex-start;font-weight:700;line-height:1.3;padding-right:28px}
+.mat .mi{font-size:1.3em;line-height:1}
+.mat .bd{display:flex;flex-wrap:wrap;gap:5px}
+.mat .bd span{font:700 11.5px/1 var(--mono);padding:5px 8px;border-radius:999px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--fg)}
+.mat .bd span.ok{background:var(--ok,#15803d);color:#fff}
+.mat .fav{position:absolute;top:8px;right:8px;border:0;background:transparent;font-size:20px;cursor:pointer;color:var(--muted);width:36px;height:36px;border-radius:50%}
+.mat .fav.on{color:#e0a100}
+.mat .pr{height:6px;border-radius:999px;background:color-mix(in srgb,var(--c) 15%,transparent);overflow:hidden}
+.mat .pr i{display:block;height:100%;background:var(--c)}
+.mapa{display:grid;gap:10px;margin:14px 0}
+.ruta{display:grid;grid-template-columns:130px repeat(4,1fr);gap:8px;align-items:stretch}
+.ruta b{align-self:center}
+.ruta span{position:relative;padding:10px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--line);font-size:.82em;line-height:1.45}
+.ruta span:not(:last-child)::after{content:'→';position:absolute;right:-14px;top:50%;transform:translateY(-50%);color:var(--pc);font-weight:800}
+.ruta.h span{background:transparent;border:0;font:800 12px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--pc)}
+.ruta.h span::after{content:none}
+@media (max-width:760px){.ruta{grid-template-columns:1fr 1fr}.ruta b{grid-column:1/-1}.ruta.h{display:none}.ruta span::after{content:none!important}}
+.vacio{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="portal">
+<section class="hero">
+  <p class="kick">Gratis · sin cuentas · sin anuncios</p>
+  <h1>Apuntes <span>Escolares</span></h1>
+  <p>Guías para estudiar de <b>1º de Primaria a 2º de Bachillerato</b>, basadas en el currículo LOMLOE de la Región de Murcia. Cada tema se explica desde cero y trae reels, simuladores, ejemplos resueltos y un test.</p>
+  <div class="busca" role="search"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Busca un tema: matrices, Bayes, derivadas…" aria-label="Buscar en todas las guías" autocomplete="off"><button type="button" id="qx" aria-label="Borrar la búsqueda" hidden>×</button></div>
+  <ul id="res" aria-live="polite"></ul>
+  <a class="sigue" id="sigue" href="#"><span class="ic" aria-hidden="true"></span><span><small>Continuar donde lo dejé</small><b></b><small></small></span></a>
+</section>
+
+<h2 id="cursos">Elige tu etapa y tu curso</h2>
+<div class="tabs" id="etapas" role="tablist" aria-label="Etapas"></div>
+<div class="filtros" id="filtros" role="group" aria-label="Filtros">
+  <button type="button" data-f="todas" class="on">Todas las materias</button>
+  <button type="button" data-f="lista">Solo guías disponibles</button>
+  <button type="button" data-f="fav">★ Mis favoritas</button>
+  <button type="button" data-f="pau">Materias de la PAU</button>
+  <button type="button" data-f="instr">Instrumentales</button>
+</div>
+<div id="vista"></div>
+
+<h2 id="mapa">Del cole a la uni</h2>
+<p>Así se encadenan las materias: lo que aprendes en Primaria es la base de la ESO, y la ESO la del Bachillerato y la universidad.</p>
+<div class="mapa" id="mapa-r"></div>
+
+<h2 id="sobre">Sobre esta web</h2>
+<p class="aviso">Material de estudio <b>personal, gratuito, no oficial y sin ánimo de lucro</b>. No pertenece a ningún centro ni administración educativa. Basado en el currículo LOMLOE de la Región de Murcia (<a href="https://www.borm.es/eli/es-mc/d/2022/11/17/209/dof/spa/pdf" rel="noopener" target="_blank">Decreto 209/2022</a>, <a href="https://www.borm.es/services/anuncio/ano/2022/numero/6346/pdf" rel="noopener" target="_blank">Decreto 235/2022</a> y <a href="https://www.borm.es/eli/es-mc/d/2022/12/22/251/dof/spa/pdf" rel="noopener" target="_blank">Decreto 251/2022</a>). Página creada en diciembre de 2026.
+Sin cuentas, sin cookies y sin analítica: tus favoritas y tu progreso se guardan solo en este navegador. <a href="aviso.html">Aviso legal y privacidad</a> · <a href="estilos.html">Cambiar el estilo</a>.</p>
+</div>
+<script>
+(function () {
+  'use strict';
+  var KF = 'ae-favs', KP = 'ae-progreso', KU = 'ae-ultimo', KE = 'ae-etapa';
+  function lee(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
+  function guarda(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  var CUR = null, filtro = 'todas', etapa = null, favs = lee(KF, []), prog = lee(KP, {});
+
+  /* continuar donde lo dejé */
+  var u = lee(KU, null), sg = document.getElementById('sigue');
+  if (u && u.u) { sg.href = u.u; sg.classList.add('on'); sg.querySelector('.ic').textContent = u.i || '▶'; sg.querySelector('.ic').style.background = u.col || 'var(--pc)';
+    sg.querySelector('b').textContent = u.t || u.n; sg.querySelector('small:last-child').textContent = (u.n || '') + ' · ' + (u.c || ''); }
+
+  function pinta() {
+    if (!CUR) return;
+    var E = CUR.etapas.filter(function (e) { return e.id === etapa; })[0], h = '';
+    h += '<div class="cursos">' + E.cursos.map(function (c) { return '<a href="#' + c.id + '">' + esc(c.nombre) + '</a>'; }).join('') + '</div>';
+    E.cursos.forEach(function (C) {
+      var ms = C.materias.filter(function (m) {
+        var k = C.id + '/' + m.id;
+        return filtro === 'todas' || (filtro === 'lista' && m.estado === 'lista') || (filtro === 'fav' && favs.indexOf(k) >= 0) || (filtro === 'pau' && m.pau) || (filtro === 'instr' && m.instrumental);
+      });
+      h += '<section class="curso" id="' + C.id + '"><h3>' + esc(C.nombre) + '</h3>';
+      if (!ms.length) h += '<p class="vacio">Ninguna materia con este filtro en este curso.</p>';
+      h += '<div class="mats">' + ms.map(function (m) {
+        var k = C.id + '/' + m.id, lista = m.estado === 'lista', p = lista && m.clave ? prog[m.clave] || {} : {}, hechos = Object.keys(p).filter(function (x) { return /^tema-/.test(x); }).length;
+        var bd = lista ? '<span class="ok">Disponible</span>' + (m.temas ? '<span>' + m.temas + ' temas</span>' : '') + '<span>▶ reels</span><span>🎛 simuladores</span>' + (m.pau ? '<span>★ PAU resueltas</span>' : '') : '<span>En preparación</span>' + (m.pau ? '<span>PAU</span>' : '');
+        var tag = lista ? 'a' : 'div', href = lista ? ' href="' + esc(m.url) + 'index.html"' : '';
+        return '<' + tag + ' class="mat ' + (lista ? 'lista' : 'pend') + '"' + href + ' style="--c:' + m.color + '"><span class="mt"><span class="mi" aria-hidden="true">' + m.icono + '</span>' + esc(m.nombre) + '</span><span class="bd">' + bd + '</span>' +
+          (lista && m.temas ? '<span class="pr" title="Tu progreso"><i style="width:' + Math.round(100 * hechos / m.temas) + '%"></i></span>' : '') +
+          '<button type="button" class="fav' + (favs.indexOf(k) >= 0 ? ' on' : '') + '" data-k="' + k + '" aria-pressed="' + (favs.indexOf(k) >= 0) + '" aria-label="Marcar ' + esc(m.nombre) + ' como favorita">★</button></' + tag + '>';
+      }).join('') + '</div></section>';
+    });
+    var v = document.getElementById('vista'); v.innerHTML = h;
+    [].forEach.call(v.querySelectorAll('.fav'), function (b) { b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); var k = b.getAttribute('data-k'), i = favs.indexOf(k); if (i >= 0) favs.splice(i, 1); else favs.push(k); guarda(KF, favs); pinta(); }); });
+  }
+  function ponEtapa(id) { etapa = id; guarda(KE, id); [].forEach.call(document.querySelectorAll('#etapas button'), function (b) { var on = b.getAttribute('data-e') === id; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); }); pinta(); }
+  [].forEach.call(document.querySelectorAll('#filtros button'), function (b) { b.addEventListener('click', function () { filtro = b.getAttribute('data-f'); [].forEach.call(document.querySelectorAll('#filtros button'), function (x) { x.classList.toggle('on', x === b); }); pinta(); }); });
+
+  fetch('curriculo.json').then(function (r) { return r.json(); }).then(function (c) {
+    CUR = c;
+    document.getElementById('etapas').innerHTML = c.etapas.map(function (e) { return '<button type="button" role="tab" data-e="' + e.id + '" style="--ec:' + e.color + '">' + esc(e.nombre) + '</button>'; }).join('');
+    [].forEach.call(document.querySelectorAll('#etapas button'), function (b) { b.addEventListener('click', function () { ponEtapa(b.getAttribute('data-e')); }); });
+    var h = location.hash.slice(1), ini = lee(KE, 'bachillerato');
+    c.etapas.forEach(function (e) { if (h === e.id || e.cursos.some(function (x) { return x.id === h; })) ini = e.id; });
+    ponEtapa(ini);
+    if (h && document.getElementById(h)) setTimeout(function () { document.getElementById(h).scrollIntoView(); }, 50);
+    document.getElementById('mapa-r').innerHTML = '<div class="ruta h"><b></b><span>Primaria</span><span>ESO</span><span>Bachillerato</span><span>Universidad</span></div>' +
+      c.mapa.map(function (m) { return '<div class="ruta"><b>' + esc(m.rama) + '</b>' + m.pasos.map(function (p) { return '<span>' + esc(p) + '</span>'; }).join('') + '</div>'; }).join('');
+  }).catch(function () { document.getElementById('vista').innerHTML = '<p class="vacio">No se pudo cargar la lista de cursos. Recarga la página.</p>'; });
+
+  /* buscador global con × */
+  var q = document.getElementById('q'), qx = document.getElementById('qx'), res = document.getElementById('res'), IDX = null;
+  function busca() {
+    var t = q.value.trim(); qx.hidden = !t; if (norm(t).length < 2) { res.innerHTML = ''; return; }
+    (IDX || (IDX = fetch('busqueda.json').then(function (r) { return r.json(); }).catch(function () { return []; }))).then(function (L) {
+      var ws = norm(t).split(/\s+/), out = L.filter(function (e) { var hh = norm(e.t + ' ' + (e.s || '') + ' ' + (e.k || '') + ' ' + (e.x || '')); return ws.every(function (w) { return hh.indexOf(w) >= 0; }); });
+      out.sort(function (a, b) { return (norm(b.t).indexOf(ws[0]) >= 0) - (norm(a.t).indexOf(ws[0]) >= 0); });
+      res.innerHTML = out.slice(0, 12).map(function (e) { var f = e.f, i = f.indexOf('#'), href = i >= 0 ? f.slice(0, i) + '?q=' + encodeURIComponent(t) + f.slice(i) : f + '?q=' + encodeURIComponent(t);
+        return '<li><a href="' + esc(href) + '">' + esc(e.t) + '<small>' + esc(e.s || '') + '</small></a></li>'; }).join('') || '<li class="vacio">Sin resultados. Prueba con otra palabra.</li>';
+    });
+  }
+  q.addEventListener('input', busca);
+  q.addEventListener('keydown', function (e) { if (e.key === 'Escape') { q.value = ''; busca(); } if (e.key === 'Enter') { var a = res.querySelector('a'); if (a) location.href = a.href; } });
+  qx.addEventListener('click', function () { q.value = ''; busca(); q.focus(); });
+  if ('serviceWorker' in navigator) addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+})();
+</script>
+</body>
+</html>

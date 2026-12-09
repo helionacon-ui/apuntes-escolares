@@ -1,0 +1,16 @@
+{
+  "name": "Apuntes Escolares",
+  "short_name": "Apuntes",
+  "description": "Guías de estudio gratuitas de 1º de Primaria a 2º de Bachillerato, basadas en el currículo LOMLOE de la Región de Murcia.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#1f4fd1",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

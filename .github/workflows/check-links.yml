@@ -1,0 +1,22 @@
+name: Comprobar enlaces
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'   # cada lunes a las 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Comprobar enlaces internos y externos
+        run: node scripts/check-links.js
