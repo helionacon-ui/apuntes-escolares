@@ -1158,7 +1158,65 @@
        "nombre": "Historia del Mundo Contemporáneo",
        "color": "#92400e",
        "icono": "🕰️",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "bachillerato/1/historia-mundo/",
+       "clave": "bach1-historia-mundo",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         2,
+         3
+        ],
+        "A3": [
+         4,
+         5
+        ],
+        "A4": [
+         3,
+         6
+        ],
+        "A5": [
+         7
+        ],
+        "A6": [
+         8
+        ],
+        "A7": [
+         9
+        ],
+        "A8": [
+         10
+        ],
+        "A9": [
+         11
+        ],
+        "B1": [
+         12
+        ],
+        "B2": [
+         1,
+         12
+        ],
+        "C1": [
+         2,
+         5,
+         8,
+         9,
+         12
+        ]
+       }
       },
       {
        "id": "latin",
