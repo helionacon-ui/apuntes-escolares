@@ -62,7 +62,7 @@ def paginas(C):
     def examenes(G, g):
         P = [f'<div class="sh"><span class="badge" aria-hidden="true">★</span><div><p class="kick">Repasar y examinarse</p><h1>{g.esc(pau.TITULO)}</h1></div></div>',
              f'<p class="obj"><b>Cómo es el examen</b>{pau.INTRO}</p>',
-             f'<p class="aviso">Los enunciados están <b>redactados con nuestras palabras</b> conservando los datos. Las soluciones son propias{pau.VERIFICADO}. '
+             '<p class="aviso">' + getattr(pau, 'AVISO', 'Los enunciados están <b>redactados con nuestras palabras</b> conservando los datos.') + f' Las soluciones son propias{pau.VERIFICADO}. '
              'Consulta siempre el examen original: ' + ' · '.join(f'<a href="{u}" rel="noopener" target="_blank">{g.esc(nm)}</a>' for nm, u in pau.FUENTES) + '.</p>',
              '<nav class="secnav">' + ''.join(f'<a href="#{ex["id"]}">{g.esc(ex["nombre"])}</a>' for ex in pau.EXAMENES) + '</nav>']
         for ex in pau.EXAMENES:
