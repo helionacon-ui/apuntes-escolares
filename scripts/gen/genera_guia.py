@@ -153,7 +153,7 @@ def tema_html(G, T, prev, nxt):
     P.append(f'<h2 id="mas">Para ir más allá</h2><div class="mas">{T["mas"]}</div>')
     P.append('<div class="hecho-b"><button type="button" class="btn pri" data-hecho>Marcar este tema como estudiado</button><span class="muted">Se guarda solo en este navegador.</span></div>')
     pa = f'<a href="tema-{prev["n"]:02d}.html"><small>← Anterior</small>T{prev["n"]} · {esc(prev["titulo"])}</a>' if prev else '<a href="index.html"><small>← Volver</small>Portada de la guía</a>'
-    pn = f'<a class="nx" href="tema-{nxt["n"]:02d}.html"><small>Siguiente →</small>T{nxt["n"]} · {esc(nxt["titulo"])}</a>' if nxt else '<a class="nx" href="examenes.html"><small>Siguiente →</small>PAU resueltas</a>'
+    pn = f'<a class="nx" href="tema-{nxt["n"]:02d}.html"><small>Siguiente →</small>T{nxt["n"]} · {esc(nxt["titulo"])}</a>' if nxt else ('<a class="nx" href="examenes.html"><small>Siguiente →</small>Exámenes resueltos</a>' if any(e[1] == 'examenes.html' for e in G['extra']) else '<a class="nx" href="chuleta.html"><small>Siguiente →</small>Chuleta y formulario</a>')
     P.append(f'<nav class="pager" aria-label="Páginas">{pa}{pn}</nav>')
     P.append(pie(G))
     P.append('</main></div></body></html>')
