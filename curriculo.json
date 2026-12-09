@@ -1611,7 +1611,58 @@
        "nombre": "Educación Física",
        "color": "#ea580c",
        "icono": "🏃",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "bachillerato/1/ed-fisica/",
+       "clave": "bach1-ed-fisica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         6,
+         7
+        ],
+        "A2": [
+         2,
+         3,
+         4,
+         5
+        ],
+        "B1": [
+         3,
+         5,
+         6
+        ],
+        "B2": [
+         4,
+         5,
+         8,
+         11
+        ],
+        "C1": [
+         9
+        ],
+        "D1": [
+         9,
+         10,
+         12
+        ],
+        "E1": [
+         10,
+         12
+        ],
+        "F1": [
+         11
+        ]
+       }
       }
      ]
     },
