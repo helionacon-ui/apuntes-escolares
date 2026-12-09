@@ -1083,8 +1083,77 @@
        "nombre": "Física",
        "color": "#0284c7",
        "icono": "🧲",
-       "estado": "pendiente",
-       "pau": true
+       "estado": "lista",
+       "pau": true,
+       "url": "bachillerato/2/fisica/",
+       "clave": "bach2-fisica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         1,
+         2
+        ],
+        "A3": [
+         2
+        ],
+        "A4": [
+         2
+        ],
+        "B1": [
+         3
+        ],
+        "B2": [
+         4
+        ],
+        "B3": [
+         5
+        ],
+        "B4": [
+         3,
+         4,
+         5
+        ],
+        "C1": [
+         6
+        ],
+        "C2": [
+         7
+        ],
+        "C3": [
+         7,
+         8
+        ],
+        "C4": [
+         8
+        ],
+        "C5": [
+         9
+        ],
+        "D1": [
+         10
+        ],
+        "D2": [
+         11
+        ],
+        "D3": [
+         12
+        ],
+        "D4": [
+         12
+        ]
+       }
       },
       {
        "id": "quimica",

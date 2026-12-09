@@ -26,6 +26,7 @@ node scripts/build-busqueda.js            # busqueda.json
 python3 scripts/cobertura.py mat2         # cada saber del currículo está en algún tema
 python3 scripts/verifica_mat2.py          # comprueba con SymPy todos los resultados numéricos
 python3 scripts/verifica_mccss2.py        # ídem para Matemáticas Aplicadas a las CC. SS. II
+python3 scripts/verifica_fis2.py          # ídem para Física
 node scripts/check-links.js [--sin-red]   # enlaces internos y externos (también cada lunes en GitHub Actions)
 ```
 

@@ -8,6 +8,7 @@ Fase 0 (hecha): portal + plantilla común + guía piloto de Matemáticas II. Fas
 - Fase 0 publicada. El usuario pidió seguir con las guías en este mismo repo: Fase 1 en curso.
 - Portal: los cursos se pliegan y despliegan (`<details class="curso">`, estado en localStorage `ae-plegados`).
 - Guía Matemáticas Aplicadas a las CC. SS. II publicada (`scripts/gen/mccss2/`): 10 temas, 10 reels, 10 simuladores (5 propios en `sims-guia.js`: gauss3, plineal, beneficio, muestras, intervalo), PAU 2025 ordinaria y extraordinaria (solo las cuestiones legibles), chuleta. `scripts/verifica_mccss2.py`: 59 comprobaciones correctas; cobertura 21/21.
+- Guía Física publicada (`scripts/gen/fis2/`): 12 temas, 12 reels, 12 simuladores propios (`sims-guia.js`), PAU 2025 ordinaria y extraordinaria (solo apartados con datos legibles; fuente: web de Luis Roca, UM), chuleta. `scripts/verifica_fis2.py`: 85 comprobaciones correctas; cobertura 17/17; 24 vídeos verificados con oEmbed.
 - Guía Matemáticas II: 12 temas con las 12 partes, 12 reels, 12 simuladores, PAU 2025 ordinaria y extraordinaria resueltas, chuleta, currículo, imprimible.
 - Portal con las 111 materias-curso; solo Matemáticas II está «Disponible», el resto «En preparación».
 
@@ -31,4 +32,4 @@ Fase 0 (hecha): portal + plantilla común + guía piloto de Matemáticas II. Fas
 - El Worker de sugerencias no está desplegado: necesita `wrangler deploy` en Cloudflare con el secreto `GITHUB_TOKEN` (permiso de *issues* en este repo). Hasta entonces, «Enviar» falla y queda «Guardar solo aquí».
 
 ## Siguiente paso
-Seguir la Fase 1 en este orden: Física, Química, Lengua II, Inglés II, Historia de España; después Biología, Historia de la Filosofía, Dibujo Técnico II, Empresa, Geografía, Historia del Arte, Latín II, Griego II, cada una como `scripts/gen/<clave>/`, añadida a `GUIAS` en `genera_portal.py`. Después 1º Bach → ESO 4º→1º → Primaria 6º→1º (instrumentales primero).
+Seguir la Fase 1 en este orden: Química, Lengua II, Inglés II, Historia de España; después Biología, Historia de la Filosofía, Dibujo Técnico II, Empresa, Geografía, Historia del Arte, Latín II, Griego II, cada una como `scripts/gen/<clave>/`, añadida a `GUIAS` en `genera_portal.py`. Después 1º Bach → ESO 4º→1º → Primaria 6º→1º (instrumentales primero).

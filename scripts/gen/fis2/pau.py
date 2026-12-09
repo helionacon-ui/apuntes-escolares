@@ -1,0 +1,61 @@
+"""PAU de Física de la Región de Murcia (2025). Enunciados redactados con palabras propias conservando los datos;
+soluciones propias. Resultados comprobados en scripts/verifica_fis2.py."""
+
+TITULO = 'PAU de Murcia 2025 resueltas'
+INTRO = 'Cuatro bloques (campo gravitatorio, campo electromagnético, vibraciones y ondas, y física moderna) con dos opciones, A y B. En cada bloque contestas una opción entera (2,5 puntos, normalmente dos apartados de 1,25). Todas las respuestas deben razonarse.'
+VERIFICADO = ' y cada resultado está comprobado con Python'
+
+FUENTES = [
+    ('PAU 2025 ordinaria (PDF)', 'https://webs.um.es/luisroca/miwiki/lib/exe/fetch.php?media=316_fisica_pau2025_junio.pdf'),
+    ('PAU 2025 extraordinaria (PDF)', 'https://webs.um.es/luisroca/miwiki/lib/exe/fetch.php?media=316_fisica_pau2025_julio.pdf'),
+    ('Exámenes y soluciones recopilados por Luis Roca (Universidad de Murcia)', 'https://webs.um.es/luisroca/miwiki/doku.php?id=ebau'),
+]
+
+DATOS = r'<p class="muted">Datos: \(G=6{,}67\cdot10^{-11}\ \mathrm{N\,m^2/kg^2}\), \(M_{Sol}=2\cdot10^{30}\) kg, \(M_T=6\cdot10^{24}\) kg, \(R_T=6400\) km, \(k=9\cdot10^9\ \mathrm{N\,m^2/C^2}\), \(\mu_0=4\pi\cdot10^{-7}\) T·m/A, \(e=1{,}6\cdot10^{-19}\) C, \(h=6{,}63\cdot10^{-34}\) J·s, \(c=3\cdot10^8\) m/s.</p>'
+
+ORD = dict(id='ord25', nombre='Junio 2025 (ordinaria)', nota='No incluimos 1A b), 2A, 2B a) ni 3B b) porque algunos datos no se leen con seguridad en el PDF disponible; consúltalos en el examen original.', q=[
+    dict(id='1A a', pre='Bloque', t='Periodo de Júpiter', temas='1, 2', enun=r'''<p>Deduce la velocidad de un planeta en órbita circular a partir de la ley de gravitación y calcula el periodo de Júpiter (radio orbital \(7{,}8\cdot10^8\) km) en años.</p>''' + DATOS,
+         sol=r'''<p>\(G\frac{Mm}{r^2}=m\frac{v^2}{r}\Rightarrow v=\sqrt{\frac{GM}{r}}\). \(T=\frac{2\pi r}{v}=2\pi\sqrt{\frac{r^3}{GM}}=2\pi\sqrt{\frac{(7{,}8\cdot10^{11})^3}{6{,}67\cdot10^{-11}\cdot2\cdot10^{30}}}\approx3{,}75\cdot10^8\) s.</p><p class="sol-ok">\(T\approx11{,}9\) años.</p>'''),
+    dict(id='1B', pre='Bloque', t='El telescopio James Webb en L2', temas='1, 2', enun=r'''<p>El telescopio Webb está a \(1{,}5\cdot10^6\) km de la Tierra, en la prolongación de la línea Sol–Tierra (distancia Sol–Tierra \(150\cdot10^6\) km). a) Calcula el cociente entre su energía potencial debida al Sol y la debida a la Tierra. b) ¿En qué punto entre la Tierra y el Sol se anula el campo gravitatorio total?</p>''',
+         sol=r'''<p>a) \(\frac{E_{p,S}}{E_{p,T}}=\frac{M_S/(R+d)}{M_T/d}=\frac{2\cdot10^{30}}{6\cdot10^{24}}\cdot\frac{1{,}5\cdot10^9}{1{,}515\cdot10^{11}}\approx3300\).</p>
+<p>b) \(\frac{M_T}{x^2}=\frac{M_S}{(R-x)^2}\Rightarrow x=\frac{R}{1+\sqrt{M_S/M_T}}=\frac{1{,}5\cdot10^{11}}{1+577{,}4}\).</p><p class="sol-ok">a) ≈ 3300 · b) a \(2{,}6\cdot10^8\) m de la Tierra (unos 260 000 km).</p>'''),
+    dict(id='2B b', pre='Bloque', t='Campo magnético de un rayo', temas='4', enun=r'''<p>Un rayo transporta \(2{,}5\cdot10^{21}\) electrones en 2 ms. Modelízalo como una corriente rectilínea constante y calcula el campo magnético a 5 m.</p>''',
+         sol=r'''<p>\(I=\frac{Ne}{t}=\frac{2{,}5\cdot10^{21}\cdot1{,}6\cdot10^{-19}}{2\cdot10^{-3}}=2\cdot10^5\) A. \(B=\frac{\mu_0I}{2\pi d}=\frac{4\pi\cdot10^{-7}\cdot2\cdot10^5}{2\pi\cdot5}\).</p><p class="sol-ok">\(B=8\cdot10^{-3}\) T, unas 160 veces el campo terrestre.</p>'''),
+    dict(id='3A', pre='Bloque', t='Un puente como oscilador y una onda', temas='6, 7', enun=r'''<p>a) Un puente colgante se modeliza como un muelle de \(k=10^8\) N/m. ¿Qué energía hace falta para que oscile con 10 cm de amplitud? b) Explica la diferencia entre velocidad de propagación de una onda y velocidad de oscilación de un punto. Para \(y=2\sin(3x-6t)\) (SI), calcula ambas (la de oscilación, máxima).</p>''',
+         sol=r'''<p>a) \(E=\frac12kA^2=\frac12\cdot10^8\cdot0{,}1^2=5\cdot10^5\) J.</p><p>b) La de propagación es la del avance de la perturbación y depende del medio; la de oscilación es la de cada punto subiendo y bajando, y cambia con el tiempo. \(v=\frac\omega k=\frac63=2\) m/s; \(v_{osc,max}=A\omega=12\) m/s.</p><p class="sol-ok">\(5\cdot10^5\) J · 2 m/s · 12 m/s.</p>'''),
+    dict(id='3B a', pre='Bloque', t='Ángulo límite del diamante', temas='8', enun=r'''<p>Explica qué es el ángulo límite para la luz que pasa de un medio de índice \(n_1\) a otro \(n_2&lt;n_1\). Si el ángulo límite diamante–aire es 25°, ¿a qué velocidad va la luz en el diamante?</p>''',
+         sol=r'''<p>Es el ángulo de incidencia para el que el refractado sale a 90°: \(n_1\sin\theta_L=n_2\Rightarrow\sin\theta_L=\frac{n_2}{n_1}\). Por encima hay reflexión total.</p><p>\(n=\frac1{\sin25^\circ}\approx2{,}37\); \(v=c\sin25^\circ\).</p><p class="sol-ok">\(v\approx1{,}27\cdot10^8\) m/s.</p>'''),
+    dict(id='4A', pre='Bloque', t='Un protón relativista', temas='10, 11', enun=r'''<p>Un protón (\(m=1{,}67\cdot10^{-27}\) kg) tarda \(4{,}2\cdot10^{-9}\) s en recorrer un tubo de vacío de 1 m. a) Calcula su longitud de onda de De Broglie. b) Calcula su energía cinética y el tiempo que tarda medido por el propio protón.</p>''',
+         sol=r'''<p>\(v=\frac{1}{4{,}2\cdot10^{-9}}\approx2{,}38\cdot10^8\) m/s \(\approx0{,}794c\Rightarrow\gamma\approx1{,}644\).</p>
+<p>a) \(\lambda=\frac{h}{\gamma mv}\approx1{,}01\cdot10^{-15}\) m (sin relatividad saldría \(1{,}67\cdot10^{-15}\) m).</p>
+<p>b) \(E_c=(\gamma-1)mc^2\approx9{,}68\cdot10^{-11}\) J. Tiempo propio: \(\Delta t_0=\frac{\Delta t}{\gamma}\approx2{,}56\cdot10^{-9}\) s.</p><p class="sol-ok">\(1{,}01\cdot10^{-15}\) m · \(9{,}7\cdot10^{-11}\) J · \(2{,}56\) ns.</p>'''),
+    dict(id='4B', pre='Bloque', t='Nucleones y fusión', temas='12', enun=r'''<p>a) ¿Verdadero o falso? (1) Protones y neutrones son partículas elementales sin estructura. (2) La masa de un núcleo es menor que la suma de las de sus nucleones. b) En la fusión \(^2\mathrm H+{}^3\mathrm H\to\mathrm{He}+n\), ¿cuántos protones y neutrones tiene el helio? Calcula la energía liberada. Masas nucleares: \(^2\mathrm H\) \(3{,}344\cdot10^{-27}\) kg, \(^3\mathrm H\) \(5{,}012\cdot10^{-27}\) kg, He \(6{,}645\cdot10^{-27}\) kg, \(n\) \(1{,}675\cdot10^{-27}\) kg.</p>''',
+         sol=r'''<p>a) (1) Falso: están formados por tres quarks (uud y udd). (2) Verdadero: la diferencia es el defecto de masa, que corresponde a la energía de enlace.</p>
+<p>b) Conservando A y Z: \(A=2+3-1=4\), \(Z=1+1=2\): \(^4_2\mathrm{He}\), 2 protones y 2 neutrones. \(\Delta m=(3{,}344+5{,}012-6{,}645-1{,}675)\cdot10^{-27}=3{,}6\cdot10^{-29}\) kg.</p><p class="sol-ok">\(E=\Delta m\,c^2\approx3{,}24\cdot10^{-12}\) J ≈ 20 MeV por fusión.</p>'''),
+])
+
+EXT = dict(id='ext25', nombre='Julio 2025 (extraordinaria)', nota='No incluimos 2A b) (depende de una figura) ni 3A a) (falta un dato en el PDF disponible).', q=[
+    dict(id='1A', pre='Bloque', t='Cápsula lunar y sistema de tres estrellas', temas='2', enun=r'''<p>a) Se lanza una cápsula desde la superficie de la Luna (\(M=7{,}3\cdot10^{22}\) kg, \(R=1740\) km) con el doble de la velocidad de escape. ¿Con qué velocidad llega al infinito? b) Tres estrellas de 0,8 masas solares forman un triángulo equilátero de 200 UA de lado (1 UA = \(1{,}5\cdot10^{11}\) m). Calcula la energía potencial del sistema.</p>''',
+         sol=r'''<p>a) \(v_e=\sqrt{\frac{2GM}{R}}\approx2366\) m/s. Energía: \(\frac12(2v_e)^2-\frac{GM}{R}=\frac12v_\infty^2\); como \(\frac{GM}R=\frac12v_e^2\): \(v_\infty^2=3v_e^2\Rightarrow v_\infty=\sqrt3\,v_e\approx4{,}10\cdot10^3\) m/s.</p>
+<p>b) Tres parejas iguales: \(E_p=-3G\frac{m^2}{d}=-3\cdot6{,}67\cdot10^{-11}\frac{(1{,}6\cdot10^{30})^2}{3\cdot10^{13}}\).</p><p class="sol-ok">a) ≈ 4,1 km/s · b) \(E_p\approx-1{,}71\cdot10^{37}\) J.</p>'''),
+    dict(id='1B', pre='Bloque', t='Starship', temas='2', enun=r'''<p>Un cohete Starship de \(1{,}5\cdot10^5\) kg explotó a 150 km de altura; su objetivo era una órbita a 200 km. a) ¿Qué periodo habría tenido en esa órbita? b) ¿Qué trabajo hizo el campo gravitatorio desde el despegue hasta la explosión?</p>''',
+         sol=r'''<p>a) \(r=6{,}6\cdot10^6\) m: \(T=2\pi\sqrt{\frac{r^3}{GM_T}}\approx5{,}33\cdot10^3\) s ≈ 89 min.</p>
+<p>b) \(W=-\Delta E_p=GM_Tm\left(\frac1{r_f}-\frac1{r_i}\right)\) con \(r_i=6{,}4\cdot10^6\) m, \(r_f=6{,}55\cdot10^6\) m.</p><p class="sol-ok">a) ≈ 89 min · b) \(W\approx-2{,}15\cdot10^{11}\) J (negativo: el cohete sube contra el campo).</p>'''),
+    dict(id='2A a', pre='Bloque', t='Fuerza nula entre dos cargas', temas='3', enun=r'''<p>Dos cargas de \(+2\ \mu\)C y \(+3\ \mu\)C están separadas 2 m. ¿Dónde hay que colocar una tercera carga de \(+5\ \mu\)C para que la fuerza total sobre ella sea nula?</p>''',
+         sol=r'''<p>Tiene que estar entre ambas. Con \(x\) la distancia a la de \(2\ \mu\)C: \(\frac{2}{x^2}=\frac{3}{(2-x)^2}\Rightarrow\frac{2-x}{x}=\sqrt{\frac32}\Rightarrow x=\frac{2}{1+\sqrt{3/2}}\).</p><p class="sol-ok">\(x\approx0{,}90\) m de la carga de \(2\ \mu\)C (el resultado no depende de la tercera carga).</p>'''),
+    dict(id='2B', pre='Bloque', t='Electrón en un solenoide', temas='4', enun=r'''<p>Dentro de un solenoide hay un campo uniforme de 5 mT. a) Si un electrón se mueve a lo largo del eje, ¿se acelera? b) Si entra a \(2\cdot10^6\) m/s perpendicular al campo, ¿qué radio describe? (\(m_e=9{,}1\cdot10^{-31}\) kg)</p>''',
+         sol=r'''<p>a) No: dentro del solenoide \(\vec B\) es paralelo al eje y \(\vec v\times\vec B=0\). Sigue en línea recta con velocidad constante.</p><p>b) \(r=\frac{mv}{|q|B}=\frac{9{,}1\cdot10^{-31}\cdot2\cdot10^6}{1{,}6\cdot10^{-19}\cdot5\cdot10^{-3}}\).</p><p class="sol-ok">\(r\approx2{,}28\cdot10^{-3}\) m (2,3 mm).</p>'''),
+    dict(id='3A b', pre='Bloque', t='Nivel sonoro de una alarma', temas='7', enun=r'''<p>Una alarma emite sonido con 2,83 W de potencia. ¿Qué nivel de intensidad oye un trabajador a 15 m? (\(I_0=10^{-12}\ \mathrm{W/m^2}\))</p>''',
+         sol=r'''<p>\(I=\frac{2{,}83}{4\pi\cdot15^2}\approx1{,}00\cdot10^{-3}\ \mathrm{W/m^2}\). \(\beta=10\log\frac{10^{-3}}{10^{-12}}\).</p><p class="sol-ok">\(\beta\approx90\) dB.</p>'''),
+    dict(id='3B', pre='Bloque', t='Ondas electromagnéticas y lente divergente', temas='8, 9', enun=r'''<p>a) Explica qué es una onda electromagnética y ordena de mayor a menor frecuencia: luz visible, microondas, ultravioleta. b) Una lente de \(-6\) D tiene un objeto a 40 cm. ¿Dónde está la imagen y cómo es? ¿Qué defecto corrige?</p>''',
+         sol=r'''<p>a) Campos \(\vec E\) y \(\vec B\) perpendiculares entre sí y a la dirección de propagación, que se generan mutuamente y viajan a \(c\) en el vacío. Orden: ultravioleta &gt; visible &gt; microondas.</p>
+<p>b) \(\frac1{s'}=P+\frac1s=-6+\frac1{-0{,}4}=-8{,}5\Rightarrow s'\approx-0{,}118\) m. \(A=\frac{s'}{s}\approx0{,}29\).</p><p class="sol-ok">Imagen virtual, derecha y menor, a 11,8 cm delante de la lente. Corrige la miopía.</p>'''),
+    dict(id='4A', pre='Bloque', t='Efecto fotoeléctrico en aluminio', temas='11', enun=r'''<p>a) Explica la dualidad onda-corpúsculo según De Broglie. b) Luz de 238 nm incide sobre aluminio (\(W_0=4{,}2\) eV). Calcula la velocidad máxima de los electrones.</p>''',
+         sol=r'''<p>a) Toda partícula con momento \(p\) lleva asociada una onda de \(\lambda=h/p\); se comprobó con la difracción de electrones.</p>
+<p>b) \(E=\frac{hc}\lambda\approx8{,}36\cdot10^{-19}\) J; \(W_0=6{,}72\cdot10^{-19}\) J; \(E_c\approx1{,}64\cdot10^{-19}\) J; \(v=\sqrt{2E_c/m}\).</p><p class="sol-ok">\(v\approx6{,}0\cdot10^5\) m/s.</p>'''),
+    dict(id='4B', pre='Bloque', t='Isótopos médicos', temas='12', enun=r'''<p>De 10 mg de I-123 y de Tc-99m quedan, cada 2 horas (de 2 a 14 h): I-123: 9,00; 8,11; 7,30; 6,57; 5,91; 5,33; 4,79 mg. Tc-99m: 7,94; 6,30; 5,00; 3,97; 3,15; 2,50; 1,98 mg. a) Halla el periodo de semidesintegración de cada uno (en horas enteras). b) Una dosis de Tc-99m se prepara con 4800 MBq y debe tener al menos 300 MBq al administrarse. ¿Cuánto tiempo puede pasar como máximo?</p>''',
+         sol=r'''<p>a) Tc-99m: a las 6 h quedan 5,00 mg, la mitad: \(T=6\) h. I-123: \(4{,}79=10\cdot2^{-14/T}\Rightarrow T=\frac{14\ln2}{\ln(10/4{,}79)}\approx13{,}2\) h ≈ 13 h.</p>
+<p>b) \(\frac{4800}{300}=16=2^4\): cuatro periodos.</p><p class="sol-ok">a) I-123: 13 h; Tc-99m: 6 h · b) 24 h.</p>'''),
+])
+
+EXAMENES = [ORD, EXT]
