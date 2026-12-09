@@ -1171,7 +1171,56 @@
        "nombre": "Música",
        "color": "#db2777",
        "icono": "🎵",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/4/musica/",
+       "clave": "eso4-musica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         3,
+         4
+        ],
+        "A2": [
+         11
+        ],
+        "A3": [
+         7,
+         8
+        ],
+        "A4": [
+         9,
+         10
+        ],
+        "A5": [
+         12
+        ],
+        "B1": [
+         1,
+         2
+        ],
+        "B2": [
+         12
+        ],
+        "B3": [
+         6
+        ],
+        "C1": [
+         5
+        ],
+        "C2": [
+         12
+        ]
+       }
       },
       {
        "id": "plastica",
