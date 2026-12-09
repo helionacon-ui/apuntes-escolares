@@ -653,8 +653,72 @@
        "nombre": "Lengua Extranjera: Inglés",
        "color": "#0e7490",
        "icono": "🇬🇧",
-       "estado": "pendiente",
-       "instrumental": true
+       "estado": "lista",
+       "instrumental": true,
+       "url": "eso/3/ingles/",
+       "clave": "eso3-ingles",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         12
+        ],
+        "A2": [
+         12
+        ],
+        "A3": [
+         1,
+         2,
+         3,
+         4,
+         6,
+         7
+        ],
+        "A4": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10
+        ],
+        "A5": [
+         5,
+         11
+        ],
+        "A6": [
+         9,
+         12
+        ],
+        "A7": [
+         8,
+         12
+        ],
+        "B1": [
+         11
+        ],
+        "B2": [
+         12
+        ],
+        "C1": [
+         12
+        ],
+        "C2": [
+         10
+        ]
+       }
       },
       {
        "id": "biologia",
@@ -696,7 +760,58 @@
        "nombre": "Educación Física",
        "color": "#ea580c",
        "icono": "🏃",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/3/ed-fisica/",
+       "clave": "eso3-ed-fisica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         6,
+         7
+        ],
+        "A2": [
+         2,
+         3,
+         4,
+         5
+        ],
+        "B1": [
+         3,
+         5,
+         6
+        ],
+        "B2": [
+         4,
+         5,
+         8,
+         11
+        ],
+        "C1": [
+         9
+        ],
+        "D1": [
+         9,
+         10,
+         12
+        ],
+        "E1": [
+         10,
+         12
+        ],
+        "F1": [
+         11
+        ]
+       }
       },
       {
        "id": "valores",
@@ -710,7 +825,76 @@
        "nombre": "Segunda Lengua Extranjera: Francés",
        "color": "#1d4ed8",
        "icono": "🇫🇷",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "eso/3/frances/",
+       "clave": "eso3-frances",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         12
+        ],
+        "A2": [
+         12
+        ],
+        "A3": [
+         1,
+         2,
+         3,
+         4,
+         6,
+         8,
+         9
+        ],
+        "A4": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "A5": [
+         5,
+         6,
+         10,
+         11
+        ],
+        "A6": [
+         7,
+         8,
+         10,
+         12
+        ],
+        "A7": [
+         3,
+         12
+        ],
+        "B1": [
+         10
+        ],
+        "B2": [
+         12
+        ],
+        "C1": [
+         9,
+         11
+        ],
+        "C2": [
+         11
+        ]
+       }
       }
      ]
     },
