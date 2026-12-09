@@ -79,5 +79,5 @@ T = dict(
     errores=['Hacer solo una lista sin explicar la función.', 'Confundir anáfora retórica (repetición) con anáfora gramatical.', 'Ver conectores donde hay preposiciones.'],
     videos=[('OCNVQt4W1i4', 'Mecanismos de cohesión textual', 'LenGuay'),
             ('UkeA2LBNUJg', 'Coherencia textual: deixis, anáfora y catáfora', 'Clases de Lengua castellana y Literatura')],
-    mas=r'''<p>La <a href="https://www.rae.es/gtg/" rel="noopener" target="_blank">Glosario de términos gramaticales</a> de la RAE y el <a href="https://www.rae.es/dpd/" rel="noopener" target="_blank">Diccionario panhispánico de dudas</a> explican el uso de los marcadores del discurso.</p>''',
+    mas=r'''<p>El <a href="https://www.rae.es/gtg/" rel="noopener" target="_blank">Glosario de términos gramaticales</a> de la RAE y el <a href="https://www.rae.es/dpd/" rel="noopener" target="_blank">Diccionario panhispánico de dudas</a> explican el uso de los marcadores del discurso.</p>''',
 )
