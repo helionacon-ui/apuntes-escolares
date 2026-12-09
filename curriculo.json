@@ -750,7 +750,7 @@
       },
       {
        "id": "biologia",
-       "nombre": "Biología y Geología",
+       "nombre": "Biología, Geología y Ciencias Ambientales",
        "color": "#16a34a",
        "icono": "🧬",
        "estado": "pendiente"
@@ -1432,11 +1432,61 @@
       },
       {
        "id": "biologia",
-       "nombre": "Biología y Geología",
+       "nombre": "Biología",
        "color": "#16a34a",
        "icono": "🧬",
-       "estado": "pendiente",
-       "pau": true
+       "estado": "lista",
+       "pau": true,
+       "url": "bachillerato/2/biologia/",
+       "clave": "bach2-biologia",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         2
+        ],
+        "A3": [
+         3
+        ],
+        "A4": [
+         4
+        ],
+        "B1": [
+         9
+        ],
+        "B2": [
+         10
+        ],
+        "C1": [
+         5
+        ],
+        "C2": [
+         6
+        ],
+        "D1": [
+         7
+        ],
+        "D2": [
+         8
+        ],
+        "E1": [
+         11
+        ],
+        "F1": [
+         12
+        ]
+       }
       },
       {
        "id": "dibujo-tecnico",

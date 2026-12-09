@@ -63,7 +63,7 @@ PAU = {'matematicas', 'matematicas-ccss', 'lengua', 'ingles', 'historia-espana',
 INSTRUMENTAL = {'matematicas', 'lengua', 'ingles'}
 
 # guías publicadas: (etapa, curso, materia) → módulo del generador
-GUIAS = {('bachillerato', 2, 'matematicas'): 'mat2', ('bachillerato', 2, 'matematicas-ccss'): 'mccss2', ('bachillerato', 2, 'fisica'): 'fis2', ('bachillerato', 2, 'quimica'): 'qui2', ('bachillerato', 2, 'lengua'): 'lcl2', ('bachillerato', 2, 'ingles'): 'ing2', ('bachillerato', 2, 'historia-espana'): 'his2'}
+GUIAS = {('bachillerato', 2, 'matematicas'): 'mat2', ('bachillerato', 2, 'matematicas-ccss'): 'mccss2', ('bachillerato', 2, 'fisica'): 'fis2', ('bachillerato', 2, 'quimica'): 'qui2', ('bachillerato', 2, 'lengua'): 'lcl2', ('bachillerato', 2, 'ingles'): 'ing2', ('bachillerato', 2, 'historia-espana'): 'his2', ('bachillerato', 2, 'biologia'): 'bio2'}
 
 # del cole a la uni: itinerarios de cada materia por etapas
 MAPA = [
@@ -86,6 +86,8 @@ def main():
                 nom, col, ico = MATERIAS[m]
                 if eid == 'bachillerato' and m in ('matematicas', 'matematicas-ccss', 'lengua', 'ingles', 'dibujo-tecnico', 'tecnologia-ingenieria', 'latin', 'griego'):
                     nom = nom + (' I' if n == 1 else ' II')
+                if eid == 'bachillerato' and m == 'biologia':
+                    nom = 'Biología, Geología y Ciencias Ambientales' if n == 1 else 'Biología'
                 ent = {'id': m, 'nombre': nom, 'color': col, 'icono': ico, 'estado': 'pendiente'}
                 if eid == 'bachillerato' and n == 2 and m in PAU:
                     ent['pau'] = True

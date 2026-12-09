@@ -146,6 +146,8 @@ def tema_html(G, T, prev, nxt):
         P.append(f'<div class="vcard"><button type="button" class="vthumb" data-v="{vid}" data-t="{esc(vt)}" aria-label="Reproducir: {esc(vt)}">'
                  f'<img alt="" loading="lazy" src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg"><span class="vplay"></span></button>'
                  f'<div class="vtx"><b>{esc(vt)}</b><p class="vm">{esc(canal)} · YouTube</p></div></div>')
+    if not T['videos']:
+        P.append('<p class="muted">Todavía no hemos encontrado un vídeo de este tema que cumpla nuestros criterios. Mientras tanto, usa el reel y el simulador.</p>')
     P.append('</div></div>')
     # 12 más allá
     P.append(f'<h2 id="mas">Para ir más allá</h2><div class="mas">{T["mas"]}</div>')
