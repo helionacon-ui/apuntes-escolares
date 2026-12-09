@@ -597,8 +597,73 @@
        "nombre": "Lengua Castellana y Literatura",
        "color": "#c2410c",
        "icono": "📖",
-       "estado": "pendiente",
-       "instrumental": true
+       "estado": "lista",
+       "instrumental": true,
+       "url": "eso/4/lengua/",
+       "clave": "eso4-lengua",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         1
+        ],
+        "B1": [
+         1
+        ],
+        "B2": [
+         2
+        ],
+        "B3": [
+         4
+        ],
+        "B4": [
+         3
+        ],
+        "B5": [
+         3,
+         4
+        ],
+        "C1": [
+         9,
+         10,
+         11,
+         12
+        ],
+        "C2": [
+         9
+        ],
+        "C3": [
+         10
+        ],
+        "C4": [
+         11
+        ],
+        "C5": [
+         12
+        ],
+        "D1": [
+         5,
+         6
+        ],
+        "D2": [
+         6
+        ],
+        "D3": [
+         7,
+         8
+        ]
+       }
       },
       {
        "id": "matematicas",
