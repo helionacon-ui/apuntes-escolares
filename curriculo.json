@@ -443,8 +443,69 @@
        "nombre": "Matemáticas",
        "color": "#5b3fd6",
        "icono": "➗",
-       "estado": "pendiente",
-       "instrumental": true
+       "estado": "lista",
+       "instrumental": true,
+       "url": "eso/2/matematicas/",
+       "clave": "eso2-matematicas",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         2,
+         3
+        ],
+        "A2": [
+         3
+        ],
+        "A3": [
+         4
+        ],
+        "B1": [
+         9,
+         10
+        ],
+        "C1": [
+         10
+        ],
+        "D1": [
+         5
+        ],
+        "D2": [
+         6,
+         7
+        ],
+        "D3": [
+         8
+        ],
+        "D4": [
+         5,
+         8,
+         11
+        ],
+        "E1": [
+         11
+        ],
+        "E2": [
+         12
+        ],
+        "F1": [
+         1,
+         6
+        ],
+        "F2": [
+         4,
+         12
+        ]
+       }
       },
       {
        "id": "ingles",
