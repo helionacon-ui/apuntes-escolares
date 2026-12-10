@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Escucha canciones y sigue la letra escrita.', 'Haz tu lista de falsos amigos.', 'Para los números, piensa en la suma: 4 × 20 + 15.'],
     errores=['Pronunciar todas las letras finales.', 'Confundir ou y où, a y à.', '*quatre-vingts-deux → quatre-vingt-deux.'],
-    videos=[],
+    videos=[('hXDwhuLh33o', 'Falsos amigos español-francés', 'Kevin Mercier')],
     mas=r'''<p>Lee en voz alta un texto corto en francés y grábate. Después escúchalo comparándolo con la voz del simulador de números y marca los sonidos que te cuestan.</p>''',
 )

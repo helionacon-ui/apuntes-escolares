@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Oral = anónimo + variantes.', 'Romance = octosílabos, asonante en pares.', 'Pregunta en casa: cada familia guarda refranes y cuentos.'],
     errores=['Creer que lo popular es de poca calidad.', 'Pensar que una leyenda es historia probada.', 'Medir el romance sin la ley del acento final.'],
-    videos=[],
+    videos=[('kaZsU-gf5xc', '¿Qué es la tradición oral?', 'El Colegio de San Luis')],
     mas=r'''<p>Recoge de tus familiares un cuento, una canción o cinco refranes que se digan en casa. Escríbelos tal como te los cuenten, sin corregir el habla, y compáralos con los de tus compañeros.</p>''',
 )

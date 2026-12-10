@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Con balón: ¿puedo avanzar? Sin balón: ¿dónde soy útil?', 'Abre el campo en ataque y ciérralo en defensa.', 'En red: manda el móvil lejos del rival.'],
     errores=['Ir todos detrás del balón.', 'No volver tras perder el balón.', 'Quedarse quieto cuando no tienes el balón.'],
-    videos=[],
+    videos=[('jzHLHki2AJQ', 'Táctica y estrategia deportiva (Secundaria)', 'Educacion Fisica Con el profe Irving')],
     mas=r'''<p>Mira un partido de cualquier deporte de equipo y fíjate solo en un jugador sin balón durante 5 minutos. Anota cuántas veces se desmarca, apoya o repliega.</p>''',
 )

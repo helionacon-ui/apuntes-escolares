@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Idea, plan, crear, ensayar, presentar.', 'Exagera los gestos en el escenario.'],
     errores=['Dar la espalda al público.', 'No ensayar.', 'Reírse de los errores de los compañeros.'],
-    videos=[],
+    videos=[('Pf2u-yWv4rU', 'Obras de teatro para niños: características y elementos', 'Smile and Learn - Español')],
     mas=r'''<p>Representa con tu familia un cuento corto con títeres hechos con calcetines viejos.</p>''',
 )

@@ -74,6 +74,6 @@ T = dict(
     ],
     trucos=['Pirámide invertida: lo importante, arriba.', '6 preguntas: qué, quién, cuándo, dónde, cómo, por qué.', 'Antes de reenviar: ¿quién lo dice?, ¿cuándo?, ¿dónde más aparece?'],
     errores=['Mezclar opinión en una noticia.', 'Instrucciones desordenadas.', 'Escribir a un profesor como a un amigo.'],
-    videos=[],
+    videos=[('YmfuXQMMZg4', 'Texto periodístico: la noticia', 'logue1980')],
     mas=r'''<p>Escribe una noticia (unas 150 palabras) sobre algo que haya pasado en tu centro: titular, entradilla y cuerpo. Después, escribe una breve columna de opinión sobre el mismo hecho y compara los dos textos.</p>''',
 )

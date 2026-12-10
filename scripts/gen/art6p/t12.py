@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Fases: «Idea, Investigo, Planifico, Creo, Presento, Valoro».', 'En escena, habla más despacio y más alto de lo normal y mira al público.'],
     errores=['Ponerse de espaldas al público.', 'Empezar a crear sin planificar.', 'Criticar sin proponer mejoras.'],
-    videos=[],
+    videos=[('Pf2u-yWv4rU', 'Obras de teatro para niños: características y elementos', 'Smile and Learn - Español')],
     mas=r'''<p>Con tu familia, consulta la programación infantil del teatro de tu municipio: fíjate en qué elementos del teatro reconoces. Inventa una coreografía de un minuto para una canción que te guste.</p>''',
 )
