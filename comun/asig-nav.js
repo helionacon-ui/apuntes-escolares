@@ -47,6 +47,8 @@
       '.ae-q ul{list-style:none;margin:10px 0 0;padding:0;overflow:auto}.ae-q li{max-width:none}.ae-q li a{display:block;padding:10px 12px;border-radius:10px;color:var(--fg);text-decoration:none;line-height:1.45}' +
       '.ae-q li a:hover,.ae-q li a.on{background:color-mix(in srgb,var(--accent) 12%,transparent)}.ae-q li small{display:block;color:var(--muted);font-size:14px}' +
       '.ae-q .hint{font-size:14px;color:var(--muted);margin:8px 4px 0}' +
+      '.ae-q .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 2px 0}.ae-q .chips button{font:600 14px/1 var(--body);padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}.ae-q .chips button.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent,#fff)}.ae-q .chips .sep{width:10px}' +
+      '.ae-q .cuenta{font-size:13px;color:var(--muted);margin:8px 4px 0}.ae-q .cuenta:empty{display:none}.ae-q li a{display:flex;gap:10px;align-items:flex-start}.ae-q li .ic{flex:none;width:1.4em;text-align:center}.ae-q mark{background:color-mix(in srgb,var(--warn,#f5b700) 35%,transparent);color:inherit;border-radius:3px;padding:0 1px}' +
       '@media (max-width:760px){.ae-bar .opt{display:none}.ae-brand small{display:none}}' +
       '@media print{.ae-bar,.ae-q,#ae-fondo{display:none!important}}';
     document.head.appendChild(st);
@@ -162,38 +164,124 @@
     if (sh && !sh.querySelector('.ae-art')) { var a = el('div', 'ae-art'); a.setAttribute('aria-hidden', 'true'); sh.appendChild(a); }
   }
 
+  /* ---------- motor de búsqueda común (portal y guías): sin tildes, tolera una falta, puntúa por relevancia ---------- */
+  var BUSCA = (function () {
+    function nrm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+    function lev(a, b, max) {
+      if (Math.abs(a.length - b.length) > max) return max + 1;
+      var prev = [], cur, i, j;
+      for (j = 0; j <= b.length; j++) prev[j] = j;
+      for (i = 1; i <= a.length; i++) {
+        cur = [i]; var mn = i;
+        for (j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (cur[j] < mn) mn = cur[j]; }
+        if (mn > max) return max + 1; prev = cur;
+      }
+      return prev[b.length];
+    }
+    var VACIAS = { de: 1, la: 1, el: 1, los: 1, las: 1, y: 1, en: 1, del: 1, un: 1, una: 1, a: 1, al: 1, con: 1, por: 1, para: 1, que: 1, o: 1 };
+    function prepara(L) {
+      if (L._prep) return L;
+      var voc = {};
+      L.forEach(function (e) {
+        e._t = nrm(e.t); e._s = nrm(e.s); e._k = nrm(e.k); e._x = nrm(e.x);
+        var f = e.f || '';
+        e._et = /^primaria\//.test(f) ? 'primaria' : /^eso\//.test(f) ? 'eso' : /^bachillerato\//.test(f) ? 'bachillerato' : '';
+        e._ti = /^ejercicio:/.test(e._t) ? 'ejercicio' : /^ejemplo:/.test(e._t) ? 'ejemplo' : /^t\d+ /.test(e._t) ? 'tema' : /portada de la guia/.test(e._s) ? 'guia' : 'apartado';
+        (e._t + ' ' + e._k).split(/[^a-z0-9ñ]+/).forEach(function (w) { if (w.length > 3) voc[w] = 1; });
+      });
+      L._voc = Object.keys(voc); L._prep = true; return L;
+    }
+    /* palabras parecidas del vocabulario (para «derivdas», «fotosintesis», «revolucion francesa»…) */
+    function parecidas(L, w) {
+      if (w.length < 5) return [];
+      for (var k = 0; k < L.length; k++) { var e = L[k]; if (e._t.indexOf(w) >= 0 || e._k.indexOf(w) >= 0 || e._x.indexOf(w) >= 0) return []; }
+      var max = w.length >= 8 ? 2 : 1, best = max + 1, out = [];
+      for (var i = 0; i < L._voc.length; i++) { var v = L._voc[i], d = lev(w, v, max); if (d < best) { best = d; out = [v]; } else if (d === best && d <= max && out.length < 4) out.push(v); }
+      return best <= max ? out : [];
+    }
+    function busca(L, q, op) {
+      op = op || {}; prepara(L);
+      var ws = nrm(q).split(/[^a-z0-9ñ+\-]+/).filter(function (w) { return w && !VACIAS[w]; });
+      if (!ws.length) return { r: [], ws: [] };
+      var alts = ws.map(function (w) { return [w].concat(parecidas(L, w)); }), fuzzy = [];
+      var r = [];
+      L.forEach(function (e) {
+        if (op.etapa && e._et !== op.etapa) return;
+        if (op.tipo && op.tipo !== (e._ti === 'apartado' ? 'tema' : e._ti) && !(op.tipo === 'tema' && e._ti === 'guia')) return;
+        var sc = 0;
+        for (var i = 0; i < alts.length; i++) {
+          var best = 0;
+          for (var j = 0; j < alts[i].length; j++) {
+            var w = alts[i][j], f = j ? 0.6 : 1, s = 0, p = e._t.indexOf(w);
+            if (p >= 0) s = 10 + (p === 0 || /[\s:(]/.test(e._t.charAt(p - 1)) ? 6 : 0);
+            else if (e._s.indexOf(w) >= 0) s = 4;
+            else if (e._k.indexOf(w) >= 0) s = 3;
+            else if (e._x.indexOf(w) >= 0) s = 1.5;
+            if (s * f > best) best = s * f;
+          }
+          if (!best) return; sc += best;
+        }
+        sc += { tema: 4, guia: 5, apartado: 1, ejemplo: 0, ejercicio: 0 }[e._ti] || 0;
+        r.push({ e: e, sc: sc });
+      });
+      r.sort(function (a, b) { return b.sc - a.sc || a.e.t.length - b.e.t.length; });
+      alts.forEach(function (a) { fuzzy = fuzzy.concat(a.slice(1)); });
+      return { r: r.map(function (x) { return x.e; }), ws: ws, fuzzy: fuzzy };
+    }
+    function resalta(txt, ws) {
+      var t = String(txt || ''), n = nrm(t), hits = [];
+      ws.forEach(function (w) { var i = n.indexOf(w); while (w && i >= 0) { hits.push([i, i + w.length]); i = n.indexOf(w, i + w.length); } });
+      hits.sort(function (a, b) { return a[0] - b[0]; });
+      var out = '', pos = 0;
+      hits.forEach(function (h) { if (h[0] < pos) return; out += esc(t.slice(pos, h[0])) + '<mark>' + esc(t.slice(h[0], h[1])) + '</mark>'; pos = h[1]; });
+      return out + esc(t.slice(pos));
+    }
+    var ICO = { tema: '📘', guia: '📚', apartado: '📄', ejemplo: '✎', ejercicio: '🧩' };
+    return { busca: busca, resalta: resalta, nrm: nrm, ico: function (e) { return ICO[e._ti] || '📄'; } };
+  })();
+  window.AE_BUSCA = BUSCA;
+
   /* ---------- buscador: temas de la guía (o del portal) y resaltado en la página ---------- */
-  var idx = null, qbox = null;
-  function cargaIndice() {
-    if (idx) return idx;
-    var url = G.nombre ? G.url + 'indice-busqueda.json' : R + 'busqueda.json';
-    idx = fetch(url).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
-    return idx;
+  var idxG = null, idxP = null, qbox = null, ambito = G.nombre ? 'guia' : 'portal', tipoQ = '';
+  function cargaIndice(a) {
+    if (a === 'guia') return idxG || (idxG = fetch(G.url + 'indice-busqueda.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }));
+    return idxP || (idxP = fetch(R + 'busqueda.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }));
   }
-  function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function norm(s) { return BUSCA.nrm(s); }
   function abrirBusca() {
     if (qbox) { qbox.hidden = false; qbox.querySelector('input').focus(); return; }
     qbox = el('div', 'ae-q'); qbox.setAttribute('role', 'dialog'); qbox.setAttribute('aria-label', 'Buscar');
-    qbox.innerHTML = '<div class="box"><div class="row"><input type="search" placeholder="' + (G.nombre ? 'Busca en ' + esc(G.nombre) + '…' : 'Busca un tema de cualquier curso…') + '" aria-label="Texto a buscar"><button type="button" class="x" aria-label="Cerrar">×</button></div><ul></ul><p class="hint">Escribe al menos 2 letras. «Esc» cierra. Al abrir un resultado, las coincidencias quedan resaltadas.</p></div>';
+    qbox.innerHTML = '<div class="box"><div class="row"><input type="search" placeholder="Busca un tema, un concepto o un ejercicio…" aria-label="Texto a buscar"><button type="button" class="x" aria-label="Cerrar">×</button></div>' +
+      '<div class="chips" role="group" aria-label="Dónde buscar">' + (G.nombre ? '<button type="button" data-a="guia">En ' + esc(G.nombre) + '</button><button type="button" data-a="portal">En todo el portal</button><span class="sep"></span>' : '') +
+      '<button type="button" data-y="">Todo</button><button type="button" data-y="tema">Temas</button><button type="button" data-y="ejercicio">🧩 Ejercicios</button><button type="button" data-y="ejemplo">✎ Ejemplos</button></div>' +
+      '<p class="cuenta" aria-live="polite"></p><ul></ul><p class="hint">Sin tildes y con alguna falta también encuentra. «Esc» cierra. Al abrir un resultado, las coincidencias quedan resaltadas.</p></div>';
     document.body.appendChild(qbox);
-    var inp = qbox.querySelector('input'), ul = qbox.querySelector('ul');
+    var inp = qbox.querySelector('input'), ul = qbox.querySelector('ul'), cu = qbox.querySelector('.cuenta');
     function cerrar() { qbox.hidden = true; }
-    qbox.addEventListener('click', function (e) { if (e.target === qbox) cerrar(); });
-    qbox.querySelector('.x').addEventListener('click', cerrar);
-    inp.addEventListener('keydown', function (e) { if (e.key === 'Escape') cerrar(); if (e.key === 'Enter') { var a = ul.querySelector('a'); if (a) location.href = a.href; } });
-    inp.addEventListener('input', function () {
-      var q = norm(inp.value.trim()); if (q.length < 2) { ul.innerHTML = ''; return; }
-      cargaIndice().then(function (L) {
-        var ws = q.split(/\s+/), res = [];
-        L.forEach(function (e) { var h = norm(e.t + ' ' + (e.k || '') + ' ' + (e.x || '')); if (ws.every(function (w) { return h.indexOf(w) >= 0; })) res.push(e); });
-        res.sort(function (a, b) { return (norm(b.t).indexOf(ws[0]) >= 0) - (norm(a.t).indexOf(ws[0]) >= 0); });
-        ul.innerHTML = res.slice(0, 30).map(function (e) {
-          var base = G.nombre ? G.url : R, href = base + e.f, sep = href.indexOf('#') >= 0 ? href.replace('#', '?q=' + encodeURIComponent(inp.value.trim()) + '#') : href + '?q=' + encodeURIComponent(inp.value.trim());
-          return '<li><a href="' + sep + '">' + esc(e.t) + '<small>' + esc(e.s || '') + '</small></a></li>';
-        }).join('') || '<li><a>Sin resultados. Prueba con otra palabra.</a></li>';
-      });
+    function chips() { [].forEach.call(qbox.querySelectorAll('.chips button'), function (b) { var on = b.hasAttribute('data-a') ? b.getAttribute('data-a') === ambito : b.getAttribute('data-y') === tipoQ; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); }
+    qbox.addEventListener('click', function (e) {
+      if (e.target === qbox) cerrar();
+      var b = e.target.closest('.chips button'); if (!b) return;
+      if (b.hasAttribute('data-a')) ambito = b.getAttribute('data-a'); else tipoQ = b.getAttribute('data-y');
+      chips(); pinta(); inp.focus();
     });
-    inp.focus();
+    qbox.querySelector('.x').addEventListener('click', cerrar);
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Escape') cerrar(); if (e.key === 'Enter') { var a = ul.querySelector('a[href]'); if (a) location.href = a.href; } });
+    function pinta() {
+      var t = inp.value.trim(); if (norm(t).length < 2) { ul.innerHTML = ''; cu.textContent = ''; return; }
+      var a = ambito;
+      cargaIndice(a).then(function (L) {
+        if (inp.value.trim() !== t || a !== ambito) return;
+        var R0 = BUSCA.busca(L, t, { tipo: tipoQ }), res = R0.r, base = a === 'guia' ? G.url : R;
+        cu.textContent = res.length ? res.length + (res.length === 1 ? ' resultado' : ' resultados') + (R0.fuzzy.length ? ' (también con: ' + R0.fuzzy.slice(0, 3).join(', ') + ')' : '') : '';
+        ul.innerHTML = res.slice(0, 40).map(function (e) {
+          var href = base + e.f, sep = href.indexOf('#') >= 0 ? href.replace('#', '?q=' + encodeURIComponent(t) + '#') : href + '?q=' + encodeURIComponent(t);
+          return '<li><a href="' + sep + '"><span class="ic" aria-hidden="true">' + BUSCA.ico(e) + '</span><span>' + BUSCA.resalta(e.t, R0.ws.concat(R0.fuzzy)) + '<small>' + esc(e.s || '') + '</small></span></a></li>';
+        }).join('') || '<li><a>Sin resultados. Prueba con otra palabra' + (a === 'guia' ? ' o busca en todo el portal' : '') + '.</a></li>';
+      });
+    }
+    inp.addEventListener('input', pinta);
+    chips(); inp.focus();
   }
   window.AE_busca = abrirBusca;
   document.addEventListener('keydown', function (e) {

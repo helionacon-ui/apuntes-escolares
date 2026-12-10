@@ -19,7 +19,7 @@ for (const E of cur.etapas) {
       const ruta = path.join(root, M.url, 'indice-busqueda.json');
       if (!fs.existsSync(ruta)) continue;
       for (const e of JSON.parse(fs.readFileSync(ruta, 'utf8'))) {
-        salida.push({ t: e.t, s: M.nombre + ' (' + C.nombre + ') · ' + (e.s || ''), f: M.url + e.f, k: e.k, x: e.x ? e.x.slice(0, 240) : undefined });
+        salida.push({ t: e.t, s: M.nombre + ' (' + C.nombre + ') · ' + (e.s || ''), f: M.url + e.f, k: e.k ? e.k.slice(0, 320) : undefined, x: e.x ? e.x.slice(0, 180) : undefined });
       }
     }
   }

@@ -1,0 +1,69 @@
+/* Ejercicios autocorregidos (comun/ejercicios.js) · se adapta a la edad con data-nivel */
+.ejs{counter-reset:none}
+.ej-marcador:empty{display:none}
+.ej-marcador{display:inline-block;margin:6px 0 4px;padding:6px 14px;border-radius:14px;background:color-mix(in srgb,var(--ok) 14%,var(--surface));border:1px solid color-mix(in srgb,var(--ok) 45%,transparent)}
+.ej{position:relative;border:1px solid var(--line);border-left:5px solid var(--hc,var(--mc));border-radius:16px;padding:14px 18px 10px;margin:16px 0;background:var(--surface);overflow:hidden}
+.ej.resuelto{border-left-color:var(--ok)}
+.ej-n{display:flex;align-items:center;gap:10px;margin:0 0 .4em;font-size:.86em;color:var(--muted)}
+.ej-num{display:inline-grid;place-items:center;min-width:1.9em;height:1.9em;border-radius:50%;background:var(--hc,var(--mc));color:#fff;font-weight:800}
+.ej.resuelto .ej-num{background:var(--ok)}
+.ej-tipo{font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.88em}
+.ej-est{margin-left:auto;font-size:1.15em;color:var(--ok)}
+.ej-voz{border:0;background:color-mix(in srgb,var(--hc,var(--mc)) 14%,transparent);border-radius:50%;width:2.1em;height:2.1em;cursor:pointer;font-size:1.05em}
+.ej-e{margin:.2em 0 .6em;line-height:1.65}
+.ej-e p{margin:.3em 0}
+.ej input[type=text],.ej select{font:inherit;font-size:1em;padding:6px 10px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--fg);max-width:100%}
+.ej input[type=text]:focus,.ej select:focus{outline:none;border-color:var(--hc,var(--mc))}
+.ej .bien{border-color:var(--ok)!important;background:color-mix(in srgb,var(--ok) 12%,var(--bg))!important}
+.ej .mal{border-color:var(--bad)!important;background:color-mix(in srgb,var(--bad) 10%,var(--bg))!important}
+.ej-campo{display:inline-flex;align-items:center;gap:6px;margin:4px 14px 4px 0;font-weight:700}
+.ej-u{font-weight:400;color:var(--muted)}
+.ej-ops{display:grid;gap:8px;margin:6px 0}
+.ej-op{text-align:left;font:inherit;line-height:1.5;padding:9px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+.ej-op:hover{border-color:var(--hc,var(--mc))}
+.ej-op.sel{border-color:var(--hc,var(--mc));background:color-mix(in srgb,var(--hc,var(--mc)) 10%,var(--bg))}
+.ej-vf,.ej-ord,.ej-rel{list-style:none;padding:0;margin:6px 0}
+.ej-vf li,.ej-ord li,.ej-rel li{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:8px 12px;margin:6px 0;border:2px solid var(--line);border-radius:12px;background:var(--bg)}
+.ej-fr{flex:1}
+.ej-vfb,.ej-mv{display:flex;gap:6px;flex:none}
+.ej-vfb button,.ej-mv button{font:700 .95em/1 var(--body);min-width:2.4em;height:2.4em;border-radius:10px;border:2px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.ej-vfb button.sel{background:var(--hc,var(--mc));border-color:var(--hc,var(--mc));color:#fff}
+.ej-ord{counter-reset:o}
+.ej-ord .ej-fr{cursor:pointer}
+.ej-ord li.coge{border-color:var(--hc,var(--mc));box-shadow:0 0 0 3px color-mix(in srgb,var(--hc,var(--mc)) 30%,transparent)}
+.ej-ord li::before{counter-increment:o;content:counter(o);font-weight:800;color:var(--hc,var(--mc));min-width:1.2em}
+.ej-rel select{flex:0 1 50%;min-width:9em}
+.ej-bt{display:none;flex-wrap:wrap;gap:8px;margin:10px 0 2px}
+.ejs.ej-js .ej-bt{display:flex}
+.ej-bt .btn small{opacity:.75;font-weight:400}
+.ej-pista.llama{animation:ej-llama 1.2s ease-in-out 2}
+@keyframes ej-llama{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--warn) 35%,transparent)}}
+.ej-fb{margin:.4em 0;font-weight:700;min-height:0}
+.ej-fb:empty{display:none}
+.ej-fb.ok{color:var(--ok)} .ej-fb.ko{color:var(--bad)} .ej-fb.aviso{color:var(--muted)}
+.ej-pd{margin:8px 0}
+.ej-pd>summary{cursor:pointer;font-weight:700}
+.ejs.ej-js .ej-pd>summary{display:none}
+.ej-ps{margin:4px 0;padding:10px 14px 10px 34px;border-radius:12px;background:color-mix(in srgb,var(--warn) 12%,var(--surface));border:1px dashed color-mix(in srgb,var(--warn) 55%,transparent)}
+.ejs.ej-js .ej-ps li{display:none}
+.ejs.ej-js .ej-ps li.on{display:list-item;animation:ej-in .3s ease-out}
+@keyframes ej-in{from{opacity:0;transform:translateY(-4px)}}
+.ej-sol{margin:8px 0 4px}
+.ej-sol>summary{cursor:pointer;font-weight:700;color:var(--tc)}
+.ej-sol .inner{padding:8px 4px 2px}
+.ej-pasos{margin:.3em 0;padding-left:1.4em}
+.ej-pasos li{margin:.35em 0}
+.ej-fiesta{position:absolute;right:24px;top:18px;pointer-events:none}
+.ej-fiesta i{position:absolute;font-style:normal;font-size:1.6em;animation:ej-pop 1.3s ease-out forwards;animation-delay:calc(var(--k)*60ms)}
+@keyframes ej-pop{0%{transform:translate(0,0) scale(.3);opacity:0}25%{opacity:1}100%{transform:translate(calc((var(--k) - 2)*38px),-70px) scale(1.1);opacity:0}}
+/* Primaria: más grande, redondo y con color */
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]) .ej{border:3px solid color-mix(in srgb,var(--hc,var(--mc)) 35%,transparent);border-radius:22px;background:linear-gradient(180deg,color-mix(in srgb,var(--hc,var(--mc)) 7%,var(--surface)),var(--surface) 60%)}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]) .ej.resuelto{border-color:color-mix(in srgb,var(--ok) 55%,transparent)}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]) .ej-num{min-width:2.2em;height:2.2em;font-size:1.05em}
+:root:is([data-nivel="p12"],[data-nivel="p34"]) .ej-op,:root:is([data-nivel="p12"],[data-nivel="p34"]) .ej-vf li,:root:is([data-nivel="p12"],[data-nivel="p34"]) .ej-ord li{padding:12px 16px;border-radius:16px}
+:root:is([data-nivel="p12"],[data-nivel="p34"]) .ej-vfb button{min-width:3em;height:3em;font-size:1em}
+:root:is([data-nivel="p12"],[data-nivel="p34"]) .ej input[type=text],:root:is([data-nivel="p12"],[data-nivel="p34"]) .ej select{font-size:1.1em;padding:8px 12px;border-radius:14px}
+/* Bachillerato: sobrio */
+:root[data-nivel="bach"] .ej{border-left-width:4px;border-radius:12px}
+@media print{.ej-bt,.ej-voz,.ej-marcador{display:none!important}.ej-sol{display:block}.ej-sol>*{display:block}}
+@media (prefers-reduced-motion:reduce){.ej-pista.llama,.ejs.ej-js .ej-ps li.on{animation:none}}

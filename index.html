@@ -36,6 +36,12 @@
 #res li a{display:block;padding:10px 14px;border-radius:12px;text-decoration:none;color:var(--fg)}
 #res li a:hover{background:color-mix(in srgb,var(--pc) 10%,transparent)}
 #res small{display:block;color:var(--muted);font-size:.8em}
+#res li a{display:flex;gap:10px;align-items:flex-start}#res .ic{flex:none;width:1.4em;text-align:center}#res mark{background:rgba(255,216,77,.55);color:inherit;border-radius:3px;padding:0 1px}
+#res li.mas{text-align:center}#res li.mas button{font:600 15px/1 var(--body);padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;margin-top:6px}
+.qf{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;max-width:760px}.qf[hidden]{display:none}.qf .sep{width:10px}
+.qf button{font:600 14px/1 var(--body);padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.qf button.on{background:var(--pc);color:#fff;border-color:var(--pc)}
+.qn{font-size:.85em;margin:8px 0 0;opacity:.9}.qn:empty{display:none}
 .sigue{display:none;align-items:center;gap:14px;padding:14px 18px;border-radius:16px;border:1px solid var(--line);background:var(--surface);text-decoration:none;color:var(--fg);max-width:640px;margin:14px 0;box-shadow:var(--shadow)}
 .sigue.on{display:flex}
 .sigue .ic{font-size:1.6em;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff}
@@ -141,7 +147,7 @@
 <div class="hero-in"><div class="hero-tx">
   <p class="chips"><span>🎁 Gratis</span><span>🔓 Sin cuentas</span><span>🚫 Sin anuncios</span></p>
   <h1>Apuntes <span>Escolares</span></h1>
-  <p>Guías para estudiar de <b>1º de Primaria a 2º de Bachillerato</b>, basadas en el currículo LOMLOE de la Región de Murcia. Cada tema se explica desde cero y trae reels, simuladores, ejemplos resueltos y un test.</p>
+  <p>Guías para estudiar de <b>1º de Primaria a 2º de Bachillerato</b>, basadas en el currículo LOMLOE de la Región de Murcia. Cada tema se explica desde cero y trae reels, simuladores, ejemplos resueltos, un test y ejercicios autocorregidos.</p>
   <div class="busca" role="search"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Busca un tema: matrices, Bayes, derivadas…" aria-label="Buscar en todas las guías" autocomplete="off"><button type="button" id="qx" aria-label="Borrar la búsqueda" hidden>×</button></div>
 </div>
 <svg class="hero-art" viewBox="0 0 380 320" aria-hidden="true">
@@ -164,7 +170,9 @@
   <text x="340" y="290" font-size="24" fill="#fff" font-weight="800" font-family="system-ui,sans-serif" class="fl f2">♪</text>
 </svg>
 </div>
-<div class="stats"><span><b>111</b> guías</span><span><b>1.330</b> temas</span><span>🎬 reels</span><span>🎮 simuladores</span><span>✅ tests</span></div>
+<div class="stats"><span><b>111</b> guías</span><span><b>1.330</b> temas</span><span>🎬 reels</span><span>🎮 simuladores</span><span>✅ tests</span><span>🧩 ejercicios</span></div>
+  <div class="qf" id="qf" role="group" aria-label="Filtrar la búsqueda" hidden><button type="button" data-et="" class="on" aria-pressed="true">Todas las etapas</button><button type="button" data-et="primaria">Primaria</button><button type="button" data-et="eso">ESO</button><button type="button" data-et="bachillerato">Bachillerato</button><span class="sep"></span><button type="button" data-ti="" class="on" aria-pressed="true">Todo</button><button type="button" data-ti="tema">📘 Temas</button><button type="button" data-ti="ejercicio">🧩 Ejercicios</button><button type="button" data-ti="ejemplo">✎ Ejemplos</button></div>
+  <p class="qn" id="qn" aria-live="polite"></p>
   <ul id="res" aria-live="polite"></ul>
   <a class="sigue" id="sigue" href="#"><span class="ic" aria-hidden="true"></span><span><small>Continuar donde lo dejé</small><b></b><small></small></span></a>
 </section>
@@ -246,18 +254,28 @@ Sin cuentas, sin cookies y sin analítica: tus favoritas y tu progreso se guarda
       c.mapa.map(function (m) { return '<div class="ruta"><b>' + esc(m.rama) + '</b>' + m.pasos.map(function (p) { return '<span>' + esc(p) + '</span>'; }).join('') + '</div>'; }).join('');
   }).catch(function () { document.getElementById('vista').innerHTML = '<p class="vacio">No se pudo cargar la lista de cursos. Recarga la página.</p>'; });
 
-  /* buscador global con × */
-  var q = document.getElementById('q'), qx = document.getElementById('qx'), res = document.getElementById('res'), IDX = null;
+  /* buscador global con ×: sin tildes, tolera faltas, filtra por etapa y por tipo (motor en comun/asig-nav.js) */
+  var q = document.getElementById('q'), qx = document.getElementById('qx'), res = document.getElementById('res'), qf = document.getElementById('qf'), qn = document.getElementById('qn'), IDX = null, fEt = '', fTi = '', cuantos = 12;
   function busca() {
-    var t = q.value.trim(); qx.hidden = !t; if (norm(t).length < 2) { res.innerHTML = ''; return; }
+    var t = q.value.trim(); qx.hidden = !t; qf.hidden = norm(t).length < 2;
+    if (norm(t).length < 2 || !window.AE_BUSCA) { res.innerHTML = ''; qn.textContent = ''; return; }
     (IDX || (IDX = fetch('busqueda.json').then(function (r) { return r.json(); }).catch(function () { return []; }))).then(function (L) {
-      var ws = norm(t).split(/\s+/), out = L.filter(function (e) { var hh = norm(e.t + ' ' + (e.s || '') + ' ' + (e.k || '') + ' ' + (e.x || '')); return ws.every(function (w) { return hh.indexOf(w) >= 0; }); });
-      out.sort(function (a, b) { return (norm(b.t).indexOf(ws[0]) >= 0) - (norm(a.t).indexOf(ws[0]) >= 0); });
-      res.innerHTML = out.slice(0, 12).map(function (e) { var f = e.f, i = f.indexOf('#'), href = i >= 0 ? f.slice(0, i) + '?q=' + encodeURIComponent(t) + f.slice(i) : f + '?q=' + encodeURIComponent(t);
-        return '<li><a href="' + esc(href) + '">' + esc(e.t) + '<small>' + esc(e.s || '') + '</small></a></li>'; }).join('') || '<li class="vacio">Sin resultados. Prueba con otra palabra.</li>';
+      if (q.value.trim() !== t) return;
+      var B = AE_BUSCA, R0 = B.busca(L, t, { etapa: fEt, tipo: fTi }), out = R0.r, ws = R0.ws.concat(R0.fuzzy);
+      qn.textContent = out.length ? out.length + (out.length === 1 ? ' resultado' : ' resultados') + (R0.fuzzy.length ? ' · también buscamos: ' + R0.fuzzy.slice(0, 3).join(', ') : '') : '';
+      res.innerHTML = out.slice(0, cuantos).map(function (e) { var f = e.f, i = f.indexOf('#'), href = i >= 0 ? f.slice(0, i) + '?q=' + encodeURIComponent(t) + f.slice(i) : f + '?q=' + encodeURIComponent(t);
+        return '<li><a href="' + esc(href) + '"><span class="ic" aria-hidden="true">' + B.ico(e) + '</span><span>' + B.resalta(e.t, ws) + '<small>' + esc(e.s || '') + '</small></span></a></li>'; }).join('')
+        + (out.length > cuantos ? '<li class="mas"><button type="button" id="qmas">Ver más resultados (' + (out.length - cuantos) + ')</button></li>' : '')
+        || '<li class="vacio">Sin resultados. Prueba con otra palabra' + (fEt || fTi ? ' o quita los filtros' : '') + '.</li>';
+      var bm = document.getElementById('qmas'); if (bm) bm.addEventListener('click', function () { cuantos += 24; busca(); });
     });
   }
-  q.addEventListener('input', busca);
+  [].forEach.call(qf.querySelectorAll('button'), function (b) { b.addEventListener('click', function () {
+    if (b.hasAttribute('data-et')) fEt = b.getAttribute('data-et'); else fTi = b.getAttribute('data-ti');
+    [].forEach.call(qf.querySelectorAll('button'), function (x) { var on = x.hasAttribute('data-et') ? x.getAttribute('data-et') === fEt : x.getAttribute('data-ti') === fTi; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+    cuantos = 12; busca();
+  }); });
+  q.addEventListener('input', function () { cuantos = 12; busca(); });
   q.addEventListener('keydown', function (e) { if (e.key === 'Escape') { q.value = ''; busca(); } if (e.key === 'Enter') { var a = res.querySelector('a'); if (a) location.href = a.href; } });
   qx.addEventListener('click', function () { q.value = ''; busca(); q.focus(); });
   if ('serviceWorker' in navigator) addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });

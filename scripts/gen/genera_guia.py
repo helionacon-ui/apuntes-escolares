@@ -12,6 +12,7 @@ import html, importlib, json, os, re, shutil, sys
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..'))
 sys.path.insert(0, AQUI)
+import ej  # noqa: E402
 
 V = '20261210d'  # versión de los recursos comunes (cambia para saltar la caché)
 
@@ -127,15 +128,20 @@ def tema_html(G, T, prev, nxt):
     sec = [('obj', 'Objetivo'), ('flash', 'Resumen flash'), ('cero', 'Desde cero'), ('fondo', 'A fondo'), ('img', 'En imágenes'),
            ('reel', 'Reel'), ('sim', 'Simulador'), ('ej', 'Ejemplos'), ('test', 'Autoevaluación'), ('trucos', 'Trucos y errores'),
            ('videos', 'Vídeos'), ('mas', 'Para ir más allá')]
+    EJ = T.get('ejercicios') or []
+    if EJ:
+        sec.insert(9, ('ejer', 'Ejercicios'))
     P = [cabeza(G, f'T{n} {T["titulo"]} · {G["nombre"]} · Apuntes Escolares',
                 f'{G["nombre"]} ({G["curso"]}), tema {n}: {T["titulo"]}. Explicación, reel, simulador, ejemplos resueltos y test.',
                 f'<script defer src="reels-data.js?v={V}"></script>\n<script defer src="{G["raiz"]}comun/reels.js?v={V}"></script>\n<script defer src="{G["raiz"]}comun/sims.js?v={V}"></script>\n'
-                + (f'<script defer src="sims-guia.js?v={V}"></script>\n' if G.get('sims_propios') else '')),
+                + (f'<script defer src="sims-guia.js?v={V}"></script>\n' if G.get('sims_propios') else '')
+                + (f'<link rel="stylesheet" href="{G["raiz"]}comun/ejercicios.css?v={V}">\n<script defer src="{G["raiz"]}comun/ejercicios.js?v={V}"></script>\n' if EJ else '')),
          '<body>', crumb(G, f'<a href="index.html">{esc(G["nombre"])}</a>', f'T{n} · {T["titulo"]}'),
          '<div class="wrap" id="top">', toc(G), f'<main data-saberes="{" ".join(T["saberes"])}">']
     P.append(f'<div class="sh"><span class="badge" aria-hidden="true">{n}</span><div><p class="kick">{esc(G["nombre"])} · {esc(T["bloque"])} · Tema {n}</p>'
              f'<h1 id="t{n}">{esc(T["titulo"])}</h1><div class="tags"><a class="pill p-reel" href="#reel">▶ Reel</a><a class="pill p-sim" href="#sim">🎛 Simulador</a>'
-             f'<a class="pill p-ex" href="#ej">✎ 3 ejemplos</a><a class="pill" href="#test">✔ Test</a></div></div></div>')
+             f'<a class="pill p-ex" href="#ej">✎ 3 ejemplos</a><a class="pill" href="#test">✔ Test</a>'
+             + (f'<a class="pill p-ejer" href="#ejer">🧩 {len(EJ)} ejercicios</a>' if EJ else '') + '</div></div></div>')
     P.append('<nav class="secnav" aria-label="Partes del tema">' + ''.join(f'<a href="#{a}">{i + 1}. {esc(b)}</a>' for i, (a, b) in enumerate(sec)) + '</nav>')
     # 1 objetivo
     P.append(f'<p class="obj" id="obj"><b>Objetivo</b>{T["objetivo"]}</p>')
@@ -172,6 +178,9 @@ def tema_html(G, T, prev, nxt):
             f'<button type="button" class="qz-o"{" data-ok" if ok else ""}>{o}<span class="why">{"✓ " if ok else "✗ "}{w}</span></button>' for o, ok, w in ops)
                  + '<p class="qz-res" aria-live="polite"></p></div>')
     P.append('</div><p class="quiz-total" aria-live="polite"></p><button type="button" class="btn quiz-reset">Volver a empezar el test</button>')
+    # 9 bis ejercicios autocorregidos
+    if EJ:
+        P.append(ej.html_ejercicios(EJ, n))
     # 10 trucos
     P.append('<h2 id="trucos">Trucos de examen y errores típicos</h2><div class="trucos">'
              '<div class="box key"><b>Trucos de examen</b><ul>' + ''.join(f'<li>{x}</li>' for x in T['trucos']) + '</ul></div>'
@@ -205,11 +214,44 @@ def indice_busqueda(G):
             L.append({'t': texto_plano(h), 's': f'T{T["n"]} {T["titulo"]} · a fondo', 'f': f'{f}#f{T["n"]}-{i + 1}', 'x': texto_plano(body)[:600]})
         for i, e in enumerate(T['ejemplos']):
             L.append({'t': f'Ejemplo: {e["t"]}', 's': f'T{T["n"]} {T["titulo"]}', 'f': f'{f}#ej{i + 1}', 'x': texto_plano(e['enun'])[:300]})
+        for i, x in enumerate(T.get('ejercicios') or []):
+            tx = ej.texto_ej(x)
+            L.append({'t': 'Ejercicio: ' + (x.get('tt') or (tx[:70] + ('…' if len(tx) > 70 else ''))), 's': f'T{T["n"]} {T["titulo"]}', 'f': f'{f}#ex{T["n"]}-{i + 1}', 'x': tx[:200]})
     for nom, f in G['extra']:
         L.append({'t': nom, 's': G['nombre'], 'f': f})
     for e in G.get('busqueda_extra', []):
         L.append(e)
     return L
+
+
+_REG = None
+
+
+def _registro():
+    """Ejercicios de todas las guías por (título, objetivo) del tema: así las guías copiadas
+    (5.º de 6.º, 3.º ESO de 4.º…) y los temas renumerados comparten los ejercicios."""
+    global _REG
+    if _REG is None:
+        _REG = {}
+        for d in sorted(os.listdir(AQUI)):
+            if not os.path.exists(os.path.join(AQUI, d, 'ejercicios.py')):
+                continue
+            E = importlib.import_module(f'{d}.ejercicios').E
+            for n, L in E.items():
+                try:
+                    T = importlib.import_module(f'{d}.t{n:02d}').T
+                except ImportError:
+                    continue
+                _REG.setdefault((T['titulo'], T['objetivo']), L)
+    return _REG
+
+
+def ejercicios_de(nombre, T):
+    if os.path.exists(os.path.join(AQUI, nombre, 'ejercicios.py')):
+        E = importlib.import_module(f'{nombre}.ejercicios').E
+        if E.get(T['n']):
+            return E[T['n']]
+    return _registro().get((T['titulo'], T['objetivo'])) or []
 
 
 def datos_js(G):
@@ -237,6 +279,8 @@ def main(nombre):
         D = importlib.import_module(f'{nombre}.dibujos').D
         for T in G['temas']:
             T['dibujo'] = D.get(T['n'])
+    for T in G['temas']:  # ejercicios autocorregidos: los propios o los de un tema igual de otra guía
+        T['ejercicios'] = ejercicios_de(nombre, T)
     out = os.path.join(RAIZ, G['dir'])
     pkg = os.path.join(AQUI, nombre)
     os.makedirs(out, exist_ok=True)
