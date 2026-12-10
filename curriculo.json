@@ -126,45 +126,400 @@
        "nombre": "Lengua Castellana y Literatura",
        "color": "#c2410c",
        "icono": "📖",
-       "estado": "pendiente",
-       "instrumental": true
+       "estado": "lista",
+       "instrumental": true,
+       "url": "primaria/3/lengua/",
+       "clave": "primaria3-lengua",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "B1": [
+         1
+        ],
+        "B2": [
+         2
+        ],
+        "B3": [
+         3
+        ],
+        "B4": [
+         4
+        ],
+        "B5": [
+         5
+        ],
+        "C1": [
+         3
+        ],
+        "C2": [
+         11
+        ],
+        "C3": [
+         12
+        ],
+        "D1": [
+         6
+        ],
+        "D2": [
+         7
+        ],
+        "D3": [
+         8
+        ],
+        "D4": [
+         9
+        ],
+        "D5": [
+         10
+        ]
+       }
       },
       {
        "id": "matematicas",
        "nombre": "Matemáticas",
        "color": "#5b3fd6",
        "icono": "➗",
-       "estado": "pendiente",
-       "instrumental": true
+       "estado": "lista",
+       "instrumental": true,
+       "url": "primaria/3/matematicas/",
+       "clave": "primaria3-matematicas",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         2
+        ],
+        "A3": [
+         3,
+         4
+        ],
+        "A4": [
+         5,
+         6
+        ],
+        "A5": [
+         6
+        ],
+        "B1": [
+         7
+        ],
+        "B2": [
+         8
+        ],
+        "C1": [
+         9,
+         10,
+         11
+        ],
+        "C2": [
+         11
+        ],
+        "D1": [
+         1,
+         3
+        ],
+        "E1": [
+         12
+        ],
+        "E2": [
+         12
+        ],
+        "F1": [
+         2
+        ],
+        "F2": [
+         12
+        ]
+       }
       },
       {
        "id": "conocimiento-medio",
        "nombre": "Conocimiento del Medio Natural, Social y Cultural",
        "color": "#15803d",
        "icono": "🌍",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "primaria/3/conocimiento-medio/",
+       "clave": "primaria3-conocimiento-medio",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1
+        ],
+        "A2": [
+         2,
+         3,
+         4
+        ],
+        "A3": [
+         5,
+         6
+        ],
+        "A4": [
+         7
+        ],
+        "A5": [
+         8
+        ],
+        "B1": [
+         9
+        ],
+        "B2": [
+         9
+        ],
+        "C1": [
+         10,
+         11
+        ],
+        "C2": [
+         12
+        ],
+        "C3": [
+         11
+        ],
+        "C4": [
+         4,
+         7,
+         11
+        ]
+       }
       },
       {
        "id": "ingles",
        "nombre": "Lengua Extranjera: Inglés",
        "color": "#0e7490",
        "icono": "🇬🇧",
-       "estado": "pendiente",
-       "instrumental": true
+       "estado": "lista",
+       "instrumental": true,
+       "url": "primaria/3/ingles/",
+       "clave": "primaria3-ingles",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         3,
+         11
+        ],
+        "A2": [
+         1,
+         11
+        ],
+        "A3": [
+         1,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         10,
+         11
+        ],
+        "A4": [
+         1,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11
+        ],
+        "A5": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12
+        ],
+        "A6": [
+         2,
+         9
+        ],
+        "B1": [
+         10,
+         11
+        ],
+        "B2": [
+         2
+        ],
+        "C1": [
+         12
+        ],
+        "C2": [
+         8,
+         12
+        ]
+       }
       },
       {
        "id": "artistica",
        "nombre": "Educación Artística",
        "color": "#e11d48",
        "icono": "🎨",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "primaria/3/artistica/",
+       "clave": "primaria3-artistica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         6
+        ],
+        "A2": [
+         1,
+         11
+        ],
+        "A3": [
+         1,
+         12
+        ],
+        "A4": [
+         5
+        ],
+        "B1": [
+         12
+        ],
+        "B2": [
+         2,
+         3
+        ],
+        "B3": [
+         4
+        ],
+        "B4": [
+         5,
+         6
+        ],
+        "B5": [
+         7,
+         8,
+         9
+        ],
+        "B6": [
+         10
+        ],
+        "B7": [
+         11,
+         12
+        ]
+       }
       },
       {
        "id": "ed-fisica",
        "nombre": "Educación Física",
        "color": "#ea580c",
        "icono": "🏃",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "primaria/3/ed-fisica/",
+       "clave": "primaria3-ed-fisica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         4,
+         5
+        ],
+        "A2": [
+         3,
+         8
+        ],
+        "B1": [
+         4,
+         11
+        ],
+        "B2": [
+         11
+        ],
+        "C1": [
+         2,
+         7,
+         8
+        ],
+        "C2": [
+         7
+        ],
+        "D1": [
+         6,
+         12
+        ],
+        "E1": [
+         6,
+         9,
+         12
+        ],
+        "E2": [
+         9
+        ],
+        "F1": [
+         10
+        ]
+       }
       }
      ]
     },
