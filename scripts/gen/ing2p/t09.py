@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['I’ve got = tengo.', 'Let’s play!'],
     errores=['Decir «I have a ball» está bien, pero en esta guía usamos «I’ve got».', 'Olvidar «a»: I’ve got ball.', 'Poner el color detrás: a ball red.'],
-    videos=[],
+    videos=[('wMWcBIAHOHY', 'Toys in English for kids', 'Baby Nenes')],
     mas='<p>Haz una lista en inglés de tus juguetes y dibuja tu favorito.</p>',
 )

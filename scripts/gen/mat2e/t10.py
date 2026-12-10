@@ -74,6 +74,6 @@ T = dict(
     ],
     trucos=['Escribe las fórmulas en tu chuleta con un dibujo al lado.', 'Pasa todas las medidas a la misma unidad.', 'Para litros, calcula en dm³.'],
     errores=['Olvidar dividir entre 3 en pirámides y conos.', 'Usar el diámetro en lugar del radio.', 'Mezclar cm y m en la misma fórmula.'],
-    videos=[],
+    videos=[('DALC1_aTSPU', 'Giro, traslación y simetría: transformaciones geométricas', 'aisanchez222')],
     mas=r'''<p>Calcula cuántos litros de agua caben en un vaso, una botella y la bañera de tu casa midiendo sus dimensiones. Compara con lo que indica la etiqueta o con una jarra medidora.</p>''',
 )

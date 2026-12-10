@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Romántico = yo + emoción + libertad + noche + pasado.', 'Para cada autor, recuerda un personaje que se ha convertido en mito.', 'Compara siempre con la Ilustración: el contraste ayuda.'],
     errores=['Llamar Frankenstein al monstruo.', 'Pensar que «romántico» significa solo «amoroso».', 'Confundir la novela histórica romántica con la realista.'],
-    videos=[],
+    videos=[('d4M0I_VoiHs', 'El Romanticismo: resumen y características', 'Cuaderno de Historia')],
     mas=r'''<p>Lee un cuento de Poe (por ejemplo, El corazón delator) en una noche tranquila y analiza cómo consigue el efecto de terror: narrador, ritmo, detalles.</p>''',
 )

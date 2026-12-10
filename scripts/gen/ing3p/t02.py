@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['-teen largo al final, -ty fuerte al principio.', 'El color, siempre delante.'],
     errores=['Escribir *fourty.', 'Decir *a car red.', 'Poner -s al color: *reds cars.'],
-    videos=[],
+    videos=[('Ra5Xxrlb-kw', "Let's learn colors by singing", 'Smile and Learn - English')],
     mas=r'''<p>Juega en casa a «I spy with my little eye something… red!» buscando cosas de colores.</p>''',
 )

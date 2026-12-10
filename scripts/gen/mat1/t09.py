@@ -57,6 +57,6 @@ T = dict(
     ],
     trucos=['Para el dominio, apunta todas las condiciones y luego intersecta.', 'Comprueba la inversa: f(f⁻¹(2)) debe dar 2.', 'Usa las transformaciones para dibujar sin tabla.'],
     errores=['Olvidar el igual en raíces (≥ 0) o ponerlo en logaritmos (> 0).', 'Componer en el orden equivocado.', 'Desplazar al revés.'],
-    videos=[],
+    videos=[('Sz-D2UGqz1w', 'Funciones elementales de 1.º de Bachillerato', 'Profe Mates en Pijama')],
     mas=r'''<p>Las funciones exponenciales describen fenómenos como el crecimiento de bacterias, la carga de un condensador o el enfriamiento de un café. Investiga con una hoja de cálculo qué función se ajusta mejor a la población de la Región de Murcia en los últimos 50 años.</p>''',
 )

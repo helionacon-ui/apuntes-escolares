@@ -55,6 +55,6 @@ T = dict(
     ],
     trucos=['Haz una tabla con 3 o 4 valores antes de dibujar.', 'En funciones a trozos, dibuja cada tramo solo en su intervalo.', 'Pregúntate qué familia encaja con el fenómeno.'],
     errores=['Aplicar el precio del último tramo a todo el consumo.', 'Olvidar las restricciones del contexto en el dominio.', 'Extrapolar con demasiada confianza.'],
-    videos=[],
+    videos=[('Sz-D2UGqz1w', 'Funciones elementales de 1.º de Bachillerato', 'Profe Mates en Pijama')],
     mas=r'''<p>El Centro Regional de Estadística de Murcia publica series de población por municipios. Elige uno, dibuja su evolución en una hoja de cálculo y decide si se ajusta mejor a un modelo lineal o exponencial.</p>''',
 )

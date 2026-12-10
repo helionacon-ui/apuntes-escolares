@@ -61,6 +61,6 @@ T = dict(
     ],
     trucos=['Isometrías: forma y tamaño iguales.', 'Homotecia: une con O y multiplica por k.', 'Simetría: perpendicular al eje, misma distancia.'],
     errores=['Olvidar que k negativo invierte la figura.', 'Confundir simetría axial y central.', 'Girar en sentido equivocado (el positivo es el antihorario).'],
-    videos=[],
+    videos=[('DALC1_aTSPU', 'Giro, traslación y simetría: transformaciones geométricas', 'aisanchez222')],
     mas=r'''<p>Fotografía un alicatado o un suelo hidráulico y localiza su motivo mínimo y las transformaciones que lo repiten.</p>''',
 )

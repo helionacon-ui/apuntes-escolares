@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['XVII = reglas (clasicismo); XVIII = crítica (Ilustración).', 'Une cada sátira a su blanco: Tartufo, hipocresía; Gulliver, política; Cándido, optimismo.', 'Busca la mirada extranjera o ingenua.'],
     errores=['Considerar Gulliver un cuento infantil.', 'Confundir el clasicismo del XVII con el Romanticismo.', 'Atribuir Robinson a Swift.'],
-    videos=[],
+    videos=[('G25Q4c8VhIU', 'La literatura de la Ilustración en menos de 10 minutos', 'Estudio rápido')],
     mas=r'''<p>Escribe una carta breve como si fueras un viajero de otro planeta describiendo un día en tu instituto. Usa la mirada extranjera de Montesquieu y Swift para mostrar lo extraño de lo cotidiano.</p>''',
 )

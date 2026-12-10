@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Subraya primero las multiplicaciones y divisiones.', 'Comprueba con la operación contraria.', 'Estima antes de calcular: así detectas errores grandes.'],
     errores=['Calcular de izquierda a derecha sin respetar el orden.', 'Confundir 5² (25) con 5 × 2 (10).', 'Olvidar los paréntesis al escribir un problema.'],
-    videos=[],
+    videos=[('w1QjcBfzAZ8', 'Trucos de cálculo mental para niños', 'Smile and Learn - Español')],
     mas=r'''<p>Inventa una operación combinada que dé tu edad usando los números 2, 3, 4 y 5 una sola vez. En ESO aprenderás a escribir el número desconocido con una letra: es el comienzo del álgebra.</p>''',
 )

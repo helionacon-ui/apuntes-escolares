@@ -56,6 +56,6 @@ T = dict(
     ],
     trucos=['Organiza una tabla con xᵢ, fᵢ, xᵢfᵢ y xᵢ²fᵢ.', 'Usa el modo estadístico de la calculadora para comprobar.', 'Mira dónde empieza el eje de un gráfico.'],
     errores=['Calcular la mediana sin ordenar los datos.', 'Usar los extremos del intervalo en lugar de la marca de clase.', 'Olvidar la raíz al pasar de varianza a desviación típica.'],
-    videos=[],
+    videos=[('eT9wXeBOkkc', 'Estadística unidimensional: introducción', 'Camilo Quijada')],
     mas=r'''<p>El INE y el CREM publican datos de la Región de Murcia (paro, renta, población por edades). Haz un diagrama de caja con la edad media de varios municipios y compara costa e interior.</p>''',
 )

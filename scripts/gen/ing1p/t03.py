@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Color antes de la cosa.', 'What colour is it? — It’s…'],
     errores=['Decir «a ball red».', 'Confundir brown (marrón) y black (negro).', 'Pronunciar «blue» como en castellano.'],
-    videos=[],
+    videos=[('Ra5Xxrlb-kw', "Let's learn colors by singing", 'Smile and Learn - English')],
     mas='<p>Pinta un arcoíris y escribe el nombre de cada color en inglés.</p>',
 )

@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Ayer, hoy, mañana.', 'Fotos y abuelos: el pasado.'],
     errores=['Pensar que antes todo era igual que ahora.', 'Desordenar las etapas de la vida.', 'Confundir ayer y mañana.'],
-    videos=[],
+    videos=[('xUcSp7mUCFs', 'El tiempo para niños: presente, pasado y futuro', 'Clases Particulares en Ávila')],
     mas='<p>Haz la línea del tiempo de tu vida con una foto o un dibujo de cada año.</p>',
 )

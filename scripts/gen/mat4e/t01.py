@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Dibuja siempre el intervalo en la recta: los extremos se ven enseguida.', 'Para un periódico, multiplica por potencias de 10 que pongan el periodo justo detrás de la coma y resta.', 'El error relativo permite comparar precisiones de medidas muy distintas.'],
     errores=[r'Poner corchete junto a \(\infty\).', 'Pensar que todo decimal infinito es irracional (los periódicos son racionales).', r'Dejar la mantisa fuera de \([1,10)\).'],
-    videos=[],
+    videos=[('cplP827VMSg', 'Clasificación de los números reales', 'Matemáticas con Daniel')],
     mas=r'''<p>Hay «más» irracionales que racionales: si eliges un punto de la recta al azar, la probabilidad de que sea racional es 0. Busca «argumento diagonal de Cantor» para ver cómo se demuestra que hay infinitos de distinto tamaño.</p>''',
 )

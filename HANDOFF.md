@@ -136,3 +136,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: más vídeos verificados en Bachillerato, Economía y Geografía e Historia.
 - 2026-12-10: más vídeos verificados en Valores, EF, Francés, Música, Lengua y Medio de Primaria, BGCA.
 - 2026-12-10: vídeos en Plástica (claroscuro, diseño gráfico), Artística Primaria (títeres, taumatropo), DT I, Tecnología I-II, Literatura Universal y Latín: quedan 236 temas sin vídeo.
+- 2026-12-10: vídeos en Matemáticas (movimientos, reales, funciones, estadística, cálculo mental), Literatura (Ilustración, Romanticismo), Inglés Primaria (colours, toys) y Medio (paso del tiempo): quedan 216.
