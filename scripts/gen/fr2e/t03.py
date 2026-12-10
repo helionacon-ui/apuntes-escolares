@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['¿Se puede contar? un/des. ¿No? du/de la.', 'Negación o cantidad → de.', 'Aprende el género de cada nombre con su artículo: la mer, le lait.'],
     errores=['*Je mange pain → Je mange du pain.', '*pas des devoirs → pas de devoirs.', '*à le → au.'],
-    videos=[],
+    videos=[('vVZvaES3MAg', "Artículos partitivos: du, de la, de l', des", 'Francés con Felipe')],
     mas=r'''<p>Prepara la lista de la compra para una paella para seis personas en francés, con cantidades (un kilo de, 500 grammes de, une bouteille de…), y representa el diálogo en la tienda con un compañero.</p>''',
 )

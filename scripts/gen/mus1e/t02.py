@@ -77,6 +77,6 @@ T = dict(
     ],
     trucos=['Líneas en clave de sol: Mi-Sol-Si-Re-Fa.', 'Espacios: Fa-La-Do-Mi.', 'Semitonos naturales: Mi-Fa y Si-Do.'],
     errores=['Contar las líneas de arriba abajo.', 'Olvidar contar la primera nota en el intervalo.', 'Confundir ♯ y ♭.'],
-    videos=[],
+    videos=[('aWAEaBDSjOs', 'La negra, la blanca y la redonda: figuras musicales', 'Smile and Learn - Español')],
     mas=r'''<p>Escribe en el pentagrama una melodía de ocho notas que conozcas (por ejemplo, el inicio del «Himno de la alegría») y tócala en el teclado del simulador.</p>''',
 )

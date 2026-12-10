@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Reglas claras antes de jugar.', 'Los abuelos saben muchos juegos.'],
     errores=['Cambiar las reglas a mitad sin avisar.', 'No dejar jugar a alguien.', 'Pensar que sin pantallas no se juega.'],
-    videos=[],
+    videos=[('mx8pNoOUjU4', '15 juegos tradicionales con los que jugaban padres y abuelos', 'MUNDO DE LA ACTIVIDAD FÍSICA.')],
     mas='<p>Jugad en familia a un juego de cuando vuestros abuelos eran pequeños.</p>',
 )

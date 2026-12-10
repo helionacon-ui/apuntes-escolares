@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['IoT = sensor + red + nube + app.', 'Regla = condición + acción.', 'Contraseña de fábrica: cámbiala.'],
     errores=['Confundir Y con O en las reglas.', 'Pensar que la domótica solo es comodidad.', 'Olvidar la privacidad.'],
-    videos=[],
+    videos=[('XxUGocjv8C4', 'Qué es el internet de las cosas', 'Explainerstv')],
     mas=r'''<p>Diseña las reglas domóticas de tu aula ideal para ahorrar energía en verano.</p>''',
 )

@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['60 al día: «una hora de juego, una hora de salud».', 'Suma ratos pequeños: todos cuentan.'],
     errores=['Pensar que solo cuenta el deporte de competición.', 'Compensar un día sin moverse con un único día de mucho esfuerzo.', 'Olvidar las pausas activas.'],
-    videos=[],
+    videos=[('xyPYJ0K9e2Y', 'Ejercicio físico: beneficios del deporte', 'Smile and Learn - Español')],
     mas=r'''<p>Propón a tu familia una excursión a pie o en bici el fin de semana. En ESO aprenderás a planificar tu propio programa de actividad física.</p>''',
 )

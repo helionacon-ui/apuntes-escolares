@@ -78,6 +78,6 @@ T = dict(
     ],
     trucos=['Cabeza = regla.', 'Ojos a la mitad.', 'Línea de acción primero.'],
     errores=['Ojos demasiado altos.', 'Empezar por los detalles.', 'Brazos demasiado cortos.'],
-    videos=[],
+    videos=[('8DFaqbmYkBA', 'Estudio de proporción de la figura humana (Grecia clásica)', 'ROLY HUARI taller de dibujo')],
     mas=r'''<p>Dibuja durante una semana un apunte rápido diario de una persona en movimiento, en menos de dos minutos cada uno.</p>''',
 )

@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Clasicismo = claridad y equilibrio.', 'Sinfonía: rápido, lento, minueto, rápido.', 'Haydn, Mozart, Beethoven: los tres de Viena.'],
     errores=['Llamar «clásica» solo a esta época cuando se habla de toda la música culta.', 'Aplaudir entre movimientos.', 'Poner bajo continuo en una sinfonía de Mozart.'],
-    videos=[],
+    videos=[('uxfdMTbC8aw', 'El Clasicismo en la música', 'Matías Mayordomo Marín')],
     mas=r'''<p>Escucha el primer movimiento de la <i>Pequeña serenata nocturna</i> de Mozart y levanta la mano cada vez que vuelva el tema inicial.</p>''',
 )

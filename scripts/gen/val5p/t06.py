@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Legislativo = leyes, ejecutivo = gobierna, judicial = juzga.', 'Voto libre, secreto y para todos los mayores de edad.'],
     errores=['Pensar que democracia es solo votar.', 'No respetar el resultado de una votación.', 'Creer que los niños no pueden participar.'],
-    videos=[],
+    videos=[('ofMR4HhaqBQ', 'La Constitución española para niños', 'Smile and Learn - Español')],
     mas=r'''<p>Con tu familia, visita la web de tu ayuntamiento y busca quién es el alcalde o la alcaldesa. En Conocimiento del Medio de 6.º verás las instituciones con más detalle.</p>''',
 )

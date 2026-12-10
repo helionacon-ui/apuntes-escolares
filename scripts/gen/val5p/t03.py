@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Derecho ↔ deber: van de la mano.', '¿Es justa? Pregunta si trata igual a todos.'],
     errores=['Pensar que las normas solo sirven para castigar.', 'Exigir derechos sin cumplir deberes.', 'Cambiar las normas sin contar con los demás.'],
-    videos=[],
+    videos=[('3X4qwBv53iQ', 'Derechos y deberes de los niños y niñas', 'Smile and Learn - Español')],
     mas=r'''<p>Mira en casa qué normas tenéis y por qué. Busca con tu familia la web de tu ayuntamiento: allí aparecen las ordenanzas de tu municipio.</p>''',
 )

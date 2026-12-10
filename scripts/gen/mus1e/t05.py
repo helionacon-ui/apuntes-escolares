@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Altura = fundamental; timbre = armónicos.', 'Madera o metal: mira cómo se produce el sonido.', 'SATB: soprano, alto, tenor, bajo.'],
     errores=['Clasificar el saxofón como metal.', 'Confundir timbre con intensidad.', 'Pensar que la banda lleva violines.'],
-    videos=[],
+    videos=[('Ieuxuvo3wF0', 'Los instrumentos de cuerda (episodio 1)', 'Smile and Learn - Español')],
     mas=r'''<p>Asiste a un concierto de la banda municipal de tu localidad o de un conservatorio de la Región y anota qué instrumentos reconoces.</p>''',
 )

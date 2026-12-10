@@ -80,6 +80,6 @@ T = dict(
     ],
     trucos=['Redonda 4, blanca 2, negra 1: cada figura es la mitad de la anterior.', 'Para Sol, piensa en el remolino de la clave en la segunda línea.'],
     errores=['Contar las líneas de arriba abajo.', 'Olvidar que los silencios también duran.', 'Confundir la blanca (hueca con plica) con la redonda (hueca sin plica).'],
-    videos=[],
+    videos=[('aWAEaBDSjOs', 'La negra, la blanca y la redonda: figuras musicales', 'Smile and Learn - Español')],
     mas=r'''<p>Escribe en el pentagrama el principio de una canción que sepas tocar con la flauta. En ESO aprenderás la clave de fa y las alteraciones (sostenido y bemol).</p>''',
 )

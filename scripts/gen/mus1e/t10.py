@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Romántico = sentimiento.', 'Nacionalismo = folclore propio.', 'Orden: Medieval, Renacimiento, Barroco, Clasicismo, Romanticismo, s. XX.'],
     errores=['Confundir el lied con la ópera.', 'Pensar que Falla es del siglo XVIII.', 'Creer que «romántico» solo significa amoroso.'],
-    videos=[],
+    videos=[('SVe0FbqWs0Q', 'El Romanticismo en la música y la danza', 'Matías Mayordomo Marín')],
     mas=r'''<p>Elige un compositor de cada época y prepara una ficha con una obra suya que hayas escuchado y tres palabras que la describan.</p>''',
 )

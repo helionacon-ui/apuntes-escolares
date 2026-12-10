@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Antes de jugar, repasad las reglas en voz alta.', 'Si un juego excluye a alguien, cambiad una regla.'],
     errores=['Cambiar las reglas a mitad para ganar.', 'Pensar que los juegos tradicionales son aburridos.', 'Dejar siempre fuera a los mismos.'],
-    videos=[],
+    videos=[('mx8pNoOUjU4', '15 juegos tradicionales con los que jugaban padres y abuelos', 'MUNDO DE LA ACTIVIDAD FÍSICA.')],
     mas=r'''<p>Organizad en clase una «feria de juegos tradicionales» con estaciones. Podéis preguntar en la biblioteca municipal por libros de juegos de la Región.</p>''',
 )

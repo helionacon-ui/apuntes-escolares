@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['1948 derechos humanos, 1989 derechos del niño.', 'Derecho + deber: respetar los de los demás.'],
     errores=['Pensar que los derechos solo existen en algunos países.', 'Creer que los niños no tienen derecho a opinar.', 'Olvidar los deberes.'],
-    videos=[],
+    videos=[('3X4qwBv53iQ', 'Derechos y deberes de los niños y niñas', 'Smile and Learn - Español')],
     mas=r'''<p>Lee con tu familia la versión para niños de la Convención en la web de UNICEF España. Elige tu derecho favorito y dibújalo.</p>''',
 )

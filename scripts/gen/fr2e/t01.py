@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Edad, hambre, frío: avoir.', 'Je + vocal = j’.', 'Profesor → vous.'],
     errores=['*Je suis 13 ans.', '*Elle est espagnol.', '*Je ai.'],
-    videos=[],
+    videos=[('AsXx6Hs8shY', 'Verbos être y avoir en francés (conjugación)', 'Francés con Felipe')],
     mas=r'''<p>Graba (o escribe) una presentación de 30 segundos en francés para un intercambio con un instituto de Francia: nombre, edad, ciudad, familia y gustos.</p>''',
 )

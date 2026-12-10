@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Pasa todo a bits o todo a bytes antes de dividir.', 'Un día tiene 86 400 s; un año, unos 31,5 millones.', 'Para estimar una contraseña: longitud × bits por carácter (cifras 3,3; minúsculas 4,7; 62 símbolos 5,95).'],
     errores=['Confundir Mbit/s con MB/s.', 'Creer que una contraseña corta con símbolos raros es mejor que una frase larga.', 'Dejar la contraseña de fábrica de un dispositivo conectado.'],
-    videos=[],
+    videos=[('XxUGocjv8C4', 'Qué es el internet de las cosas', 'Explainerstv')],
     mas=r'''<p>La web del <a href="https://www.incibe.es/menores" rel="noopener" target="_blank">INCIBE</a> (Instituto Nacional de Ciberseguridad) tiene guías para jóvenes y una línea de ayuda gratuita, el 017, para consultas sobre seguridad en internet.</p>''',
 )

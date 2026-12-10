@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Dibuja la «casa de être»: subir, bajar, entrar, salir, nacer, morir…', 'Con être, trata el participio como un adjetivo.', 'Los participios irregulares más útiles: eu, été, fait, pris, mis, vu, lu, dit, écrit.'],
     errores=['*J’ai allé → Je suis allé(e).', '*Elle est parti → Elle est partie.', '*Je n’ai vu pas → Je n’ai pas vu.'],
-    videos=[],
+    videos=[('5UmayP5AfFU', 'Le passé composé: explicación en español con ejemplos', 'Kristof Callier')],
     mas=r'''<p>Cuenta en diez frases lo que hiciste el fin de semana pasado. Marca en otro color los verbos con être y comprueba la concordancia.</p>''',
 )

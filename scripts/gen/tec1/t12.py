@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Pasa los W a kW antes de multiplicar por las horas.', 'Para comparar aparatos, calcula los kWh al año: así ves qué pesa más en la factura.', 'Recuerda: el que más consume no es siempre el más potente, sino el que más horas funciona.'],
     errores=['Confundir kW (potencia) con kWh (energía).', 'Pensar que la potencia contratada es lo que se consume.', 'Olvidar los consumos continuos, como el frigorífico o el modo de espera.'],
-    videos=[],
+    videos=[('aINlFT1m-sM', 'Tipos de energías: renovables y no renovables', 'Smile and Learn - Español')],
     mas=r'''<p>Busca la etiqueta energética del frigorífico o la lavadora de tu casa y calcula cuánto cuestan al año con el consumo que indica. Con un medidor de consumo de enchufe (barato y sin conexión a internet) puedes medir lo que gasta de verdad un aparato en modo de espera.</p>''',
 )

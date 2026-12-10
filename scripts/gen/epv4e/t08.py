@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['f pequeño = fondo borroso.', 'Movimiento rápido = velocidad alta.', 'Acércate en vez de hacer zoom.'],
     errores=['Fotografiar siempre a contraluz sin querer.', 'Publicar fotos de otros sin permiso.', 'Abusar del zoom digital.'],
-    videos=[],
+    videos=[('u9nTpf0N3As', 'Composición fotográfica: la regla de los tercios', 'Felipe Passolas Fotografía')],
     mas=r'''<p>Haz una serie de cinco fotos de tu barrio con el mismo tema (puertas, sombras, texturas) y elige la mejor justificando por qué.</p>''',
 )

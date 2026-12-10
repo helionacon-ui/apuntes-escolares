@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Gregoriano: una voz, latín, sin instrumentos.', 'Medieval → monodia; Renacimiento → polifonía.', 'Victoria: el gran polifonista español.'],
     errores=['Pensar que en la Edad Media no había música profana.', 'Confundir monodia y polifonía.', 'Situar a Victoria en el Barroco.'],
-    videos=[],
+    videos=[('y_1uu1q4L8k', 'La historia de la música: de la Edad Media al Renacimiento', 'AlOído')],
     mas=r'''<p>Busca una miniatura de las Cantigas con músicos e identifica los instrumentos que tocan. ¿A qué instrumentos actuales se parecen?</p>''',
 )

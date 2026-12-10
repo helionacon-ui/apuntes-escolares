@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Cuanto más cerca, más emoción; cuanto más lejos, más información del lugar.', 'Planifica el cómic en un boceto: cuántas viñetas y qué pasa en cada una.'],
     errores=['Cortar la cabeza o los pies sin querer al encuadrar.', 'Usar imágenes de internet sin decir de quién son.', 'Llenar los bocadillos de texto: mejor frases cortas.'],
-    videos=[],
+    videos=[('4OPL-omz8bY', 'El cómic y sus elementos', 'Clases Particulares en Ávila')],
     mas=r'''<p>Crea una tira cómica de cuatro viñetas sobre una excursión de clase. En ESO aprenderás a editar fotos y a diseñar carteles.</p>''',
 )

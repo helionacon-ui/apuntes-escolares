@@ -77,6 +77,6 @@ T = dict(
     ],
     trucos=['Plano = cuánto se ve de la persona.', 'Picado baja, contrapicado sube.', 'Storyboard antes de grabar.'],
     errores=['Grabar todo en el mismo plano.', 'Olvidar el raccord.', 'Usar música sin licencia.'],
-    videos=[],
+    videos=[('ix7z3RcsjqA', 'Los planos cinematográficos más usados', 'El atardecer de Charly -')],
     mas=r'''<p>Rueda en grupo un corto de un minuto sin diálogos sobre un objeto perdido en el instituto, con al menos seis planos distintos.</p>''',
 )

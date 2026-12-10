@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Una hora al día, sumando ratos.', 'Cada rato sentado, levántate y estírate.'],
     errores=['Pensar que solo cuenta el deporte de equipo.', 'Pasar la tarde con pantallas.', 'Moverse solo el fin de semana.'],
-    videos=[],
+    videos=[('xyPYJ0K9e2Y', 'Ejercicio físico: beneficios del deporte', 'Smile and Learn - Español')],
     mas='<p>Organiza con tu familia una salida a pie o en bici el fin de semana por tu barrio o un parque.</p>',
 )

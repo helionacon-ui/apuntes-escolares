@@ -74,6 +74,6 @@ T = dict(
     ],
     trucos=['Segundos × fps = fotogramas.', 'Cámara fija y luz fija.', 'Anticipa antes de la acción.'],
     errores=['Mover mucho las figuras entre fotos.', 'Cambiar la luz durante el rodaje.', 'Olvidar el sonido.'],
-    videos=[],
+    videos=[('qIUuokeBBb4', 'Cómo hacer una animación sencilla (stop motion)', 'Docente Dospuntocero')],
     mas=r'''<p>Construye un zoótropo con una caja redonda y una tira de 12 dibujos, o haz un folioscopio en la esquina de una libreta.</p>''',
 )

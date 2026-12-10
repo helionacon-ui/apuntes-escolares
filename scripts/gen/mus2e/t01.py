@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Doble de fuentes = +3 dB.', 'Cada +3 dB, mitad de tiempo.', 'Auriculares al 60 %.'],
     errores=['Sumar decibelios directamente.', 'Confundir altura con volumen.', 'Pensar que el oído se recupera siempre.'],
-    videos=[],
+    videos=[('vviXL9u_2V4', 'Cualidades del sonido explicadas paso a paso', 'Canal domisol - Música Fácil y Divertida')],
     mas=r'''<p>Con una aplicación de sonómetro sin registro, mide el ruido del patio, de la biblioteca y de una calle con tráfico de tu localidad y compáralos.</p>''',
 )

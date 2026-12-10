@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Calor: sólido → líquido → gas.', 'Renovable = se renueva sola.'],
     errores=['Dejar aparatos encendidos sin usar.', 'Pensar que el vapor desaparece.', 'Confundir transparente y blanco.'],
-    videos=[],
+    videos=[('aINlFT1m-sM', 'Tipos de energías: renovables y no renovables', 'Smile and Learn - Español')],
     mas=r'''<p>Busca en casa objetos de cinco materiales distintos y escribe una propiedad de cada uno.</p>''',
 )

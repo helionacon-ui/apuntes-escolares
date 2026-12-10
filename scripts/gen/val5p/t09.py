@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['«Me siento… cuando… y necesito…».', 'Contar no es chivarse: es proteger.'],
     errores=['Responder a la violencia con violencia.', 'Pensar que el acoso es «cosa de niños».', 'Reírse para no quedar mal con el grupo.'],
-    videos=[],
+    videos=[('iteAEkw8Ptk', 'Resolución de conflictos para niños', 'Smile and Learn - Español')],
     mas=r'''<p>Pregunta en tu colegio si hay alumnos mediadores y cómo se puede formar parte. Hablad en familia de qué hacer ante un caso de acoso.</p>''',
 )

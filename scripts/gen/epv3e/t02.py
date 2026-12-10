@@ -77,6 +77,6 @@ T = dict(
     ],
     trucos=['Pantalla: RGB. Papel: CMYK.', 'Opuestos = contraste.', 'Tono, saturación, luminosidad.'],
     errores=['Mezclar los sistemas de luz y pigmento.', 'Pensar que el significado del color es universal.', 'Abusar de colores saturados.'],
-    videos=[],
+    videos=[('y5E4JkGczv0', 'Círculo cromático: colores terciarios y complementarios', 'Ideas para Decorar')],
     mas=r'''<p>Crea una paleta de cinco colores inspirada en un paisaje de la Región (Calblanque, la huerta, el Altiplano) y anota sus códigos.</p>''',
 )

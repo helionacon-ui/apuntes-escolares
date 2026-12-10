@@ -78,6 +78,6 @@ T = dict(
     ],
     trucos=['Horizonte = ojos.', 'Verticales, siempre verticales.', 'Lejos = claro y pequeño.'],
     errores=['Poner el punto de fuga fuera del horizonte.', 'Hacer converger también las verticales.', 'Mezclar varios horizontes.'],
-    videos=[],
+    videos=[('_rXK-XZ9k5o', 'Perspectiva cónica frontal: introducción y elementos', 'AG Dibujo y Mates')],
     mas=r'''<p>Haz una foto de un pasillo del instituto, imprímela y traza encima las líneas que convergen en el punto de fuga.</p>''',
 )

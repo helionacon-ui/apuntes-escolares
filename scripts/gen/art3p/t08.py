@@ -79,6 +79,6 @@ T = dict(
     ],
     trucos=['Las líneas: Mi, Sol, Si, Re, Fa.', 'Redonda 4, blanca 2, negra 1.'],
     errores=['Contar las líneas de arriba abajo.', 'Olvidar que el silencio también cuenta.', 'Confundir blanca y redonda.'],
-    videos=[],
+    videos=[('aWAEaBDSjOs', 'La negra, la blanca y la redonda: figuras musicales', 'Smile and Learn - Español')],
     mas=r'''<p>Inventa un ritmo de cuatro tiempos con negras y corcheas y tócalo con palmas y pies.</p>''',
 )

@@ -74,6 +74,6 @@ T = dict(
     ],
     trucos=['Lejos = general. Cerca = primer plano.', 'Bocadillo habla, cartela narra.'],
     errores=['Leer las viñetas sin orden.', 'Usar imágenes de internet como si fueran tuyas.', 'Fotografiar a personas sin permiso.'],
-    videos=[],
+    videos=[('4OPL-omz8bY', 'El cómic y sus elementos', 'Clases Particulares en Ávila')],
     mas=r'''<p>Con permiso de tu familia, haz tres fotos de un mismo objeto: plano general, medio y detalle.</p>''',
 )

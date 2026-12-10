@@ -90,6 +90,6 @@ T = dict(
     ],
     trucos=['Antes de programar, resuelve el problema a mano con un ejemplo pequeño.', 'Haz la traza en una tabla: una columna por variable, una fila por vuelta.', 'Prueba los casos límite: lista vacía, n = 0, números negativos.'],
     errores=['Confundir = con ==.', 'Olvidar que range(a, b) no incluye b.', 'Inicializar un máximo con 0 cuando puede haber negativos.'],
-    videos=[],
+    videos=[('YNkPKyWI_g4', '¿Qué es un algoritmo y un diagrama de flujo?', 'Jesus Martinez Torres')],
     mas=r'''<p>Python se instala gratis desde <a href="https://www.python.org/" rel="noopener" target="_blank">python.org</a> y trae un editor sencillo (IDLE) para empezar. Reto: escribe un programa que pida un número y diga si es primo; después, que liste todos los primos menores que 100.</p>''',
 )

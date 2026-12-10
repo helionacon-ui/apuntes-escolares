@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['kW × h = kWh.', 'Etiqueta A = mejor.', 'Reducir antes que reciclar.'],
     errores=['Confundir potencia (W) con energía (kWh).', 'Tirar pilas y móviles a la basura normal.', 'Pensar que reciclar lo resuelve todo.'],
-    videos=[],
+    videos=[('aINlFT1m-sM', 'Tipos de energías: renovables y no renovables', 'Smile and Learn - Español')],
     mas=r'''<p>Lee la potencia de los aparatos del aula y propón un plan de ahorro con cálculo del ahorro mensual.</p>''',
 )

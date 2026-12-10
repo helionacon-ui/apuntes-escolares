@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Primero en papel, luego en el ordenador.', 'Haz trazas con tablas.', 'Nombres de variables que se entiendan.'],
     errores=['Olvidar actualizar la variable del bucle.', 'Sangrar mal en Python.', 'Confundir = (asignar) con == (comparar).'],
-    videos=[],
+    videos=[('YNkPKyWI_g4', '¿Qué es un algoritmo y un diagrama de flujo?', 'Jesus Martinez Torres')],
     mas=r'''<p>Programa un juego sencillo de preguntas sobre la Región de Murcia que lleve la cuenta de los aciertos en una variable.</p>''',
 )

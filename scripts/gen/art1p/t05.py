@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Viñeta, bocadillo, nube, onomatopeya.', 'Se lee como un libro.'],
     errores=['Escribir tanto que no cabe en el bocadillo.', 'Olvidar el rabito del bocadillo.', 'Desordenar las viñetas.'],
-    videos=[],
+    videos=[('4OPL-omz8bY', 'El cómic y sus elementos', 'Clases Particulares en Ávila')],
     mas='<p>Recorta un cómic del periódico, desordena las viñetas y pide a tu familia que las ordene.</p>',
 )

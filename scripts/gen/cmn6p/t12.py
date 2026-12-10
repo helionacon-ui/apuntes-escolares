@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Legislativo = leyes (empiezan igual).', 'Primario = de la naturaleza; secundario = fábrica; terciario = servicio.'],
     errores=['Pensar que el Rey hace las leyes.', 'Confundir Ayuntamiento y Gobierno regional.', 'Creer que los derechos no traen deberes.'],
-    videos=[],
+    videos=[('ofMR4HhaqBQ', 'La Constitución española para niños', 'Smile and Learn - Español')],
     mas=r'''<p>Organizad en clase una votación para elegir un proyecto y elaborad unas normas entre todos. En ESO estudiarás la Constitución y la economía con más detalle.</p>''',
 )
