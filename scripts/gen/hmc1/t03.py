@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['1820-1830-1848: «veinte, treinta, cuarenta y ocho».', 'Italia = Piamonte; Alemania = Prusia.', 'Distingue liberalismo y democracia por el sufragio.'],
     errores=['Situar la unificación alemana en 1848.', 'Pensar que el Congreso de Viena fue liberal.', 'Confundir nacionalismo cultural y voluntario.'],
-    videos=[],
+    videos=[('aQ7so8WIev4', 'Liberalismo y nacionalismo', 'Diego ArteHistoria')],
     mas=r'''<p>Compara un mapa de Europa de 1815 con otro de 1871. ¿Qué Estados han aparecido y cuáles han perdido territorio?</p>''',
 )

@@ -51,6 +51,6 @@ T = dict(
     ],
     trucos=['Identifica qué principios entran en conflicto.', 'Usa casos de Murcia: Mar Menor, agua, agricultura.', 'Da argumentos de ambos lados y concluye.'],
     errores=['Limitarse a opinar sin argumentos.', 'Confundir beneficencia y no maleficencia.', 'Olvidar a los afectados que no pueden hablar (animales, futuras generaciones).'],
-    videos=[],
+    videos=[('R4AYJlQuVO4', '¿Qué es la bioética?', 'Top Doctors LATAM')],
     mas=r'''<p>Investiga la Iniciativa Legislativa Popular que dio personalidad jurídica al Mar Menor en 2022. ¿Qué argumentos se dieron a favor y en contra?</p>''',
 )

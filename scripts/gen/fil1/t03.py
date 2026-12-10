@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Racionalismo = razón; empirismo = experiencia; Kant = las dos.', 'Pon un ejemplo cotidiano de cada teoría.', 'Relaciona el tema con la desinformación actual.'],
     errores=['Decir que Kant es empirista.', 'Confundir creencia y conocimiento.', 'Creer que el escepticismo niega la existencia del mundo.'],
-    videos=[],
+    videos=[('eONne3dbOfQ', 'El origen del conocimiento: racionalismo, empirismo, intelectualismo y apriorismo', 'Daniel Otero')],
     mas=r'''<p>Aplica la duda metódica a una noticia que te haya llegado por redes: ¿qué podrías comprobar y qué tienes que creer por confianza en la fuente?</p>''',
 )

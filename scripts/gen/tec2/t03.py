@@ -83,6 +83,6 @@ T = dict(
     ],
     trucos=['Dibuja siempre la isoterma y marca CL, C₀ y Cα.', 'Comprueba que %L + %α = 100.', 'Temple + revenido = bonificado.'],
     errores=['Poner en el numerador el segmento del mismo lado.', 'Confundir eutéctico (líquido → 2 sólidos) y eutectoide (sólido → 2 sólidos).', 'Pensar que el temple aumenta la tenacidad.'],
-    videos=[],
+    videos=[('lABq26BapwA', 'Tratamientos térmicos del acero: recocido, normalizado, temple y revenido', 'Juan Manuel Vallejos')],
     mas=r'''<p>Explora diagramas de fases interactivos en <a href="https://www.doitpoms.ac.uk/tlplib/index.php" rel="noopener" target="_blank">DoITPoMS</a> (busca «phase diagrams», en inglés).</p>''',
 )

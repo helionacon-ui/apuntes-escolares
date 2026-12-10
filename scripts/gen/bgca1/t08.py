@@ -58,6 +58,6 @@ T = dict(
     ],
     trucos=['Riesgo = P × E × V.', 'Magnitud = energía; intensidad = efectos.', 'Medidas estructurales y no estructurales.'],
     errores=['Confundir magnitud e intensidad.', 'Decir que se pueden predecir los terremotos con exactitud.', 'Olvidar la ordenación del territorio.'],
-    videos=[],
+    videos=[('YcotZLl8Jz0', 'Terremotos, volcanes y erosión', 'Manuel Greciano')],
     mas=r'''<p>Busca el plan de emergencias ante inundaciones de tu municipio o el mapa de zonas inundables del Ministerio (SNCZI).</p>''',
 )

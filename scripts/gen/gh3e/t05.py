@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Agua, tecnología y mercado: las claves del campo murciano.', 'Factores de localización: M-E-T-M (materias, energía, transporte, mercado).', 'Renovable = no se agota.'],
     errores=['Pensar que toda la agricultura es igual.', 'Olvidar los impactos ambientales.', 'Clasificar la nuclear como renovable.'],
-    videos=[],
+    videos=[('jXCW3ljac_E', 'Los sectores económicos', 'Clases Particulares en Ávila')],
     mas=r'''<p>Busca en la web de Red Eléctrica (sección de datos) la generación de electricidad de hoy en España y anota el porcentaje de cada fuente. Compáralo con tu mix del simulador.</p>''',
 )

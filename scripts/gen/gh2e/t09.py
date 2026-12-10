@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Secular = en el mundo; regular = con regla.', 'Monasterio copia, universidad enseña.', 'Latín culto, romance hablado.'],
     errores=['Pensar que en la Edad Media no había cultura.', 'Idealizar la convivencia de tres culturas.', 'Confundir clero secular y regular.'],
-    videos=[],
+    videos=[('1rXB4TUCFxY', 'Los monasterios medievales', 'Los Viajes de Aspasia')],
     mas=r'''<p>Busca información sobre las Glosas Emilianenses (web del monasterio de San Millán de la Cogolla, en La Rioja) y escribe tres palabras de tu lengua que reconozcas en ellas.</p>''',
 )
