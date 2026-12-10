@@ -13,7 +13,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..'))
 sys.path.insert(0, AQUI)
 
-V = '20261210b'  # versión de los recursos comunes (cambia para saltar la caché)
+V = '20261210c'  # versión de los recursos comunes (cambia para saltar la caché)
 
 
 def esc(s):

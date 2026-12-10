@@ -8,18 +8,18 @@
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");var o={cuaderno:1,poster:1,parciales:1};if(p==="min"||o[p])d.setAttribute("data-piel",p);var t=s.getItem("apuntes-tema");if(o[p])t="dark";if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);d.style.setProperty("--mc","#1f4fd1");d.setAttribute("data-nivel","bach")}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="comun/guia.css?v=20261210b">
-<link rel="stylesheet" href="comun/piel.css?v=20261210b">
-<link rel="stylesheet" href="comun/piel-temas.css?v=20261210b">
+<link rel="stylesheet" href="comun/guia.css?v=20261210c">
+<link rel="stylesheet" href="comun/piel.css?v=20261210c">
+<link rel="stylesheet" href="comun/piel-temas.css?v=20261210c">
 <meta name="theme-color" content="#1f4fd1">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>window.AE = {raiz: '', nivel: 'bach', materia: {id: 'portal', nombre: 'Portal', color: '#1f4fd1', icono: 'ᛃ', fondo: ['∑', '✎', 'π', '★', 'A', '∞']}, guia: {}, temas: [], extra: []};</script>
-<script defer src="comun/asig-nav.js?v=20261210b"></script>
-<script defer src="comun/piel.js?v=20261210b"></script>
-<script defer src="comun/guia.js?v=20261210b"></script>
-<script defer src="comun/sugerencias.js?v=20261210b"></script>
+<script defer src="comun/asig-nav.js?v=20261210c"></script>
+<script defer src="comun/piel.js?v=20261210c"></script>
+<script defer src="comun/guia.js?v=20261210c"></script>
+<script defer src="comun/sugerencias.js?v=20261210c"></script>
 <style>
 :root{--pc:#1f4fd1}
 [data-theme=dark]{--pc:#7ea4ff}
@@ -154,7 +154,7 @@ Sin cuentas, sin cookies y sin analítica: tus favoritas y tu progreso se guarda
     [].forEach.call(v.querySelectorAll('.plegar button'), function (b) { b.addEventListener('click', function () { var o = b.getAttribute('data-p') === '1'; [].forEach.call(v.querySelectorAll('details.curso'), function (d) { d.open = o; plg[d.id] = o; }); guarda(KPL, plg); }); });
     [].forEach.call(v.querySelectorAll('.fav'), function (b) { b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); var k = b.getAttribute('data-k'), i = favs.indexOf(k); if (i >= 0) favs.splice(i, 1); else favs.push(k); guarda(KF, favs); pinta(); }); });
   }
-  function ponEtapa(id) { etapa = id; guarda(KE, id); [].forEach.call(document.querySelectorAll('#etapas button'), function (b) { var on = b.getAttribute('data-e') === id; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); }); pinta(); }
+  function ponEtapa(id) { etapa = id; guarda(KE, id); document.documentElement.setAttribute('data-nivel', {primaria: 'p34', eso: 'e34'}[id] || 'bach'); [].forEach.call(document.querySelectorAll('#etapas button'), function (b) { var on = b.getAttribute('data-e') === id; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); }); pinta(); }
   [].forEach.call(document.querySelectorAll('#filtros button'), function (b) { b.addEventListener('click', function () { filtro = b.getAttribute('data-f'); [].forEach.call(document.querySelectorAll('#filtros button'), function (x) { x.classList.toggle('on', x === b); }); pinta(); }); });
 
   fetch('curriculo.json').then(function (r) { return r.json(); }).then(function (c) {
