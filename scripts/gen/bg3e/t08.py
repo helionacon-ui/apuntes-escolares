@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Nervioso: rápido y breve. Hormonal: lento y duradero.', 'Tendón: músculo-hueso. Ligamento: hueso-hueso.', 'Sol, calcio y ejercicio para unos huesos fuertes.'],
     errores=['Confundir médula ósea y médula espinal.', 'Pensar que la diabetes tipo 1 se debe a comer dulces.', 'Confundir tendón y ligamento.'],
-    videos=[],
+    videos=[('56-AFjqrJ_U', 'La coordinación endocrina (3.º ESO)', 'Víctor Blanco Gozalo')],
     mas=r'''<p>Revisa tu postura al estudiar y el peso de tu mochila (no debería superar el 10-15 % de tu peso). Propón tres cambios para cuidar tu espalda.</p>''',
 )

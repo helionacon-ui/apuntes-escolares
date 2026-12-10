@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Filtrar, recuperar, añadir: las tres fases de la nefrona.', 'Orina muy oscura = bebe más agua.', 'Excreción ≠ egestión.'],
     errores=['Decir que el riñón fabrica la urea.', 'Confundir uréter y uretra.', 'Pensar que la piel no excreta.'],
-    videos=[],
+    videos=[('vuZKtSE8kpI', 'Nutrición: sistema linfático, aparato respiratorio y excretor (3.º ESO)', 'Manuel Greciano')],
     mas=r'''<p>Busca en la web de la Organización Nacional de Trasplantes los datos del último año: ¿cuántos trasplantes de riñón se hicieron en España? Prepara un mural sobre la donación de órganos.</p>''',
 )

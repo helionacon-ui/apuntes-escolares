@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Dibuja el tubo y coloca las glándulas a los lados.', 'Mecánica = romper en trozos; química = romper moléculas.', 'Asocia cada jugo con el nutriente que digiere.'],
     errores=['Confundir egestión y excreción.', 'Pensar que la bilis tiene enzimas: emulsiona, no digiere.', 'Creer que la digestión empieza en el estómago.'],
-    videos=[],
+    videos=[('Mli-PVObT0o', 'Glándulas y órganos del aparato digestivo (3.º ESO)', 'Cuaderno de ciencias')],
     mas=r'''<p>Experimento: pon un trozo de clara de huevo cocida en dos vasos, uno con agua y otro con zumo de piña fresca (que contiene una enzima que digiere proteínas). Observa durante dos días y explica la diferencia.</p>''',
 )

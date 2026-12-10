@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Sensitivo = Sube información; motor = Manda la orden.', 'Regla 60/60 con los auriculares.', 'Dibuja el arco reflejo con cinco cajas.'],
     errores=['Pensar que el cerebro decide los reflejos.', 'Confundir cerebro y encéfalo.', 'Creer que la médula está en el cerebro.'],
-    videos=[],
+    videos=[('YPVK5eegApM', 'Sistema nervioso central y periférico (3.º ESO)', 'Víctor Blanco Gozalo')],
     mas=r'''<p>Haz el experimento de la regla: un compañero suelta una regla y tú la atrapas. La distancia que cae indica tu tiempo de reacción (\(t=\sqrt{2d/9,8}\)). Compara con el simulador.</p>''',
 )

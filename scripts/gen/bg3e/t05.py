@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Arteria = Aleja del corazón.', 'Lado derecho del corazón: sangre pobre en O₂; izquierdo: rica.', 'Tómate el pulso en reposo y tras subir escaleras.'],
     errores=['Decir que las arterias siempre llevan sangre oxigenada.', 'Confundir respiración (celular) con ventilación (mover aire).', 'Pensar que el diafragma sube al inspirar.'],
-    videos=[],
+    videos=[('fxgrwhS0M64', 'El aparato circulatorio (3.º ESO)', 'Color Comunitaria - antes Onda Color de Málaga')],
     mas=r'''<p>Mide tu frecuencia cardíaca en reposo, justo después de un minuto de saltos y cada minuto durante la recuperación. Dibuja la gráfica: cuanto antes vuelve al reposo, mejor forma física.</p>''',
 )
