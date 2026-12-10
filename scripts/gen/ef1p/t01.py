@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Cabeza, tronco, brazos, piernas.', 'Nariz para coger aire.'],
     errores=['Confundir derecha e izquierda.', 'Sentarse encorvado.', 'Respirar muy deprisa.'],
-    videos=[],
+    videos=[('4DFiVskpl9A', 'Aprende las partes del cuerpo', 'Educatoon Espanol')],
     mas='<p>Dibuja tu silueta en un papel grande y escribe el nombre de cada parte.</p>',
 )

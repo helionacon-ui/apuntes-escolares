@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Fiestas, música y bailes de mi tierra.', 'Bailar siguiendo el pulso.'],
     errores=['Pensar que todas las fiestas son iguales.', 'No respetar el turno al bailar en pareja.', 'Olvidar que la tradición se aprende de los mayores.'],
-    videos=[],
+    videos=[('xdTySknuYvo', 'Rituales navideños en la Región de Murcia', 'Un Patrimonio de Cine')],
     mas='<p>Busca fotos de una fiesta de tu localidad y cuéntale a tu clase qué se celebra.</p>',
 )

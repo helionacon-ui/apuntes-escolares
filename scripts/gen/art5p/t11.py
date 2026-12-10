@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Cuadrilla = cuerda + percusión; banda = viento + percusión.', 'Parranda y jota: compás de tres.'],
     errores=['Pensar que el folclore es «música antigua» que ya no se toca.', 'Confundir cuadrilla y banda.', 'Creer que el flamenco solo es de Andalucía: los cantes de las minas son de aquí.'],
-    videos=[],
+    videos=[('xdTySknuYvo', 'Rituales navideños en la Región de Murcia', 'Un Patrimonio de Cine')],
     mas=r'''<p>Aprende los pasos básicos de una parranda con tu clase o con un grupo de coros y danzas de tu municipio. En ESO volverás a estudiar el folclore de la Región.</p>''',
 )

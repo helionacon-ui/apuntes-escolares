@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Igualdad legal ≠ igualdad real.', 'Detecta el estereotipo: ¿lo dirías igual del otro sexo?', '016: recuérdalo.'],
     errores=['Pensar que la igualdad ya está conseguida del todo.', 'Confundir celos con amor.', 'Creer que la violencia solo es física.'],
-    videos=[],
+    videos=[('j7f_c5XhX4s', 'Ni más ni menos: ¿qué es la igualdad de género?', 'Gobierno de Aragón')],
     mas=r'''<p>Investiga la vida de una científica o inventora (por ejemplo, Margarita Salas o Hedy Lamarr) y prepara una ficha para el 11 de febrero, Día de la Mujer y la Niña en la Ciencia.</p>''',
 )

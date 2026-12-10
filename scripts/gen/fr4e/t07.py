@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['¿à + persona? lui/leur. ¿à + lugar? y.', 'Con cantidades, en + número.', 'Lee la frase entera: el pronombre siempre va antes del verbo que lo lleva.'],
     errores=['*Je vais voir-la → Je vais la voir.', '*Je leurs parle → Je leur parle.', '*Je le parle (a él) → Je lui parle.'],
-    videos=[],
+    videos=[('NPS4hnCHv-4', "Les pronoms compléments d'objet direct et indirect (COD et COI)", 'Parlez-vous FRENCH : Cours de français')],
     mas=r'''<p>Coge un texto tuyo anterior y busca repeticiones. Sustitúyelas por pronombres y compara cuál suena más natural.</p>''',
 )

@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Legislativo hace, ejecutivo aplica, judicial juzga.', '1978 Constitución, 1982 Estatuto.', 'Democracia = votar + derechos + pluralismo.'],
     errores=['Pensar que democracia es solo votar.', 'Confundir Gobierno y Cortes.', 'Creer que la mayoría puede hacer cualquier cosa.'],
-    videos=[],
+    videos=[('Gi3iKzVtU6E', 'La Constitución Española de 1978', 'El blog del profe Pedro')],
     mas=r'''<p>Consulta en la web del Congreso o de la Asamblea Regional cómo se tramita una ley. Después, organiza en clase una simulación: propuesta, debate, enmiendas y votación.</p>''',
 )

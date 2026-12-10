@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Hechos → valores → opciones → decisión.', 'Pregúntate: ¿y si todos hicieran lo mismo?', 'Ponte en el lugar de cada afectado.'],
     errores=['Confundir lo legal con lo justo.', 'Decidir por presión del grupo.', 'Pensar que la libertad es hacer lo que me apetece sin consecuencias.'],
-    videos=[],
+    videos=[('HUwUj96j-wA', '¿Qué es la ética? Explicación fácil', 'En Minutos • Educación')],
     mas=r'''<p>Durante una semana, apunta una decisión diaria en la que haya un valor en juego (ayudar, decir la verdad, compartir). Al final, escribe qué te guió en cada caso.</p>''',
 )

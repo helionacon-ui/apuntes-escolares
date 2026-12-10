@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Navidad → aguilandos.', 'La Unión → cante de las minas.'],
     errores=['Pensar que lo tradicional es aburrido.', 'Confundir cuadrilla con orquesta.', 'Olvidar preguntar a los mayores.'],
-    videos=[],
+    videos=[('xdTySknuYvo', 'Rituales navideños en la Región de Murcia', 'Un Patrimonio de Cine')],
     mas=r'''<p>Aprende con tu familia una canción tradicional de tu pueblo y cántala en clase.</p>''',
 )

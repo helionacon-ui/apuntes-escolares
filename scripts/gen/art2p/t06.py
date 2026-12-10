@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Muchos dibujos rápidos = movimiento.', 'Cada dibujo cambia un poquito.'],
     errores=['Hacer cambios muy grandes entre dibujos.', 'Ver pantallas mucho rato.', 'Pensar que los dibujos animados se mueven solos.'],
-    videos=[],
+    videos=[('uWA4ZBaVZyA', 'Cómo construir un taumatropo paso a paso', 'Kids & Teens online')],
     mas='<p>Haz un libro animado en la esquina de un cuaderno viejo.</p>',
 )
