@@ -78,6 +78,6 @@ T = dict(
     ],
     trucos=['Románico: redondo, grueso, oscuro.', 'Portada = libro de piedra.', 'Camino de Santiago = autopista del románico.'],
     errores=['Confundir contrafuerte con arbotante.', 'Pensar que hay mucho románico en Murcia.', 'Confundir el arco de medio punto con el de herradura.'],
-    videos=[],
+    videos=[('jY0FEfPlzl4', 'Repasa el románico en 7 minutos', 'Menudo Historión')],
     mas=r'''<p>Elige una iglesia románica del Camino de Santiago y busca su planta. Señala la nave, el transepto, el ábside y la girola si la tiene.</p>''',
 )

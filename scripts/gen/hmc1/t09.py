@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Tres fases: Eje gana (39-41), giro (42-43), Aliados ganan (44-45).', 'Une Holocausto con DUDH y ONU.', 'Fechas clave: 1-9-1939 y 1945.'],
     errores=['Decir que la guerra empezó en 1941.', 'Olvidar el frente del Pacífico.', 'Minimizar el Holocausto.'],
-    videos=[],
+    videos=[('8WgyyDfEc60', 'La Segunda Guerra Mundial explicada en 17 minutos', 'Clases Particulares en Ávila')],
     mas=r'''<p>Lee fragmentos del <i>Diario de Ana Frank</i> o busca la historia de los españoles deportados a Mauthausen.</p>''',
 )

@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Botella siempre a mano.', 'Antes de dormir: pantallas apagadas.'],
     errores=['Esperar a tener mucha sed para beber.', 'Hacer deporte justo después de una comida copiosa.', 'Pensar que hace falta comer «suplementos».'],
-    videos=[],
+    videos=[('hz7Nhi3klfo', 'Plato saludable de la Universidad de Harvard en Educación Física', 'Mi Educación Física')],
     mas=r'''<p>Prepara con tu familia un almuerzo saludable para un día de excursión. En Conocimiento del Medio estudiaste el plato saludable: ¡relaciónalo!</p>''',
 )

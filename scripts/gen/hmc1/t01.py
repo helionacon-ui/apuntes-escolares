@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Estamento = por nacimiento; clase = por riqueza.', 'Asocia cada ilustrado con una idea.', 'En el comentario: clasificar, analizar, contextualizar, valorar.'],
     errores=['Meter a la burguesía entre los privilegiados.', 'Confundir despotismo ilustrado con monarquía parlamentaria.', 'Resumir la fuente sin explicarla.'],
-    videos=[],
+    videos=[('eqRZWAH--UA', 'El Antiguo Régimen: absolutismo, parlamentarismo y sociedad estamental', 'Clases Particulares en Ávila'), ('WLlWqCfIdcI', 'El Antiguo Régimen: características y política (4.º ESO)', 'elmosaicodelahistoria-Sergio Paredes')],
     mas=r'''<p>Busca información sobre el Arsenal de Cartagena y su relación con la política naval de los Borbones en el siglo XVIII.</p>''',
 )

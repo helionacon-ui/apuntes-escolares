@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Agua antes, durante y después.', 'Fruta en la mochila.'],
     errores=['Hacer ejercicio sin desayunar.', 'Beber refrescos en vez de agua.', 'Acostarse tarde con el móvil.'],
-    videos=[],
+    videos=[('hz7Nhi3klfo', 'Plato saludable de la Universidad de Harvard en Educación Física', 'Mi Educación Física')],
     mas='<p>Prepara con tu familia un menú de almuerzos saludables para toda la semana.</p>',
 )

@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Empieza siempre por el verbo y la concordancia.', 'Usa las pruebas de sustitución con pronombres.', 'Si el complemento concuerda en género y número con el sujeto o el CD, piensa en predicativo.'],
     errores=['Tomar como sujeto el primer sustantivo.', 'Confundir CI y CD de persona (a + persona).', 'Considerar sujeto el SN de «hay».'],
-    videos=[],
+    videos=[('05kVG3IV4bI', 'Oración simple: análisis sintáctico en 10 pasos', 'academia JAF')],
     mas=r'''<p>Escribe un tuit de 280 caracteres sobre tu lugar favorito de la Región usando al menos un CD, un CI, un CC y un predicativo. Después, analízalo.</p>''',
 )

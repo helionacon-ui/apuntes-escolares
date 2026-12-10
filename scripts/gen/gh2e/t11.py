@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Gótico: alto, fino, luminoso.', 'Crucería + arbotante = muro libre.', 'Murcia: gótico dentro, barroco fuera.'],
     errores=['Confundir arbotante y contrafuerte.', 'Decir que la fachada de la catedral de Murcia es gótica.', 'Pensar que el mudéjar es arte musulmán de al-Ándalus.'],
-    videos=[],
+    videos=[('09VWWNMRe30', 'Historia del arte gótico (arquitectura gótica)', 'Pero eso es otra Historia')],
     mas=r'''<p>Visita la catedral de Murcia o su web y localiza la capilla de los Vélez. Dibuja un detalle de su decoración y explica por qué se llama gótico «flamígero» (en forma de llama).</p>''',
 )
