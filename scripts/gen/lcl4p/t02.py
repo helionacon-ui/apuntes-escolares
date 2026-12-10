@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Primero, después, al final.', 'Tarjeta con palabras clave, no un texto entero.'],
     errores=['Leer la exposición sin mirar al público.', 'Hablar muy deprisa.', 'Interrumpir.'],
-    videos=[],
+    videos=[('y8gc0I75J3U', 'Técnicas para hablar en público', 'Teacher Kerly Pabón')],
     mas=r'''<p>Graba con permiso de tu familia un audio contando un cuento y escúchate: ¿se entiende bien?</p>''',
 )

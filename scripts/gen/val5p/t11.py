@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Primero reducir, después reutilizar y, por último, reciclar.', 'Apaga lo que no uses.'],
     errores=['Pensar que lo que hace uno no cuenta.', 'Creer que reciclar basta sin reducir.', 'Dejar aparatos encendidos en espera.'],
-    videos=[],
+    videos=[('FLVCLv3LdUs', 'Objetivos de Desarrollo Sostenible: ¿qué son los ODS?', 'Smile and Learn - Español')],
     mas=r'''<p>Haced en familia un «plan de ahorro» de luz y agua durante un mes y comparad las facturas.</p>''',
 )

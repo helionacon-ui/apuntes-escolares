@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Planteamiento-nudo-desenlace = principio, problema, final.', 'Fábula = animales + moraleja.'],
     errores=['Confundir narrador y protagonista.', 'Escribir un cuento sin problema (sin nudo).', 'Creer que las leyendas son ciertas del todo.'],
-    videos=[],
+    videos=[('IsYlbCZai5U', 'Diferencias entre mitos, leyendas, cuentos y fábulas', 'Eslabón Digital Docente')],
     mas=r'''<p>Inventa una fábula con animales del Mar Menor y escribe su moraleja.</p>''',
 )

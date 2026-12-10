@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Mitigar = menos gases; adaptar = prepararse.', 'Antropo, bio, eco: persona, vida, ecosistema.', 'Mar Menor: 2022, primera laguna con derechos.'],
     errores=['Confundir tiempo (un día) con clima (décadas).', 'Pensar que una persona sola no cuenta.', 'Creer que el cambio climático solo afecta al Ártico.'],
-    videos=[],
+    videos=[('FLVCLv3LdUs', 'Objetivos de Desarrollo Sostenible: ¿qué son los ODS?', 'Smile and Learn - Español')],
     mas=r'''<p>Consulta en la web de la AEMET los datos de temperatura media anual de Murcia o Cartagena en las últimas décadas y represéntalos en una gráfica. ¿Qué tendencia observas?</p>''',
 )

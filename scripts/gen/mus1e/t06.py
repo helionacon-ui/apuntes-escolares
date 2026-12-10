@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Letra nueva = sección nueva.', 'A′ = A con cambios.', 'Estribillo = letra que se repite.'],
     errores=['Llamar estribillo a cualquier parte pegadiza.', 'Confundir homofonía y melodía acompañada.', 'Poner letra nueva a una vuelta variada.'],
-    videos=[],
+    videos=[('mwjguk-LRgE', 'La textura musical', 'Profe Música Instituto')],
     mas=r'''<p>Elige tu canción favorita y haz un musicograma con colores para cada sección.</p>''',
 )

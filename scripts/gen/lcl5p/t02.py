@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Ensaya delante de alguien de tu familia.', 'Cuenta: se habla a unas 120 palabras por minuto.'],
     errores=['Leer el guion sin mirar al público.', 'Hablar muy deprisa por los nervios.', 'Interrumpir en un debate.'],
-    videos=[],
+    videos=[('y8gc0I75J3U', 'Técnicas para hablar en público', 'Teacher Kerly Pabón')],
     mas=r'''<p>Graba con permiso tu exposición y escúchala: descubrirás tus muletillas. En ESO harás exposiciones más largas y debates con argumentos y contraargumentos.</p>''',
 )

@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Ojos que miran, boca que espera.', 'Hola, por favor, gracias, adiós.'],
     errores=['Interrumpir a quien habla.', 'Gritar para que te oigan.', 'Reírse de cómo habla otra persona.'],
-    videos=[],
+    videos=[('y8gc0I75J3U', 'Técnicas para hablar en público', 'Teacher Kerly Pabón')],
     mas='<p>En la cena, jugad a que cada uno cuente algo de su día mientras los demás escuchan sin interrumpir.</p>',
 )

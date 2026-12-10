@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Busca el nudo preguntándote: ¿qué problema tiene el protagonista?', 'Lee el teatro en voz alta, repartiendo los papeles.'],
     errores=['Confundir el autor con el narrador.', 'Olvidar los paréntesis en las acotaciones.', 'Resumir un cuento sin contar el desenlace.'],
-    videos=[],
+    videos=[('IsYlbCZai5U', 'Diferencias entre mitos, leyendas, cuentos y fábulas', 'Eslabón Digital Docente')],
     mas=r'''<p>Escribe con tu grupo una escena corta y representadla en clase. En ESO estudiarás los géneros literarios y la estructura de la novela.</p>''',
 )

@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Cuéntalo en tres frases: si puedes, lo has entendido.', 'Subraya a lápiz lo importante.'],
     errores=['Leer muy deprisa sin entender.', 'No respetar los signos al leer en voz alta.', 'Responder sin volver al texto.'],
-    videos=[],
+    videos=[('SBIyxR8pBNc', 'Comprensión lectora para niños', 'La BiBlioTHeKa')],
     mas=r'''<p>Hazte con tu familia el carné de la biblioteca pública de tu municipio y elige un libro cada quince días.</p>''',
 )

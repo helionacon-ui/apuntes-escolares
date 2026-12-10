@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Recetas y normas: imperativo con vous.', 'Con desconocidos, vous y s’il vous plaît.', 'devrais = deberías; voudrais = querría.'],
     errores=['*Manges ! → Mange !', '*Ne le mange-pas ! → Ne le mange pas !', 'Tutear a un adulto desconocido.'],
-    videos=[],
+    videos=[('d5yZVDAOjJI', 'El modo imperativo en francés', 'Clases de Francés Fácil con Nelson')],
     mas=r'''<p>Escribe en francés las instrucciones para ir desde tu instituto hasta un lugar emblemático de tu localidad, y la receta de un plato típico de Murcia (por ejemplo, el zarangollo) en imperativo.</p>''',
 )

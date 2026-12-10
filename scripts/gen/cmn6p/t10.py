@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Rotación = ruleta que gira sobre sí misma.', 'Tiempo = hoy; clima = siempre.'],
     errores=['Pensar que en verano la Tierra está más cerca del Sol.', 'Confundir tiempo y clima.', 'Tirar el vidrio al amarillo.'],
-    videos=[],
+    videos=[('FLVCLv3LdUs', 'Objetivos de Desarrollo Sostenible: ¿qué son los ODS?', 'Smile and Learn - Español')],
     mas=r'''<p>Haz durante un mes un diario del tiempo con temperatura y lluvia. En ESO estudiarás los climas del mundo y los climogramas.</p>''',
 )

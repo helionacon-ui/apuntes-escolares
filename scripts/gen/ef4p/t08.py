@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Compite contigo mismo.', 'Lanza solo con el campo libre.'],
     errores=['Lanzar cuando hay alguien delante.', 'Salir antes de la señal.', 'Compararse siempre con los demás.'],
-    videos=[],
+    videos=[('zn_QPVN7cmM', 'Tipos de pruebas en el atletismo', 'TEACHER DEPORTES')],
     mas='<p>Mide con tu familia cuánto saltas a pies juntos en la playa y apúntalo cada mes.</p>',
 )

@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['m/s × 3,6 = km/h.', 'Corre hasta pasar la meta, no frenes antes.'],
     errores=['Frenar antes de la línea de meta.', 'Recoger material mientras otros lanzan.', 'Compararte siempre con el más rápido.'],
-    videos=[],
+    videos=[('zn_QPVN7cmM', 'Tipos de pruebas en el atletismo', 'TEACHER DEPORTES')],
     mas=r'''<p>En muchos municipios de la Región hay pistas de atletismo y escuelas deportivas municipales. Lleva un registro de tus marcas durante el curso.</p>''',
 )

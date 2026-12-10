@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Mira, esquiva, para.', 'Adelante, atrás, de lado.'],
     errores=['Correr sin mirar.', 'Frenar de golpe delante de otro.', 'Ir hacia atrás deprisa.'],
-    videos=[],
+    videos=[('EaaUQTZS9X0', 'Habilidades motrices básicas', 'Nacho Pérez EF')],
     mas='<p>En el parque, prueba a ir de un banco a otro de cuatro formas distintas.</p>',
 )

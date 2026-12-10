@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Título, dibujos, ¡a leer!', 'Quién, dónde, qué pasa, cómo acaba.'],
     errores=['Leer tan rápido que no se entiende.', 'No parar en los puntos.', 'Inventar palabras en vez de leerlas.'],
-    videos=[],
+    videos=[('SBIyxR8pBNc', 'Comprensión lectora para niños', 'La BiBlioTHeKa')],
     mas='<p>Lee cada noche un ratito con tu familia y elegid juntos el siguiente libro en la biblioteca.</p>',
 )

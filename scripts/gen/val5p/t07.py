@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Cambia «de chicos» o «de chicas» por «de quien le guste».', 'Tareas por turnos: justo para todos.'],
     errores=['Reírse de alguien por sus gustos.', 'Pensar que los estereotipos «son verdad».', 'Dejar las tareas de casa siempre a la misma persona.'],
-    videos=[],
+    videos=[('jjkjaoeYx58', 'Igualdad de género (ODS 5)', 'Smile and Learn - Español')],
     mas=r'''<p>Busca con tu familia la historia de una mujer científica, deportista o artista de la Región de Murcia y cuéntala en clase.</p>''',
 )

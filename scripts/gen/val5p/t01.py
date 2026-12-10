@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Para, respira, nombra, elige.', '«Me siento… porque…»: la frase mágica.'],
     errores=['Pensar que hay emociones prohibidas.', 'Esconder siempre lo que sientes.', 'Reírse de cómo se siente otro.'],
-    videos=[],
+    videos=[('niydnirJM6E', 'Aprende sobre la alegría y las emociones', 'Smile and Learn - Español')],
     mas=r'''<p>Haz un «diario de emociones» una semana: cada noche apunta qué sentiste y por qué. Compártelo con tu familia si quieres.</p>''',
 )

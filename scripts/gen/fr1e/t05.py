@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Pregunta informal: sube la voz. Formal: inversión.', 'Verbo detrás → qui. Sujeto detrás → que.', 'quel siempre al lado de un nombre o de être.'],
     errores=['*Quoi tu fais ? (en escrito) → Qu’est-ce que tu fais ?', '*Qu’il arrive (relativo sujeto) → qui arrive.', '*A-il → A-t-il.'],
-    videos=[],
+    videos=[('75DrykbLFK4', 'Cómo hacer preguntas en francés (parte 1)', 'Aprenda Francés con Pascal')],
     mas=r'''<p>Prepara diez preguntas para entrevistar a un estudiante francés que visita tu instituto: usa al menos tres formas de preguntar y cinco interrogativos distintos.</p>''',
 )

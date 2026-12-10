@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Salto: impulso, vuelo y caída suave.', 'Practica con tu lado «malo»: mejora rápido.'],
     errores=['Caer con las piernas rectas.', 'Hacer volteretas fuera de la colchoneta.', 'Usar siempre el mismo lado.'],
-    videos=[],
+    videos=[('EaaUQTZS9X0', 'Habilidades motrices básicas', 'Nacho Pérez EF')],
     mas=r'''<p>Monta en casa un pequeño circuito con cojines y una cuerda en el suelo: salta, gira y equilibra. En ESO estas habilidades se convertirán en técnicas deportivas.</p>''',
 )

@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Pregúntate en cada párrafo: «¿de qué me habla?».', 'Subraya poco: si lo subrayas todo, no destaca nada.'],
     errores=['Copiar frases enteras en el resumen.', 'Confundir un detalle con la idea principal.', 'Mezclar la opinión con el resumen.'],
-    videos=[],
+    videos=[('SBIyxR8pBNc', 'Comprensión lectora para niños', 'La BiBlioTHeKa')],
     mas=r'''<p>Visita con tu familia la biblioteca de tu barrio y apunta en un cuaderno los libros que lees. En ESO harás resúmenes y esquemas de textos más largos.</p>''',
 )

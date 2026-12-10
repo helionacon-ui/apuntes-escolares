@@ -59,6 +59,6 @@ T = dict(
     ],
     trucos=['Semivida: divide entre dos tantas veces como semividas.', 'Eras: Pre-Paleo-Meso-Ceno: «antes, antigua, media, reciente».', 'Corte: lo que corta es más moderno.'],
     errores=['Usar carbono-14 para rocas de millones de años.', 'Pensar que humanos y dinosaurios coincidieron.', 'Olvidar que el Precámbrico es la mayor parte del tiempo.'],
-    videos=[],
+    videos=[('E5OoB53Z0Y0', 'Eones, eras, periodos y épocas en 13 minutos', 'MultiChannel')],
     mas=r'''<p>Investiga qué se ha encontrado en la Cueva Victoria de Cartagena y por qué es importante para la llegada de los humanos a Europa.</p>''',
 )

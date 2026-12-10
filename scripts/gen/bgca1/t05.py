@@ -57,6 +57,6 @@ T = dict(
     ],
     trucos=['P = primeras y pasan por todo; S = segundas y solo sólidos.', 'MoGuLe: Moho, Gutenberg, Lehmann, de fuera a dentro.', 'Composición ≠ comportamiento: dos modelos.'],
     errores=['Confundir litosfera y corteza.', 'Decir que el núcleo es todo líquido.', 'Mezclar los dos modelos.'],
-    videos=[],
+    videos=[('HRQWySAtG6A', 'Estructura de la Tierra y deriva continental', 'Ángel Bardasco')],
     mas=r'''<p>Busca un sismograma real del Instituto Geográfico Nacional e identifica la llegada de las ondas P y S.</p>''',
 )

@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Mira al objetivo antes de lanzar.', 'Recibe con manos blandas.'],
     errores=['Lanzar sin mirar.', 'Recibir con los brazos rígidos.', 'Correr mirando al suelo.'],
-    videos=[],
+    videos=[('EaaUQTZS9X0', 'Habilidades motrices básicas', 'Nacho Pérez EF')],
     mas='<p>Juega en el parque a la rayuela, a la comba y a pasarte la pelota con tu familia.</p>',
 )

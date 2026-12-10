@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Ma + vocal → mon.', 'Il y a = hay.', 'Sur arriba, sous abajo.'],
     errores=['*ma amie.', '*de le.', 'Confundir sur y sous.'],
-    videos=[],
+    videos=[('TpABOX4GiBI', 'La familia en francés: vocabulario y pronunciación', 'Lección Francés Fácil')],
     mas=r'''<p>Dibuja el plano de tu casa o de tu barrio y escribe debajo cinco frases en francés diciendo dónde está cada cosa.</p>''',
 )

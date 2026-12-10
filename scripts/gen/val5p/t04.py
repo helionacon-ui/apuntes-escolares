@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Antes de publicar: ¿me importaría que lo viera todo el colegio?', 'Si dudas, no lo reenvíes.'],
     errores=['Compartir contraseñas con amigos.', 'Reenviar fotos de otros sin permiso.', 'Callarse ante el ciberacoso.'],
-    videos=[],
+    videos=[('tBObvkx_nOg', 'Uso responsable de la tecnología: primer móvil, ciberacoso, bulos y privacidad', 'Smile and Learn - Español')],
     mas=r'''<p>Con tu familia, revisa la configuración de privacidad de los dispositivos de casa. La web del Instituto Nacional de Ciberseguridad (INCIBE) tiene consejos para familias.</p>''',
 )

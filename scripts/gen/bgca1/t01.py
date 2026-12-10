@@ -59,6 +59,6 @@ T = dict(
     ],
     trucos=['Pregunta: ¿qué cambio?, ¿qué mido?, ¿qué mantengo igual?', 'Independiente en el eje X.', 'Una sola variable cada vez.'],
     errores=['Confundir variable dependiente e independiente.', 'Sacar conclusiones de un solo dato.', 'Confundir correlación y causalidad.'],
-    videos=[],
+    videos=[('t0gn-Xpo-pE', 'El método científico: teoría', 'Juan Sanmartin')],
     mas=r'''<p>Diseña un experimento casero con semillas de judía: ¿germinan igual con agua del grifo y con agua salada? Escribe el informe.</p>''',
 )

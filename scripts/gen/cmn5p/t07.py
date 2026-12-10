@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Renovable = se renueva (sol, viento, agua).', 'Tono agudo: pajarito; grave: tambor.'],
     errores=['Decir que la energía «se gasta» y desaparece.', 'Confundir reflexión y refracción.', 'Pensar que el sonido viaja en el vacío.'],
-    videos=[],
+    videos=[('aINlFT1m-sM', 'Tipos de energías: renovables y no renovables', 'Smile and Learn - Español')],
     mas=r'''<p>Construye un teléfono con dos vasos y un hilo y comprueba cómo viaja el sonido. En ESO estudiarás la energía, la luz y el sonido con fórmulas.</p>''',
 )
