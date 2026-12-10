@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Palotes de 5 en 5: cuatro y uno cruzado.', 'Moda = la que «está de moda», la más repetida.'],
     errores=['Olvidar el título del gráfico.', 'Hacer barras de distinto ancho.', 'Confundir posible con seguro.'],
-    videos=[],
+    videos=[('ytExXjzYY8Q', 'Organizar datos: gráfico de barras y pictograma', 'Patico De Hule')],
     mas=r'''<p>Haz una encuesta en tu familia sobre su comida favorita y dibuja el gráfico de barras.</p>''',
 )

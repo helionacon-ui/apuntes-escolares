@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Largo → metro. Pesado → kilo. Lleno → litro.', '1 m = 100 cm.'],
     errores=['Medir sin empezar en el 0 de la regla.', 'Confundir peso y tamaño.', 'Usar litros para medir longitudes.'],
-    videos=[],
+    videos=[('D-Txj8PaB_I', 'Unidades de medida: el centímetro y el metro', 'Peques Aprenden Jugando')],
     mas='<p>Mide con una cinta métrica la altura de todas las personas de tu casa y ordénalas.</p>',
 )

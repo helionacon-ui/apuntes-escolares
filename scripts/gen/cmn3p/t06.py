@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Medio plato verde.', 'Agua siempre; refrescos, casi nunca.'],
     errores=['Saltarse el desayuno.', 'Comer muchos ultraprocesados.', 'Pensar que la fruta en zumo envasado es igual que la fruta.'],
-    videos=[],
+    videos=[('qd_aTqVLL98', 'Hábitos de alimentación saludables', 'La BiBlioTHeKa')],
     mas=r'''<p>Ve al mercado con tu familia y apunta qué frutas y verduras son de temporada.</p>''',
 )

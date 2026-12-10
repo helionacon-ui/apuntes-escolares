@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Esquina de folio = recto.', 'Agudo «pincha», obtuso «se abre».'],
     errores=['Pensar que un ángulo es mayor porque sus lados se dibujan más largos.', 'Confundir secantes y perpendiculares.', 'Llamar recta a un segmento.'],
-    videos=[],
+    videos=[('Khvtvlqm6vc', 'Los ángulos', 'Aprende con Tía Viviana')],
     mas=r'''<p>Haz fotos de ángulos rectos, agudos y obtusos en tu calle (con permiso y sin personas) y clasifícalas.</p>''',
 )

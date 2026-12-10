@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Denominador = «de cuántas», numerador = «cuántas cojo».', 'Fracción de un número: divide abajo, multiplica arriba.'],
     errores=['Dibujar partes desiguales.', 'Pensar que 1/5 es mayor que 1/3 porque 5 es mayor.', 'Confundir numerador y denominador.'],
-    videos=[],
+    videos=[('Y-gx7CReA4E', 'Las fracciones para niños', 'Smile and Learn - Español')],
     mas=r'''<p>En la cocina, busca recetas con «medio litro» o «un cuarto de kilo» y averigua cuánto es.</p>''',
 )

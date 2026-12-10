@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Ojos, orejas, nariz, lengua, piel.', 'Cabeza, tronco y extremidades.'],
     errores=['Mirar el sol directamente.', 'Poner los cascos muy altos.', 'Pensar que el tacto solo está en las manos.'],
-    videos=[],
+    videos=[('09D2nTdbrs0', 'Los cinco sentidos: vista, oído, gusto, olfato y tacto', 'Patico De Hule')],
     mas='<p>Haz una cata a ciegas en casa: prueba alimentos con los ojos tapados y adivina cuáles son.</p>',
 )

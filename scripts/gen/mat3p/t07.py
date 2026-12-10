@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Mayor → menor: multiplica. Menor → mayor: divide.', '«Kilo» significa mil: kilómetro, kilogramo.'],
     errores=['Mezclar unidades al sumar.', 'Confundir masa y capacidad.', 'Empezar a medir desde el borde de la regla en vez de desde el 0.'],
-    videos=[],
+    videos=[('D-Txj8PaB_I', 'Unidades de medida: el centímetro y el metro', 'Peques Aprenden Jugando')],
     mas=r'''<p>Mide con una cinta métrica la altura de tu familia y ordénala. Pesa con una báscula de cocina distintas frutas.</p>''',
 )

@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Fruta y verdura cada día.', 'Manos, dientes, descanso y juego.'],
     errores=['Saltarse el desayuno.', 'Beber refrescos en vez de agua.', 'Usar pantallas antes de dormir.'],
-    videos=[],
+    videos=[('qd_aTqVLL98', 'Hábitos de alimentación saludables', 'La BiBlioTHeKa')],
     mas='<p>Haced en familia el menú sano de una semana y pegadlo en la nevera.</p>',
 )

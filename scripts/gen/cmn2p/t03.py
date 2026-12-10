@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Doméstico = en casa. Salvaje = libre.', 'Plantas → herbívoro. Carne → carnívoro.'],
     errores=['Pensar que el delfín es un pez (es un mamífero).', 'Querer tener animales salvajes en casa.', 'Confundir plumas y pelo.'],
-    videos=[],
+    videos=[('swoNNbF23aU', 'Los animales vertebrados e invertebrados', 'Smile and Learn - Español')],
     mas='<p>Haz una ficha de tu animal favorito: cómo es, cómo se mueve, qué come y cómo nace.</p>',
 )

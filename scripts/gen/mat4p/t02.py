@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Estima antes, comprueba después.', 'Sumar 99 es sumar 100 y quitar 1.'],
     errores=['Colocar mal las columnas.', 'Olvidar la llevada.', 'Restar la cifra pequeña a la grande en cada columna, sin pedir prestado.'],
-    videos=[],
+    videos=[('obyObKSixaE', 'Suma llevando para niños', 'Karla M.')],
     mas=r'''<p>En el supermercado, intenta calcular de cabeza el total de tres productos antes de llegar a la caja.</p>''',
 )

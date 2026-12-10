@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Tri 3, cuadri 4, penta 5, hexa 6, octo 8.', 'Diámetro = 2 radios.'],
     errores=['Llamar círculo a la línea.', 'Pensar que el cuadrado no es un rectángulo (¡lo es!).', 'Contar dos veces el mismo vértice.'],
-    videos=[],
+    videos=[('E3i2ptq-G5w', 'Los polígonos', 'Smile and Learn - Español')],
     mas=r'''<p>Busca polígonos en las señales de tráfico de tu barrio y clasifícalos por sus lados.</p>''',
 )

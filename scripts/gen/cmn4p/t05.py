@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['5 sentidos, 5 órganos.', 'Hueso sostiene, músculo mueve, articulación une.'],
     errores=['Llevar la mochila colgada de un solo hombro.', 'Poner los cascos muy altos.', 'Confundir tendones con huesos.'],
-    videos=[],
+    videos=[('09D2nTdbrs0', 'Los cinco sentidos: vista, oído, gusto, olfato y tacto', 'Patico De Hule')],
     mas=r'''<p>Haz un circuito de sentidos con tu familia: adivina objetos con los ojos tapados usando el tacto y el olfato.</p>''',
 )

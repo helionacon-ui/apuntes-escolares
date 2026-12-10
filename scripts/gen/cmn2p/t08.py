@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Enchufes y cables: no se tocan.', 'Imán: hierro sí, plástico no.'],
     errores=['Usar aparatos con las manos mojadas.', 'Pensar que el imán atrae cualquier cosa.', 'Usar la tableta sin permiso.'],
-    videos=[],
+    videos=[('aR6NfRBz7ME', 'Las máquinas simples y compuestas', 'Smile and Learn - Español')],
     mas='<p>Haz con tu familia una lista de las máquinas de casa y apunta si usan electricidad.</p>',
 )

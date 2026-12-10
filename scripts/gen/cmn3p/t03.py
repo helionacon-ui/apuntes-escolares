@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Raíz bebe, hoja cocina, flor y fruto hacen semillas.', 'Luz + agua + aire = alimento + oxígeno.'],
     errores=['Pensar que las plantas «comen» tierra.', 'Creer que todas las plantas tienen flores grandes.', 'Regar en exceso: también daña la raíz.'],
-    videos=[],
+    videos=[('wBjaQuyMr18', 'La planta y sus partes', 'Smile and Learn - Español')],
     mas=r'''<p>Siembra en clase o en casa una semilla de tomate o de judía y dibuja cada semana cómo crece.</p>''',
 )

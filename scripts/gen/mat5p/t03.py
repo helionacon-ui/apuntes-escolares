@@ -80,6 +80,6 @@ T = dict(
     ],
     trucos=['Para buscar divisores, busca parejas: cuando se repiten, ya están todos.', 'Si un número es par y mayor que 2, no es primo.'],
     errores=['Pensar que el 1 es primo.', 'Confundir múltiplo con divisor.', 'Olvidar el propio número en la lista de divisores.'],
-    videos=[],
+    videos=[('oaXwpzoM1Z8', 'Números primos y compuestos, múltiplos y divisores', 'alfonsoeducador')],
     mas=r'''<p>Los ordenadores usan números primos muy grandes para proteger los mensajes. En ESO descompondrás números en factores primos para calcular el m.c.m. y el m.c.d. de forma rápida.</p>''',
 )

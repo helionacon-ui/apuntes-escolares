@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Más cifras = número mayor.', 'Redondear: 0-4 se queda, 5-9 sube.'],
     errores=['Olvidar los ceros: «ciento cuatro mil veinte» no es 10 420.', 'Comparar solo la última cifra.', 'Leer 254 318 como «doscientos cincuenta y cuatro trescientos…» sin decir «mil».'],
-    videos=[],
+    videos=[('eC6-OOfx1tQ', 'Unidades, decenas y centenas: el valor posicional', 'Smile and Learn - Español')],
     mas=r'''<p>Busca con tu familia cuántos habitantes tiene tu municipio y escríbelo con palabras. En 5.º llegarás a los millones.</p>''',
 )

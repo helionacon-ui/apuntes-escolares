@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['De 13:00 en adelante, resta 12.', 'Cuarto = 15 min; media = 30 min.'],
     errores=['Confundir la aguja corta con la larga.', 'Decir «las cinco y cuarenta y cinco» en vez de «las seis menos cuarto» (las dos valen, pero hay que saber las dos).', 'Olvidar que no todos los meses tienen 30 días.'],
-    videos=[],
+    videos=[('M77RobE9wIc', 'La hora: en punto, y cuarto, y media y menos cuarto', 'Smile and Learn - Español')],
     mas=r'''<p>Haz tu horario de la semana con las horas en formato de 24 horas. En 6.º verás los ángulos, que también se miden en el reloj.</p>''',
 )

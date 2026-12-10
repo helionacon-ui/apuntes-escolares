@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Día: Sol. Noche: Luna y estrellas.', 'Vístete según el tiempo.'],
     errores=['Mirar el Sol directamente.', 'Pensar que el Sol se apaga por la noche.', 'Ir sin agua ni gorra en días de calor.'],
-    videos=[],
+    videos=[('cnHqYcLDTQ4', 'El sistema solar: los planetas y el Sol', 'radiocfg')],
     mas='<p>Haz un calendario del tiempo y dibuja cada día si hace sol, nubes, lluvia o viento.</p>',
 )

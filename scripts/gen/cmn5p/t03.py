@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Arterias = salen (A de «a fuera»). Venas = vuelven.', 'Dibuja el recorrido del alimento con flechas.'],
     errores=['Pensar que la digestión termina en el estómago.', 'Confundir arterias y venas.', 'Creer que solo respiramos por la boca.'],
-    videos=[],
+    videos=[('TL88Ejn906k', 'El aparato digestivo', 'La BiBlioTHeKa')],
     mas=r'''<p>Mide tus pulsaciones en reposo y después de saltar un minuto. ¿Cuánto suben? En ESO estudiarás cada aparato con más detalle.</p>''',
 )

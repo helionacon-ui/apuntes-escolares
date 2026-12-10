@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Cuenta primero lo que más vale.', 'Cambio = pago − precio.'],
     errores=['Confundir céntimos y euros.', 'Sumar en vez de restar para el cambio.', 'No comprobar el cambio.'],
-    videos=[],
+    videos=[('vJpl2v3_ST8', 'Monedas y billetes de euro: valor y suma de dinero', 'Aula chachi')],
     mas='<p>Acompaña a tu familia a comprar y calcula tú el cambio antes de que te lo den.</p>',
 )

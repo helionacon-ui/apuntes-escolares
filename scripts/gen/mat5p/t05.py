@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Completa con ceros para que todos tengan los mismos decimales.', 'Estima primero: 1,85 × 2 es casi 4.'],
     errores=['Pensar que 0,65 es mayor que 0,7 porque 65 es mayor que 7.', 'No alinear las comas al sumar.', 'Olvidar poner la coma en el resultado de la multiplicación.'],
-    videos=[],
+    videos=[('K5gBz7WflAM', 'Números decimales: qué son y cómo se leen', 'Smile and Learn - Español')],
     mas=r'''<p>Mira un tique de la compra de casa y comprueba que la suma está bien. En ESO verás decimales periódicos, como 1/3 = 0,333…</p>''',
 )

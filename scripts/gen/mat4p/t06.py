@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Pasa a céntimos si te lías.', 'Comas en columna siempre.'],
     errores=['Leer 2,05 € como 2 euros y 50 céntimos.', 'Sumar sin alinear las comas.', 'Olvidar los ceros: 3,5 € son 3,50 €.'],
-    videos=[],
+    videos=[('K5gBz7WflAM', 'Números decimales: qué son y cómo se leen', 'Smile and Learn - Español'), ('vJpl2v3_ST8', 'Monedas y billetes de euro: valor y suma de dinero', 'Aula chachi')],
     mas=r'''<p>Acompaña a tu familia a la compra y calcula el cambio antes que la cajera. En 5.º y 6.º trabajarás los porcentajes y los descuentos.</p>''',
 )

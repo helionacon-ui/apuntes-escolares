@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Tri = 3, cuadri = 4.', 'Si rueda, tiene alguna parte curva.'],
     errores=['Llamar «cuadrado» a cualquier figura de 4 lados.', 'Confundir círculo (plano) y esfera (cuerpo).', 'Olvidar contar algún vértice.'],
-    videos=[],
+    videos=[('efCbGeADlb4', 'Figuras planas, líneas y cuerpos geométricos', 'Smile and Learn - Español')],
     mas='<p>Haz un robot con cajas, latas y tapones y di qué cuerpo geométrico es cada pieza.</p>',
 )

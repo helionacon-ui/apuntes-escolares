@@ -80,6 +80,6 @@ T = dict(
     ],
     trucos=['Dibuja barras o pizzas: se ve enseguida qué fracción es mayor.', 'Antes de sumar, mira los denominadores.'],
     errores=['Sumar numeradores y denominadores.', 'Pensar que 1/8 es mayor que 1/4 porque 8 es mayor.', 'Dividir entre el numerador al calcular la fracción de una cantidad.'],
-    videos=[],
+    videos=[('Y-gx7CReA4E', 'Las fracciones para niños', 'Smile and Learn - Español')],
     mas=r'''<p>En la cocina, las recetas usan fracciones: medio litro, un cuarto de kilo, tres cuartos de taza. En 1.º de ESO multiplicarás y dividirás fracciones.</p>''',
 )

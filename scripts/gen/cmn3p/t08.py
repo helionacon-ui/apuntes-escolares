@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Mover, frenar, deformar.', 'Imán + hierro = se pegan.'],
     errores=['Pensar que los imanes atraen cualquier metal.', 'Usar herramientas sin un adulto.', 'Confundir fuerza con energía.'],
-    videos=[],
+    videos=[('aR6NfRBz7ME', 'Las máquinas simples y compuestas', 'Smile and Learn - Español')],
     mas=r'''<p>Busca en el parque máquinas simples (balancín, tobogán, columpio) y dibújalas con sus nombres.</p>''',
 )

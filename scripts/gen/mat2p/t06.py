@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Doble = × 2. Mitad = entre 2.', 'Reparte de uno en uno.'],
     errores=['Confundir doble y mitad.', 'Dar más a uno que a otro.', 'Olvidar decir lo que sobra.'],
-    videos=[],
+    videos=[('8QL-Rws-VXM', 'Aprender a dividir: problemas de la división', 'Smile and Learn - Español')],
     mas='<p>Al merendar en familia, repartid la fruta a partes iguales y comprobad si sobra algo.</p>',
 )

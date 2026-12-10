@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Pregunta, cuenta, dibuja.', 'Barra más alta = más votos.'],
     errores=['Contar dos veces el mismo voto.', 'Dibujos de distinto tamaño en el pictograma.', 'Confundir posible y seguro.'],
-    videos=[],
+    videos=[('ytExXjzYY8Q', 'Organizar datos: gráfico de barras y pictograma', 'Patico De Hule')],
     mas='<p>Haz una encuesta en tu familia sobre la comida favorita y dibuja un gráfico de barras.</p>',
 )

@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Vegetal = verde = cloroplastos.', 'Recuerda NRR: nutrición, relación, reproducción.'],
     errores=['Pensar que los hongos son plantas.', 'Creer que todas las bacterias son malas.', 'Confundir órgano y aparato.'],
-    videos=[],
+    videos=[('aoj9oTvVJ8o', 'La célula: tipos, estructura, funciones y partes', 'Smile and Learn - Español')],
     mas=r'''<p>Mira con una lupa una hoja, un trozo de corcho o una gota de agua de charca. En ESO observarás células al microscopio y estudiarás los grupos de seres vivos con detalle.</p>''',
 )

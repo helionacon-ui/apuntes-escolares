@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['×10: pon un 0.', '×5: acaba en 0 o en 5.'],
     errores=['Sumar en vez de multiplicar: 3 × 4 = 7.', 'Saltarse un número al contar la tabla.', 'Pensar que 2 × 5 y 5 × 2 dan distinto.'],
-    videos=[],
+    videos=[('WES-u3UPDRA', 'La multiplicación: aprende a multiplicar con el aprendiz de brujo', 'Smile and Learn - Español')],
     mas='<p>Canta con tu familia la tabla del 2 mientras subís las escaleras de dos en dos.</p>',
 )

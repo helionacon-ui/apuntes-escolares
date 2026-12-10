@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Las centenas a la izquierda, las unidades a la derecha.', 'Si no hay decenas, pon un 0.'],
     errores=['Escribir 27 en vez de 207.', 'Confundir decenas y unidades.', 'Saltarse números al contar.'],
-    videos=[],
+    videos=[('eC6-OOfx1tQ', 'Unidades, decenas y centenas: el valor posicional', 'Smile and Learn - Español')],
     mas='<p>Busca números en la calle (portales, matrículas, precios) y di cuántas centenas, decenas y unidades tienen.</p>',
 )

@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Paleo = viejo (piedra antigua). Neo = nuevo.', 'Antes de Cristo, los números van hacia atrás.'],
     errores=['Pensar que los dinosaurios convivieron con las personas.', 'Confundir siglo y década.', 'Llevarse piedras de un yacimiento.'],
-    videos=[],
+    videos=[('XQrZ7giSLxI', 'La Prehistoria: 5 cosas que deberías saber', 'Smile and Learn - Español')],
     mas=r'''<p>Visita con tu familia un museo o yacimiento de la Región y dibuja un objeto antiguo explicando para qué servía.</p>''',
 )

@@ -81,6 +81,6 @@ T = dict(
     ],
     trucos=['Para sumar horas, completa primero hasta la hora en punto.', 'Compara el ángulo con la esquina de un folio: ¿más abierto o más cerrado?'],
     errores=['Pensar que 1,5 h son 1 h 50 min (son 1 h 30 min).', 'Leer la escala equivocada del transportador.', 'Sumar minutos como si fueran decimales.'],
-    videos=[],
+    videos=[('Khvtvlqm6vc', 'Los ángulos', 'Aprende con Tía Viviana')],
     mas=r'''<p>Mira el horario de los autobuses de tu ciudad y calcula cuánto dura un trayecto. En ESO aprenderás a sumar y restar ángulos con grados, minutos y segundos.</p>''',
 )

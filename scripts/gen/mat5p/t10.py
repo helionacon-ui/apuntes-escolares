@@ -83,6 +83,6 @@ T = dict(
     ],
     trucos=['Haz un dibujo y escribe las medidas encima.', 'Si sale un área más pequeña que un lado, sospecha.'],
     errores=['Olvidar dividir entre 2 en el triángulo.', 'Usar un lado inclinado como altura.', 'Escribir el área en m en lugar de m².'],
-    videos=[],
+    videos=[('IOgS7r_2QQg', 'Área y perímetro explicados para niños', 'Qué hace Samuel?')],
     mas=r'''<p>Calcula el área de tu habitación y cuántas baldosas de 30 cm × 30 cm harían falta para cubrirla. En ESO calcularás áreas de cuerpos geométricos y volúmenes de cilindros y conos.</p>''',
 )

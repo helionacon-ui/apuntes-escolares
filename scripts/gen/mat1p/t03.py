@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Amigos del 10: 1+9, 2+8, 3+7, 4+6, 5+5.', 'Empieza siempre por las unidades.'],
     errores=['Olvidar la llevada.', 'Colocar mal las columnas.', 'Empezar por la izquierda.'],
-    videos=[],
+    videos=[('obyObKSixaE', 'Suma llevando para niños', 'Karla M.')],
     mas='<p>Cuando vayas a comprar, suma con tu familia el precio de dos cosas.</p>',
 )

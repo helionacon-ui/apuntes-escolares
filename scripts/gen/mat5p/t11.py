@@ -79,6 +79,6 @@ T = dict(
     ],
     trucos=['Para las coordenadas: «primero ando por el pasillo, luego subo la escalera».', 'Construye cuerpos con plastilina y palillos para contar aristas.'],
     errores=['Cambiar el orden de las coordenadas.', 'Confundir área (cm²) y volumen (cm³).', 'Contar dos veces la misma arista.'],
-    videos=[],
+    videos=[('efCbGeADlb4', 'Figuras planas, líneas y cuerpos geométricos', 'Smile and Learn - Español')],
     mas=r'''<p>Dibuja en papel cuadriculado el desarrollo de un cubo, recórtalo y móntalo. En ESO calcularás el volumen de cilindros, conos y esferas.</p>''',
 )

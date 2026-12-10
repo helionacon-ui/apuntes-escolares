@@ -79,6 +79,6 @@ T = dict(
     ],
     trucos=['Sigue el camino de la corriente con el dedo: si se corta, no funciona.', 'Metal = conductor (casi siempre).'],
     errores=['Pensar que un circuito abierto funciona.', 'Creer que los imanes atraen el aluminio o el plástico.', 'Confundir serie y paralelo.'],
-    videos=[],
+    videos=[('SYzxtQQSIDA', 'La electricidad, el magnetismo y el electromagnetismo', 'Smile and Learn - Español')],
     mas=r'''<p>Construye un circuito con una pila, papel de aluminio y una bombilla de linterna, siempre con un adulto. En ESO calcularás la corriente y la resistencia con la ley de Ohm.</p>''',
 )

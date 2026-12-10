@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Perímetro = vuelta al borde. Área = relleno.', 'Cuadrado: perímetro = 4 × lado.'],
     errores=['Confundir perímetro y área.', 'Olvidar un lado al sumar el perímetro.', 'Llamar círculo a la esfera.'],
-    videos=[],
+    videos=[('IOgS7r_2QQg', 'Área y perímetro explicados para niños', 'Qué hace Samuel?')],
     mas=r'''<p>Mide el perímetro de tu habitación con una cinta métrica. Busca en casa objetos con forma de cilindro, cubo y esfera.</p>''',
 )

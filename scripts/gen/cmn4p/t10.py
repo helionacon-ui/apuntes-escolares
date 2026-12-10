@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Rotación = ruleta (día y noche). Traslación = viaje (año).', 'Tiempo = hoy. Clima = siempre.'],
     errores=['Confundir tiempo y clima.', 'Pensar que el Sol gira alrededor de la Tierra.', 'Decir que la Luna tiene luz propia.'],
-    videos=[],
+    videos=[('cnHqYcLDTQ4', 'El sistema solar: los planetas y el Sol', 'radiocfg')],
     mas=r'''<p>Durante dos semanas, anota cada día la temperatura y si llueve, y haz un gráfico del tiempo.</p>''',
 )

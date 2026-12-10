@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['La flecha significa «es comido por».', 'Empieza siempre la cadena por una planta.'],
     errores=['Dibujar las flechas al revés.', 'Olvidar a los descomponedores.', 'Pensar que los humanos no influimos.'],
-    videos=[],
+    videos=[('usDVb2JWhHo', '¿Qué son los ecosistemas? Tipos de ecosistemas', 'Smile and Learn - Español')],
     mas=r'''<p>Visita con tu familia un espacio natural de la Región y haz una lista de seres vivos que observes (sin tocarlos). En ESO estudiarás los ecosistemas y sus problemas ambientales.</p>''',
 )

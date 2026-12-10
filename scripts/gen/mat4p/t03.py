@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Si no recuerdas 7 × 8, piensa 7 × 7 = 49 y suma 7.', 'Para multiplicar por 5: × 10 y la mitad.'],
     errores=['Olvidar la llevada.', 'No correr un lugar el segundo producto parcial.', 'Confundir 6 × 7 con 6 + 7.'],
-    videos=[],
+    videos=[('WES-u3UPDRA', 'La multiplicación: aprende a multiplicar con el aprendiz de brujo', 'Smile and Learn - Español')],
     mas=r'''<p>Juega con tu familia a «tablas relámpago»: uno dice una multiplicación y el otro responde antes de contar hasta tres.</p>''',
 )

@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['El cocodrilo come el número mayor.', 'Par o impar: mira solo la última cifra.'],
     errores=['Comparar solo la primera cifra sin mirar cuántas cifras hay.', 'Escribir el signo al revés.', 'Pensar que el 0 no es par.'],
-    videos=[],
+    videos=[('EZOw3vk8-h4', 'Comparar números', 'La BiBlioTHeKa')],
     mas='<p>Juega con tu familia a las cartas: cada uno saca una y gana quien tenga el número mayor.</p>',
 )

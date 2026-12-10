@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Corta = hora, larga = minutos.', '12 en punto, 3 y cuarto, 6 y media, 9 menos cuarto.'],
     errores=['Confundir las agujas.', 'Decir «las seis menos cuarto» cuando son las seis y cuarto.', 'Desordenar los días de la semana.'],
-    videos=[],
+    videos=[('M77RobE9wIc', 'La hora: en punto, y cuarto, y media y menos cuarto', 'Smile and Learn - Español')],
     mas='<p>Haz un reloj de cartón con agujas que se muevan y practica las horas de tu día.</p>',
 )

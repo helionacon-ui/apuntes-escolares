@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Insecto 6, araña 8.', 'Pelo → mamífero; plumas → ave.'],
     errores=['Pensar que el delfín o la ballena son peces.', 'Pensar que la araña es un insecto.', 'Molestar a los animales en su hábitat.'],
-    videos=[],
+    videos=[('swoNNbF23aU', 'Los animales vertebrados e invertebrados', 'Smile and Learn - Español')],
     mas=r'''<p>Haz una ficha de un animal protegido de la Región (fartet, tortuga mora o águila perdicera) con su grupo, su alimentación y dónde vive.</p>''',
 )

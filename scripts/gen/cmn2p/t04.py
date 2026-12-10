@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Raíz, tallo, hojas, flor, fruto.', 'Agua, luz, tierra y aire.'],
     errores=['Pensar que las plantas no necesitan luz.', 'Arrancar flores en el campo.', 'Regar demasiado: también se estropean.'],
-    videos=[],
+    videos=[('wBjaQuyMr18', 'La planta y sus partes', 'Smile and Learn - Español')],
     mas='<p>Plantad en familia unas semillas de lenteja o de judía y medid cuánto crecen.</p>',
 )

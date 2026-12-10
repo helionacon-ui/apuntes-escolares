@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['La división es la multiplicación al revés.', 'Si el resto es mayor que el divisor, cabe una vez más.'],
     errores=['Dejar un resto mayor que el divisor.', 'Olvidar bajar una cifra.', 'Confundir cociente y resto.'],
-    videos=[],
+    videos=[('8QL-Rws-VXM', 'Aprender a dividir: problemas de la división', 'Smile and Learn - Español')],
     mas=r'''<p>Cuando repartáis algo en casa (una pizza, unas galletas), calcula la división antes de repartir.</p>''',
 )

@@ -82,6 +82,6 @@ T = dict(
     ],
     trucos=['Cuenta los lados con el dedo para no saltarte ninguno.', 'π ≈ 3,14 es «un poco más que 3».'],
     errores=['Confundir circunferencia (la línea) con círculo (la superficie).', 'Usar el radio en lugar del diámetro.', 'Olvidar algún lado al calcular el perímetro.'],
-    videos=[],
+    videos=[('E3i2ptq-G5w', 'Los polígonos', 'Smile and Learn - Español')],
     mas=r'''<p>Busca polígonos en los mosaicos romanos del Museo del Teatro Romano de Cartagena o en las baldosas de tu calle. En ESO usarás el teorema de Pitágoras en los triángulos rectángulos.</p>''',
 )

@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Nace, crece, se alimenta, muere: está vivo.', 'Que se mueva no significa que esté vivo.'],
     errores=['Pensar que un coche está vivo porque se mueve.', 'Pensar que las plantas no están vivas.', 'Olvidar los hongos.'],
-    videos=[],
+    videos=[('NX6CwdDKzDw', 'Las funciones vitales de los seres vivos: relación, nutrición y reproducción', 'Smile and Learn - Español')],
     mas='<p>Cuida una planta en casa y apunta cómo crece cada semana.</p>',
 )
