@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Lee tu texto en voz alta: los errores se oyen.', 'Un párrafo, una idea.'],
     errores=['Empezar a escribir sin pensar qué decir.', 'No separar en párrafos.', 'Abusar de «y» y «entonces».'],
-    videos=[],
+    videos=[('5sIrHN_EwC0', 'Escritura para niños: tipos de texto', 'Smile and Learn - Español')],
     mas=r'''<p>Escribe un diario durante una semana: una página al día. En ESO escribirás textos argumentativos con tesis y argumentos.</p>''',
 )

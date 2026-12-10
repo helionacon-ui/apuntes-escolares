@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Hz × bits × canales = bits por segundo.', 'Divide entre 8 para bytes.', 'MIDI = partitura digital.'],
     errores=['Confundir kb con kB.', 'Pensar que MIDI suena igual en todos los equipos.', 'Subir todos los volúmenes al máximo.'],
-    videos=[],
+    videos=[('DMbgXgBcYDE', 'Cómo se graba una canción paso a paso: grabación y mezcla', 'arsestudios')],
     mas=r'''<p>Graba con un editor de audio libre una base de cuatro compases y añade tu voz en otra pista.</p>''',
 )

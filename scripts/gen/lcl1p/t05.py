@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Mayúscula al principio, punto al final.', 'Pienso, escribo, repaso.'],
     errores=['Juntar todas las palabras sin espacios.', 'Olvidar el punto final.', 'No decir cuándo y dónde en una invitación.'],
-    videos=[],
+    videos=[('YaNKlC8z3Kc', 'Sujeto y predicado (Superlexia)', 'Smile and Learn - Español')],
     mas='<p>Escribe con tu familia la lista de la compra de esta semana.</p>',
 )

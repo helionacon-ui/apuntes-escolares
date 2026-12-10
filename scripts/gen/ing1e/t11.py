@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['First, second, third: los tres raros.', 'Past = y (y cuarto); to = menos.', 'Si se parece demasiado, comprueba: puede ser un falso amigo.'],
     errores=['*twelveth.', '*monday (sin mayúscula).', 'Usar library por librería.'],
-    videos=[],
+    videos=[('5LxH7MfTZ4U', 'How to read dates in English (A1)', 'English WOWcabulary')],
     mas=r'''<p>Haz un calendario en inglés con los cumpleaños de tu familia y las fiestas locales (Bando de la Huerta, Fiestas de Primavera, Carthagineses y Romanos) y léelo en voz alta.</p>''',
 )
