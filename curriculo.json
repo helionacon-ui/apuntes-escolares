@@ -81,8 +81,69 @@
        "nombre": "Matemáticas",
        "color": "#5b3fd6",
        "icono": "➗",
-       "estado": "pendiente",
-       "instrumental": true
+       "estado": "lista",
+       "instrumental": true,
+       "url": "primaria/2/matematicas/",
+       "clave": "primaria2-matematicas",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         2
+        ],
+        "A2": [
+         3,
+         4,
+         7
+        ],
+        "A3": [
+         5,
+         6
+        ],
+        "A5": [
+         7
+        ],
+        "B1": [
+         8
+        ],
+        "B2": [
+         9
+        ],
+        "C1": [
+         10
+        ],
+        "C2": [
+         11
+        ],
+        "D1": [
+         1,
+         2,
+         5
+        ],
+        "E1": [
+         12
+        ],
+        "E2": [
+         12
+        ],
+        "F1": [
+         3,
+         4
+        ],
+        "F2": [
+         6,
+         12
+        ]
+       }
       },
       {
        "id": "conocimiento-medio",
