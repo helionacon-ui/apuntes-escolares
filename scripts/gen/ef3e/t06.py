@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Escribe tu plan en una tabla FITT.', 'RPE × minutos = carga.', 'Revisa cada 2-4 semanas.'],
     errores=['Objetivos vagos.', 'No registrar las sesiones.', 'Planes que no caben en tu horario.'],
-    videos=[],
+    videos=[('5uPNITUDMgg', 'Principios del entrenamiento deportivo para escolares', 'EJERCICIO FÍSICO Y SALUD')],
     mas=r'''<p>Diseña tu programa de 8 semanas con FITT, regístralo en una hoja de cálculo propia y presenta al final una gráfica de tu carga semanal y de tus pruebas inicial y final.</p>''',
 )

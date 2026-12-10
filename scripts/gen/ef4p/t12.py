@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Ganar sin humillar, perder sin enfadarse.', 'Respira y cuenta hasta diez.'],
     errores=['Hacer trampas.', 'Reírse de quien falla.', 'Dejar fuera a alguien del juego.'],
-    videos=[],
+    videos=[('Ld55JZHuGCY', 'Juego limpio', 'Ministerio del Deporte')],
     mas='<p>Inventa con tu familia un juego nuevo en el que todos puedan participar y ponedle nombre.</p>',
 )

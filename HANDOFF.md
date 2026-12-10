@@ -142,3 +142,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: vídeos en Latín (4.ª y 5.ª declinación) y Lengua Primaria (descripción, cuento): quedan 194.
 - 2026-12-10: vídeos en Medio Primaria (algoritmos, localidad), Lengua y Mates 1.º-2.º, Inglés (gerundio), Música (Murcia, rock, cine) y Filosofía 1.º: quedan 170.
 - 2026-12-10: vídeos en Valores 3.º, Francés 3.º-4.º, EF 1.º-2.º Primaria y Artística (Murcia, taumatropo): quedan 155.
+- 2026-12-10: vídeos en EF (entrenamiento, expresión corporal, juego limpio) y Plástica (arte contemporáneo): quedan 133.

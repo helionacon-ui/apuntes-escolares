@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Antes de reaccionar: para, respira, piensa.', 'Saluda siempre, ganes o pierdas.'],
     errores=['Insultar al árbitro.', 'Culpar a un compañero de la derrota.', 'Dejar fuera a alguien por ser chica, chico o por su nivel.'],
-    videos=[],
+    videos=[('Ld55JZHuGCY', 'Juego limpio', 'Ministerio del Deporte')],
     mas=r'''<p>Fíjate en un partido de la tele: ¿qué gestos de juego limpio ves? En ESO estudiarás el deporte como fenómeno social y los valores olímpicos.</p>''',
 )

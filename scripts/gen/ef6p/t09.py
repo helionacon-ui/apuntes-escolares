@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['«5, 6, 7, 8»: la cuenta para empezar.', 'Ensaya despacio y luego a velocidad real.'],
     errores=['Bailar sin escuchar la música.', 'Reírse de los compañeros que se expresan.', 'Empezar a la velocidad real sin ensayar.'],
-    videos=[],
+    videos=[('_jy5Hij6e98', 'Expresión corporal en Educación Física', 'COLEGIO SAN JUAN BOSCO')],
     mas=r'''<p>Busca con tu familia una actuación de un grupo de coros y danzas en las fiestas de tu municipio. En ESO crearéis coreografías más largas.</p>''',
 )

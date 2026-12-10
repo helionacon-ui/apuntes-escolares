@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Cuenta de 8 en 8.', 'Exagera los gestos para que se entiendan.'],
     errores=['Reírse de cómo baila otro.', 'Ir a destiempo sin escuchar la música.', 'Chocar por no mirar el espacio.'],
-    videos=[],
+    videos=[('_jy5Hij6e98', 'Expresión corporal en Educación Física', 'COLEGIO SAN JUAN BOSCO')],
     mas='<p>Inventa con tu familia una coreografía de 4 ochos para vuestra canción favorita.</p>',
 )

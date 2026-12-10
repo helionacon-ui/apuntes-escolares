@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Cuenta minutos, no solo días de deporte.', 'Prueba del habla: hablar sí, cantar no = moderada.', 'Cada 60 min sentado, 3 min en pie.'],
     errores=['Pensar que solo cuenta el deporte reglado.', 'Creer que el deporte compensa todo el tiempo sentado.', 'Confundir actividad física con ejercicio de alta intensidad.'],
-    videos=[],
+    videos=[('xyPYJ0K9e2Y', 'Ejercicio físico para niños: beneficios del deporte', 'Smile and Learn - Español')],
     mas=r'''<p>Lleva un registro de tu actividad durante dos semanas y plantéate un objetivo realista (por ejemplo, +15 min diarios). Comprueba cómo cambian tu sueño y tu ánimo.</p>''',
 )

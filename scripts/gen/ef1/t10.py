@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Cuenta siempre «5, 6, 7, 8» antes de empezar.', 'Varía niveles y formaciones para dar interés.', 'Ensaya por bloques de ochos.'],
     errores=['Moverse sin escuchar el pulso.', 'Montar figuras de acrosport sin ayudantes.', 'Pensar que la expresión corporal es solo para quien «sabe bailar».'],
-    videos=[],
+    videos=[('_jy5Hij6e98', 'Expresión corporal en Educación Física', 'COLEGIO SAN JUAN BOSCO')],
     mas=r'''<p>Busca un grupo de coros y danzas o una escuela de baile de tu municipio y aprende un paso de una danza tradicional murciana. Enséñaselo a tu clase.</p>''',
 )

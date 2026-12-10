@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Vanguardia = ruptura.', 'Cita tus referentes.', 'Cartela: autor, título, técnica, medidas, año.'],
     errores=['Confundir arte urbano con vandalismo.', 'Copiar sin citar.', 'Saltarse los bocetos.'],
-    videos=[],
+    videos=[('scZf0l4529M', '¿Qué es el arte contemporáneo? En 11 minutos', 'Artefact')],
     mas=r'''<p>Visita (en persona o en su web) uno de los museos de la Región y elige una obra para presentarla a la clase en dos minutos.</p>''',
 )
