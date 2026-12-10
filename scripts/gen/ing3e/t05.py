@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Cuenta sílabas para elegir -er o more.', 'Si puedes poner un número delante, es contable.', 'than siempre después del comparativo.'],
     errores=['*more better.', '*the most big.', '*informations.'],
-    videos=[],
+    videos=[('j-ihO5w2Jik', 'Comparativos y superlativos en inglés', 'Mr. Javier English Academy')],
     mas=r'''<p>Prepara una presentación «Top 5 places in the Region of Murcia» comparando lugares con comparativos y superlativos.</p>''',
 )

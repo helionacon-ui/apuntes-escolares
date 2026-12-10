@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Un paso atrás en el tiempo.', 'Pregunta indirecta = orden de afirmación.', 'say something / tell someone.'],
     errores=['*He said me…', 'Mantener la inversión en preguntas indirectas.', 'Olvidar cambiar pronombres y referencias.'],
-    videos=[],
+    videos=[('LHIyX5QAguQ', 'Reported speech explicado en español (parte I)', 'AlbertoPerez_fluency')],
     mas=r'''<p>Entrevista a un compañero con cinco preguntas en inglés y después escribe la entrevista en estilo indirecto: «I asked him… He said…».</p>''',
 )

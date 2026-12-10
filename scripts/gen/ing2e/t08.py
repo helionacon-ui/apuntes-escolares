@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Modal + base, siempre.', 'mustn’t = ¡prohibido!; don’t have to = no hace falta.', 'should = te aconsejo.'],
     errores=['*He cans.', '*You must to study.', 'Confundir mustn’t y don’t have to.'],
-    videos=[],
+    videos=[('9wVe8IylVJY', 'Modal verbs: must, have to, can y should explicados en español', 'Inglés fácil con Miss Esperanza')],
     mas=r'''<p>Diseña en inglés un cartel de normas para la playa o la piscina de tu pueblo con must, mustn’t y should. Añade dibujos o señales.</p>''',
 )

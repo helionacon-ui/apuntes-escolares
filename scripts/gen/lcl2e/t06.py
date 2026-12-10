@@ -60,6 +60,6 @@ T = dict(
     ],
     trucos=['Para distinguir determinante y pronombre: ¿lleva sustantivo detrás?', 'Para la parasíntesis, prueba a quitar el prefijo o el sufijo: no debe existir la palabra.', 'Define con palabras de la misma categoría.'],
     errores=['Llamar adjetivo a cualquier palabra que acompaña al sustantivo.', 'Confundir siglas con acrónimos.', 'Definir una palabra con otra de su familia.'],
-    videos=[],
+    videos=[('59zlV_wZ1fM', 'Tipos de palabras o categorías gramaticales', 'José Luis Usero'), ('CeD0Yf9-ZhA', '¿Cómo saber si es una palabra simple, derivada, compuesta o parasintética?', 'AnaProfedeLengua')],
     mas=r'''<p>El Diccionario de la lengua española (dle.rae.es) incluye murcianismos como «bajoca» o «acarrear». Busca cinco y comprueba qué marca de uso llevan.</p>''',
 )

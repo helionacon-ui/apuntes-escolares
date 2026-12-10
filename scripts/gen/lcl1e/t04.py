@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Planteamiento, nudo, desenlace: el esquema de casi todos los cuentos.', 'Describe con los cinco sentidos.', 'Directo → indirecto: yo → él, hoy → ese día, mañana → al día siguiente.'],
     errores=['Cerrar la raya al final de la intervención.', 'Describir sin orden.', 'Repetir «y entonces» en cada frase.'],
-    videos=[],
+    videos=[('BWfLu2q3gUQ', 'Narración, descripción y diálogo (1.º ESO)', 'Educación en las Nubes')],
     mas=r'''<p>Escribe un relato breve (unas 200 palabras) que ocurra en un lugar de tu pueblo o ciudad. Incluye una descripción del lugar y un diálogo de al menos cuatro intervenciones bien puntuadas.</p>''',
 )

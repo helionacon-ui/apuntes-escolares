@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Haz tarjetas con los 50 irregulares más comunes.', 'Fondo = continuous; acción = simple.', 'when → corta; while → larga.'],
     errores=['*Did you went…?', '*I was know… (stative en continuo).', 'Confundir used to y be used to.'],
-    videos=[],
+    videos=[('VLj-Dbz-CWk', 'Past simple vs past continuous', 'Clases de inglés en español. Gramática fácil.')],
     mas=r'''<p>Escribe una historia de 100 palabras que empiece así: «It was a hot August night in Cartagena and everyone was sleeping when…».</p>''',
 )

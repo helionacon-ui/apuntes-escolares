@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Subraya una sola idea por párrafo.', 'Escribe el resumen sin mirar el texto y luego comprueba.', 'Indica las líneas de cada parte en la estructura.'],
     errores=['Dar como tema una frase del texto.', 'Resumen más largo que el original o con opiniones.', 'Confundir estructura externa e interna.'],
-    videos=[],
+    videos=[('SsrRWYWmItQ', 'Cómo encontrar el tema de un texto', 'lengualdia'), ('WIcJuvVSWHo', 'Cómo hacer un resumen', 'LenGuay')],
     mas=r'''<p>Practica con artículos de divulgación de la web de la Agencia SINC o del CSIC: formula el tema, señala la estructura y resume cada uno en cinco líneas.</p>''',
 )

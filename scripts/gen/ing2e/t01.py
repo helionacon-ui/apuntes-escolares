@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Edad, origen, estado → be.', 'Familia, objetos, aspecto → have got.', 'his (de él), her (de ella).'],
     errores=['*I have 12 years.', '*She have got.', 'Confundir his y her.'],
-    videos=[],
+    videos=[('wEhe6De4o4s', 'The verb «have got»: el verbo tener en inglés, explicado en español', 'The English Grid - inglés sencillo')],
     mas=r'''<p>Prepara una ficha de presentación tuya en inglés (nombre, edad, ciudad, familia, gustos) y grábate leyéndola en voz alta. Escucha y corrige tu pronunciación.</p>''',
 )

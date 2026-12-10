@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Asocia cada década con un adjetivo: angustia, denuncia, experimento, variedad.', 'Para el boom, recuerda un autor por país.', 'Lee el primer capítulo de una novela de cada etapa.'],
     errores=['Confundir el boom con autores españoles.', 'Olvidar el exilio.', 'Pensar que la literatura actual es «una sola corriente».'],
-    videos=[],
+    videos=[('WUNv-aAZUc8', 'Literatura del siglo XX: poesía desde 1939', 'Lengua y seguido')],
     mas=r'''<p>Haz un club de lectura de aula: cada persona elige una novela publicada en los últimos años, la presenta en tres minutos sin desvelar el final y vota la que quiere leer el grupo.</p>''',
 )

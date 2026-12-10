@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Aprende los irregulares en grupos que suenan igual: bought, brought, thought, caught.', 'Did + base.', 'Historia: cuándo, dónde, quién → qué pasó → final.'],
     errores=['*Did you went?', '*goed, *buyed.', 'Contar todo sin conectores.'],
-    videos=[],
+    videos=[('7oVxxDkyMFg', 'Verbos regulares e irregulares: el past simple', 'Easy English Now')],
     mas=r'''<p>Escribe una historia de 80 palabras que empiece por «Last summer something strange happened in…». Usa al menos ocho verbos irregulares y cuatro conectores.</p>''',
 )

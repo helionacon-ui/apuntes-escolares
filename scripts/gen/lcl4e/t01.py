@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Antes de escribir, pregúntate: ¿a quién?, ¿para qué?, ¿en qué canal?', 'Lee en voz alta tu texto formal: si suena a WhatsApp, revísalo.', 'Distingue rasgo dialectal de vulgarismo.'],
     errores=['Confundir dialecto con lengua «mal hablada».', 'Usar el registro coloquial en un examen.', 'Pensar que el castellano de un lugar es «el correcto».'],
-    videos=[],
+    videos=[('pdBbOoDegc8', 'Variedades diacrónicas, diastráticas, diatópicas y diafásicas', 'El don de la palabra')],
     mas=r'''<p>Graba a tus abuelos o vecinos contando cómo se dicen ciertas cosas en la huerta o en el campo (aperos, comidas, juegos) y haz un pequeño glosario del habla de tu pueblo o barrio.</p>''',
 )

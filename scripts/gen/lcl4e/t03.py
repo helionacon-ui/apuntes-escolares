@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Busca la tesis en la primera o la última frase.', 'Pregúntate siempre: ¿esto es un hecho o una opinión?', 'Usa al menos un argumento de datos y uno de ejemplo.'],
     errores=['Confundir tema y tesis.', 'Argumentar con insultos o descalificaciones.', 'Abusar de «y» en vez de conectores precisos.'],
-    videos=[],
+    videos=[('4FHMidxnQyg', 'Cómo hacer un texto argumentativo o de opinión', 'LenGuay')],
     mas=r'''<p>Organizad en clase un debate con reglas (turnos, tiempo, réplica) sobre si los móviles deben estar en el instituto. Después, cada uno escribe su artículo de opinión.</p>''',
 )

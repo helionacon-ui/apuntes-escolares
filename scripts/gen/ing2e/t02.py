@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['He, she, it: ¡no olvides la -s!', 'Does se lleva la -s: Does she play?', 'Adverbio delante del verbo, detrás de be.'],
     errores=['*She play.', '*Does he plays?', '*I like swim (→ I like swimming).'],
-    videos=[],
+    videos=[('PHi80Uu1zYw', 'Present simple: inglés para hablantes de español', 'luisthree')],
     mas=r'''<p>Entrevista a un familiar sobre su rutina diaria y escribe un párrafo en tercera persona: «My grandmother gets up at…». Revisa todas las -s.</p>''',
 )

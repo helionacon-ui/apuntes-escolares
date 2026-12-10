@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['¿Se puede contar? → many; si no → much.', 'Some: sí. Any: no y ¿?', 'Incontables: un vaso de, una barra de…'],
     errores=['*There are a park.', '*an information / *homeworks.', '*How much apples?'],
-    videos=[],
+    videos=[('LGW6xCKzWEc', 'There is / there are, a/an, some, any y no', 'luisthree')],
     mas=r'''<p>Escribe en inglés la lista de la compra para una cena con tu familia: usa a/an, some y cantidades (a kilo of, a bottle of, a packet of).</p>''',
 )

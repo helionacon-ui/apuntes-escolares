@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Corto: -er/-est; largo: more/most.', 'Than = que; as … as = tan … como.', 'Good-better-best, bad-worse-worst.'],
     errores=['*more bigger.', '*She is taller that me.', '*the most good.'],
-    videos=[],
+    videos=[('j-ihO5w2Jik', 'Comparativos y superlativos en inglés', 'Mr. Javier English Academy')],
     mas=r'''<p>Compara tres playas o pueblos de la Región que conozcas en un texto de 60 palabras usando al menos cuatro comparativos y dos superlativos.</p>''',
 )

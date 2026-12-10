@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Cuenta los verbos y marca los nexos.', 'Sustituye por «eso» (sustantiva), «el cual» (relativo) o un adverbio (adverbial).', 'Analiza primero la principal y luego cada subordinada por dentro.'],
     errores=['Confundir «que» relativo con «que» conjunción.', 'Olvidar la función del relativo.', 'Clasificar «aunque» como adversativa.'],
-    videos=[],
+    videos=[('gAIRO1kusAw', 'La oración subordinada sustantiva', 'LenGuay')],
     mas=r'''<p>Coge un párrafo de un artículo de opinión, subraya los verbos y clasifica todas sus oraciones. Verás que la prensa abusa poco de la subordinación larga: busca por qué.</p>''',
 )

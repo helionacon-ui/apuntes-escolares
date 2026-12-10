@@ -54,6 +54,6 @@ T = dict(
     ],
     trucos=['Para la intención, pregúntate: ¿qué quiere conseguir el emisor?', 'Cita ejemplos del texto para cada mecanismo.', 'Varía los conectores: no repitas «y» y «pero».'],
     errores=['Confundir anáfora y catáfora.', 'Hacer una lista de conectores sin explicar su función.', 'Escribir en registro coloquial en un examen.'],
-    videos=[],
+    videos=[('QzWlz4WfMBg', 'El esquema comunicativo: elementos de la comunicación y funciones del lenguaje', 'logue1980')],
     mas=r'''<p>Compara la portada de dos periódicos el mismo día: ¿qué géneros aparecen? ¿Cómo cambia el registro entre una noticia y una columna de opinión?</p>''',
 )

@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Paréntesis y cursiva = acotación.', 'Tragedia mal, comedia bien, drama mezcla.', 'Lee en voz alta: el teatro se oye.'],
     errores=['Buscar un narrador en el teatro.', 'Confundir acto y escena.', 'Escribir acotaciones sin paréntesis.'],
-    videos=[],
+    videos=[('pSUdAr45OYI', 'El género dramático: lo que necesitas saber sobre el teatro', 'La Coma Criminal')],
     mas=r'''<p>Con dos o tres compañeros, escribid y representad una escena de tres minutos con acotaciones, un aparte y un final sorpresa.</p>''',
 )

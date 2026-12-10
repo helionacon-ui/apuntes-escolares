@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Narrativa cuenta, lírica siente, teatro representa.', 'Yo → narrador interno; él/ella → externo.', 'Leyenda = lugar concreto + maravilla.'],
     errores=['Confundir narrador y autor.', 'Llamar «novela» a cualquier libro.', 'Pensar que la leyenda es historia verdadera.'],
-    videos=[],
+    videos=[('35qEijy0Obo', 'Los géneros literarios: lírico, narrativo y dramático', 'Las clases de la profe Nathy')],
     mas=r'''<p>Reescribe un cuento popular que conozcas cambiando el narrador: si estaba en 3.ª persona, cuéntalo desde el punto de vista del lobo, de la bruja o de un personaje secundario.</p>''',
 )

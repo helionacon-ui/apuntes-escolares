@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Did se lleva el pasado.', 'Solo /ɪd/ tras t o d.', 'ago va detrás: two days ago.'],
     errores=['*Did you visited?', '*They was.', 'Pronunciar /ɪd/ en todos los verbos.'],
-    videos=[],
+    videos=[('7oVxxDkyMFg', 'Verbos regulares e irregulares: el past simple', 'Easy English Now')],
     mas=r'''<p>Escribe un diario de tu último fin de semana con al menos diez verbos regulares en pasado. Subraya cada -ed con un color según su sonido.</p>''',
 )

@@ -58,6 +58,6 @@ T = dict(
     ],
     trucos=['Un argumento por párrafo.', 'Anticipa la objeción más fuerte y respóndela.', 'Cierra volviendo a la tesis con otras palabras.'],
     errores=['Confundir tema y tesis.', 'Usar solo argumentos afectivos.', 'No revisar la ortografía.'],
-    videos=[],
+    videos=[('4FHMidxnQyg', 'Cómo hacer un texto argumentativo o de opinión', 'LenGuay')],
     mas=r'''<p>Lee una carta al director de un periódico regional y evalúa sus argumentos: ¿son racionales o afectivos? ¿Hay alguna falacia?</p>''',
 )

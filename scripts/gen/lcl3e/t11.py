@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Góngora = forma oscura; Quevedo = ideas ingeniosas.', 'Comedia nueva: tres actos, mezcla, gracioso.', 'Relaciona el pesimismo con la crisis del siglo XVII.'],
     errores=['Situar a Garcilaso en el Barroco.', 'Confundir corrales de comedias con teatros de la corte.', 'Atribuir Fuenteovejuna a Calderón.'],
-    videos=[],
+    videos=[('Ur8FsTnvaRk', 'Literatura del Barroco. Poesía: Góngora, Quevedo y Lope', 'Javier Lengua')],
     mas=r'''<p>Busca una representación grabada de La vida es sueño de la Compañía Nacional de Teatro Clásico y compara el monólogo de Segismundo en escena con el texto escrito.</p>''',
 )

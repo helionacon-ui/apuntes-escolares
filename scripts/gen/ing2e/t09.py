@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['¿Ya lo tenías pensado? going to. ¿Lo decides ahora? will.', 'Nubes negras → going to rain.', 'won’t = will not.'],
     errores=['*I will to go.', '*I’m going visit (falta to).', 'Usar will para planes ya hechos.'],
-    videos=[],
+    videos=[('knIzG__84CE', 'Diferencia entre will y going to', 'Inglés Paso a Paso con Lucie')],
     mas=r'''<p>Escribe una carta a tu «yo» de dentro de diez años con predicciones (will) y planes (going to). Guárdala y léela al terminar 4.º de ESO.</p>''',
 )

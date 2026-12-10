@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Modal + verbo sin to, siempre.', 'Piensa: ¿quién impone la obligación?', 'Para el pasado: had to, could, was able to.'],
     errores=['*He musts.', '*You must to go.', 'Confundir mustn’t y don’t have to.'],
-    videos=[],
+    videos=[('9wVe8IylVJY', 'Modal verbs: must, have to, can y should explicados en español', 'Inglés fácil con Miss Esperanza')],
     mas=r'''<p>Escribe las normas de la piscina o de la playa en inglés (must, mustn’t, have to, can) y conviértelas en un cartel para turistas.</p>''',
 )

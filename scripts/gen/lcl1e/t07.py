@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Agudas: tilde con N, S o vocal. Llanas: al revés.', 'Esdrújula = siempre.', 'Si dudas, consulta dle.rae.es.'],
     errores=['*exámen, *joven con tilde (jóvenes sí).', '*fué, *dió (monosílabos sin tilde).', 'Coma entre sujeto y verbo.'],
-    videos=[],
+    videos=[('Bflta3G7rJY', 'Reglas generales de acentuación: agudas, llanas y esdrújulas', 'MarTeLoExplica | Clases Online')],
     mas=r'''<p>Coge un texto tuyo antiguo y busca todas las palabras con tilde: explica la regla de cada una. Haz una lista con tus diez errores más frecuentes y repásala antes de cada examen.</p>''',
 )

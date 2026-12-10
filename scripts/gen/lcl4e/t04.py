@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Al revisar, busca palabras repetidas en la misma frase o en frases seguidas.', 'Ten a mano una lista de conectores por tipo.', 'Comprueba que cada pronombre tiene un referente claro.'],
     errores=['Pronombres ambiguos («Juan vio a Pedro y le dijo que su madre…»).', 'Conectores que no corresponden a la relación.', 'Párrafos de una sola frase sin relación.'],
-    videos=[],
+    videos=[('OCNVQt4W1i4', 'Mecanismos de cohesión textual', 'LenGuay')],
     mas=r'''<p>Coge un texto tuyo antiguo y marca con colores los mecanismos de cohesión. ¿Cuál usas más? ¿Cuál te falta?</p>''',
 )

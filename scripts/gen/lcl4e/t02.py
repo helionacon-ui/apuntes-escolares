@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Subraya en dos colores: ideas principales y secundarias.', 'Escribe al margen de cada párrafo una palabra clave.', 'Para el resumen, cierra el texto y escribe de memoria.'],
     errores=['Empezar el resumen con «El texto trata de…».', 'Dar como tema una frase del texto.', 'Mezclar resumen y opinión.'],
-    videos=[],
+    videos=[('SsrRWYWmItQ', 'Cómo encontrar el tema de un texto', 'lengualdia'), ('WIcJuvVSWHo', 'Cómo hacer un resumen', 'LenGuay')],
     mas=r'''<p>Elige una noticia de un periódico regional y otra del mismo hecho en un medio nacional. Compara los titulares, los datos y el enfoque. ¿Cuál te parece más completa y por qué?</p>''',
 )

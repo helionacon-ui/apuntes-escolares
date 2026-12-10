@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Busca el antecedente: si lo hay, es de relativo.', 'Sustituye por entonces, allí o así para las propias.', 'Lee la oración con y sin comas para ver si cambia el sentido.'],
     errores=['No dar función al relativo.', 'Confundir «porque» causal con «por que» (preposición + relativo).', '«Cuyo» mal concordado.'],
-    videos=[],
+    videos=[('yV7Psit4ins', 'Subordinada de relativo con antecedente', 'LenGuay'), ('e85a3uF8MjY', 'Oraciones subordinadas adverbiales', 'Susi Profe')],
     mas=r'''<p>Busca en un periódico tres oraciones con subordinadas de relativo explicativas y reescríbelas como especificativas. ¿Cambia la información?</p>''',
 )

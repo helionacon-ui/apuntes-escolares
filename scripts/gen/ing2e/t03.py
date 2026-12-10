@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Now / Look! / Listen! → continuous.', 'Siempre tres piezas: sujeto + be + -ing.', 'Describir una foto = continuous.'],
     errores=['*She dancing.', '*I’m wanting.', '*swiming.'],
-    videos=[],
+    videos=[('rTehLEHMruc', 'El presente continuo en inglés explicado en español', 'The English Grid - inglés sencillo')],
     mas=r'''<p>Busca una foto de una fiesta popular de la Región (Bando de la Huerta, Carthagineses y Romanos) y describe en cinco frases qué está haciendo la gente.</p>''',
 )

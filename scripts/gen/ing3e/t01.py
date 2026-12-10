@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Busca las palabras pista: every, usually, now, at the moment.', 'Si puedes decir «estoy + -ndo», probablemente es continuous.', 'Repasa la ortografía del -ing.'],
     errores=['Olvidar la -s de he/she/it.', 'Usar stative verbs en -ing.', '*Do she like? → Does she like?'],
-    videos=[],
+    videos=[('PHi80Uu1zYw', 'Present simple: inglés para hablantes de español', 'luisthree'), ('rTehLEHMruc', 'El presente continuo en inglés explicado en español', 'The English Grid - inglés sencillo')],
     mas=r'''<p>Graba un vídeo corto describiendo tu rutina (present simple) y lo que está pasando en tu calle ahora mismo (present continuous). Compártelo solo con tu clase.</p>''',
 )
