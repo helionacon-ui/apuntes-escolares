@@ -151,3 +151,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: vídeos en BGCA, DT I, HMC, Valores 3.º y Literatura Universal: quedan 50.
 - 2026-12-10: vídeos en Latín (verbos, religión), Tecnología II (estructura cristalina), Griego II (tragedia) y Filosofía 1.º: quedan 43.
 - 2026-12-10: vídeos en Lengua Primaria (escritura, oración), Inglés 1.º-2.º ESO (dates) y Música (grabación): quedan 34.
+- 2026-12-10: vídeos en Tecnología I-II, Valores 3.º y Economía: quedan 30 temas sin vídeo (sin un vídeo bueno: Griego, Francés t12, EF/Artística 1.º-2.º Primaria y otros de nicho).

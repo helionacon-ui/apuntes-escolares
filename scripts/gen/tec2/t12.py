@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Dibuja el diagrama de flujo antes de escribir código.', 'Energía en kWh: potencia en kW por horas.', 'Pon dos umbrales en cualquier control de encendido/apagado.'],
     errores=['Mezclar W y kW en el cálculo de energía.', 'Olvidar el bucle en el algoritmo.', 'Confundir sensor y actuador.'],
-    videos=[],
+    videos=[('DMImAtSwGzg', 'Introducción a la Industria 4.0', 'Suiler Altamirano - Control +')],
     mas=r'''<p>Consulta la etiqueta energética y consejos de ahorro en la web del <a href="https://www.idae.es/" rel="noopener" target="_blank">IDAE</a>. Para practicar la programación por bloques sin instalar nada puedes usar el simulador de esta página.</p>''',
 )

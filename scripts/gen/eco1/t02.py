@@ -76,6 +76,6 @@ T = dict(
     ],
     trucos=['Hazte la pregunta marginal: ¿y una más?', 'Ante una oferta, ignora el precio «antes» y pregúntate si pagarías el de ahora.', 'Dormir la decisión una noche reduce el sesgo del presente.'],
     errores=['Decidir por lo que ya se ha gastado.', 'Confundir utilidad total con utilidad marginal.', 'Pensar que los sesgos solo afectan a «los demás».'],
-    videos=[],
+    videos=[('NZ3GAD_QTVk', 'El coste de oportunidad', 'ECONOSUBLIME')],
     mas=r'''<p>Durante una semana, apunta cada compra impulsiva que hagas o que estés a punto de hacer y la técnica que la provocó (oferta, cuenta atrás, «lo tiene todo el mundo»). Al final, suma lo que habrías ahorrado.</p>''',
 )

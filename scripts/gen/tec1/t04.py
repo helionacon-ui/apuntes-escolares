@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Pregúntate primero cuántas piezas hay que hacer: decide mucho la técnica.', 'En impresión 3D, orienta la pieza para que las capas no trabajen separándose.', 'Diseña con tornillos si quieres que el producto se pueda reparar y reciclar.'],
     errores=['Pensar que la impresión 3D sirve para todo: para grandes series es lenta y cara.', 'Confundir forja (golpear) con fundición (verter metal líquido).', 'Olvidar la protección de ojos en cualquier operación de corte.'],
-    videos=[],
+    videos=[('6FV82eLSi1U', 'Procesos de manufactura en 10 minutos', 'Fresas de metal')],
     mas=r'''<p>Busca en un objeto de plástico de casa las marcas del moldeo por inyección: un pequeño punto donde entró el plástico y líneas finas donde cerraban las dos mitades del molde. Fíjate también en el símbolo de reciclado con un número: indica el tipo de plástico.</p>''',
 )

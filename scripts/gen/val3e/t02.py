@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Reconocer, nombrar, entender, regular.', 'Mensajes en primera persona: «yo me siento…».', 'Amor = libertad; control = alarma.'],
     errores=['Pensar que hay emociones «malas».', 'Confundir asertividad con agresividad.', 'Normalizar los celos.'],
-    videos=[],
+    videos=[('mT8qVzEhiEA', 'Cuatro pilares para una buena autoestima', 'AprendemosJuntos')],
     mas=r'''<p>Lleva un diario emocional durante una semana: cada noche apunta una emoción del día, qué la causó y cómo reaccionaste. ¿Ves algún patrón?</p>''',
 )
