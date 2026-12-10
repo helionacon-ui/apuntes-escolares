@@ -355,7 +355,67 @@
        "nombre": "Educación Artística",
        "color": "#e11d48",
        "icono": "🎨",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "primaria/2/artistica/",
+       "clave": "primaria2-artistica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         1,
+         6,
+         10
+        ],
+        "A2": [
+         1,
+         9,
+         11
+        ],
+        "A3": [
+         1,
+         12
+        ],
+        "A4": [
+         5
+        ],
+        "B1": [
+         4,
+         12
+        ],
+        "B2": [
+         2,
+         3
+        ],
+        "B3": [
+         3,
+         4
+        ],
+        "B4": [
+         5,
+         6
+        ],
+        "B5": [
+         7,
+         8
+        ],
+        "B6": [
+         8,
+         9,
+         10
+        ],
+        "B7": [
+         11,
+         12
+        ]
+       }
       },
       {
        "id": "ed-fisica",
