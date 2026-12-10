@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Cálida, templada, fría: del Ecuador a los polos.', 'Selva = lluvia siempre; sabana = estación seca.', 'Mediterráneo = verano seco.'],
     errores=['Pensar que todos los desiertos son cálidos.', 'Confundir taiga y tundra.', 'Situar la zona templada en el Ecuador.'],
-    videos=[],
+    videos=[('bXPZoT-0BYI', 'Los paisajes y medios naturales (1.º ESO)', 'leccionesdehistoria')],
     mas=r'''<p>Elige un paisaje de cada zona climática y busca un animal adaptado a él. Explica en dos líneas qué adaptación le ayuda a vivir allí.</p>''',
 )

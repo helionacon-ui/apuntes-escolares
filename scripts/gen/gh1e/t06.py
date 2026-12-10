@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Paleo = antiguo; lítico = piedra.', 'Cazar, pescar, recolectar, moverse.', 'Prehistoria acaba con la escritura.'],
     errores=['Mezclar humanos y dinosaurios.', 'Pensar que los neandertales eran «brutos» sin cultura.', 'Decir que en el Paleolítico había agricultura.'],
-    videos=[],
+    videos=[('GD0UlmnpJMA', 'El Paleolítico: vivir en la Edad de Piedra', 'La cuna de Halicarnaso')],
     mas=r'''<p>Con plastilina o arcilla, reproduce un útil de piedra (un bifaz) y explica para qué lo usarías. Investiga qué museos de la Región exponen piezas prehistóricas.</p>''',
 )

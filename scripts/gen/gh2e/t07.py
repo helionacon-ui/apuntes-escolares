@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Alcaraz 1243, Almizra 1244, Murcia 1266, Torrellas 1304.', 'Reino de frontera = castillos.', 'Alfonso X: Partidas, Tablas, Cantigas.'],
     errores=['Pensar que Murcia se conquistó en una sola batalla.', 'Confundir mudéjares con mozárabes.', 'Atribuir a Aragón el reino de Murcia definitivo.'],
-    videos=[],
+    videos=[('o45kz_CTmU8', 'Alfonso X el Sabio: el rey que imaginó Murcia', 'Museo de la Ciudad'), ('SBy5gi8PJdk', 'La breve historia de Alfonso X (Escuela de Arte de Murcia)', 'Museo de la Ciudad')],
     mas=r'''<p>Escucha alguna de las Cantigas de Santa María en una grabación de música antigua (por ejemplo, en la web de una biblioteca o de una radio pública) y busca cuáles mencionan lugares del reino de Murcia.</p>''',
 )

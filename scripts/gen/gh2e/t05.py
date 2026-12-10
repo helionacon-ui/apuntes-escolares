@@ -76,6 +76,6 @@ T = dict(
     ],
     trucos=['Rezar, combatir, trabajar.', 'Vasallo = fidelidad; señor = protección.', 'Reserva para el señor, mansos para el campesino.'],
     errores=['Pensar que todos los campesinos eran siervos.', 'Confundir vasallo con siervo.', 'Creer que el rey tenía mucho poder en el feudalismo pleno.'],
-    videos=[],
+    videos=[('SuyGALPCGdk', 'La Europa feudal (2.º ESO)', 'leccionesdehistoria')],
     mas=r'''<p>Imagina que eres un campesino de una aldea medieval. Escribe un diario de un día: qué comes, cuánto trabajas, qué pagas y a quién.</p>''',
 )

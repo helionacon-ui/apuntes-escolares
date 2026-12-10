@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Tiempo = hoy; clima = siempre.', 'Barra bajo la línea = mes seco.', 'Alto → frío; costa → suave.'],
     errores=['Confundir tiempo y clima.', 'Leer las barras como temperaturas.', 'Olvidar la amplitud térmica.'],
-    videos=[],
+    videos=[('l9Vm8q9XLuo', 'El climograma: lluvia y temperaturas', 'AreAbiertA')],
     mas=r'''<p>Anota durante dos semanas la temperatura máxima y mínima de tu localidad (de la web de AEMET, sin cuenta) y compáralas con la media del climograma.</p>''',
 )

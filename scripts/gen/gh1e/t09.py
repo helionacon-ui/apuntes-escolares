@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Demo-cracia = poder del pueblo (pero no de todos).', 'Atenas piensa, Esparta lucha.', 'Alejandro → helenismo.'],
     errores=['Decir que en Atenas votaban las mujeres.', 'Pensar que Grecia era un solo país.', 'Confundir polis con policía.'],
-    videos=[],
+    videos=[('Lz0oir98uDs', 'La política en la antigua Grecia: Atenas y Esparta', 'Clases Particulares en Ávila')],
     mas=r'''<p>Organizad en clase una asamblea al estilo ateniense para decidir una norma del aula: sortead los cargos y debatid. Después, reflexionad sobre quién quedaría excluido en Atenas.</p>''',
 )

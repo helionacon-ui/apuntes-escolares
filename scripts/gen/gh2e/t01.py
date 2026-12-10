@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Siglo = centenas + 1.', '476, 589, 711: las tres fechas visigodas clave.', 'Primaria = de la época; secundaria = estudio posterior.'],
     errores=['Pensar que Roma cayó de golpe.', 'Confundir el siglo de un año.', 'Creer que el Imperio de Oriente cayó en 476.'],
-    videos=[],
+    videos=[('uAPL_4DhSgg', 'Caída del Imperio romano y el Imperio bizantino (2.º ESO)', 'leccionesdehistoria')],
     mas=r'''<p>Busca información sobre el Tolmo de Minateda (Hellín) o sobre Begastri (Cehegín), ciudades de época visigoda cercanas, y escribe qué nos cuentan de la vida en esa época.</p>''',
 )

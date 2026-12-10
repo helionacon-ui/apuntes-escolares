@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Latitud: escalera (sube y baja). Longitud: larga, de polo a polo.', '1:100 000 → 1 cm = 1 km.', '15° = 1 hora.'],
     errores=['Confundir latitud y longitud.', 'Pensar que 1:1 000 000 es una escala grande.', 'Olvidar N/S o E/O.'],
-    videos=[],
+    videos=[('voRJFbtKkwI', 'Coordenadas geográficas: cómo localizar un lugar en el mapa', 'Profa. Kempis')],
     mas=r'''<p>Con un visor de mapas público (sin crear cuenta), busca tu instituto y anota su latitud y longitud. Mide la distancia hasta la costa más cercana.</p>''',
 )

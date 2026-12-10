@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Portugal: este (África-India). Castilla: oeste (América).', 'Aztecas en el centro de México, mayas en Yucatán, incas en los Andes.', 'Intercambio colombino en las dos direcciones.'],
     errores=['Decir que Colón sabía que llegaba a un continente nuevo.', 'Confundir aztecas e incas.', 'Olvidar las consecuencias para los pueblos indígenas.'],
-    videos=[],
+    videos=[('1p9BOJzcYCk', 'La llegada de Colón a América', 'Learning With Amalia')],
     mas=r'''<p>Dibuja en un mapamundi las rutas de Colón (primer viaje), Vasco da Gama y Magallanes-Elcano con colores distintos y calcula de forma aproximada cuántos kilómetros recorrió cada uno.</p>''',
 )

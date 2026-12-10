@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['M-R-I: Monarquía, República, Imperio.', '753 fundación, 509 República, 27 Augusto, 476 fin.', 'a. C. cuenta hacia atrás.'],
     errores=['Llamar emperador a Julio César.', 'Ordenar mal fechas antes de Cristo.', 'Pensar que todos los habitantes eran ciudadanos.'],
-    videos=[],
+    videos=[('CKqx-VMqJwE', 'Antigua Roma: monarquía, república e imperio (resumen)', 'Chelsea Barker')],
     mas=r'''<p>Busca palabras del castellano que vengan del latín y que se usen hoy en política: senado, república, ciudadano, voto. Explica qué significaban en Roma.</p>''',
 )

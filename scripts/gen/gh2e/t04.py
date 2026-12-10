@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['711-756-929-1031-1492.', 'Mozárabe: cristiano en tierra musulmana. Mudéjar: musulmán en tierra cristiana.', 'Murcia: 825, Abderramán II.'],
     errores=['Confundir al-Ándalus con Andalucía.', 'Confundir mozárabes y mudéjares.', 'Pensar que Murcia es de origen romano.'],
-    videos=[],
+    videos=[('cdEyJLCBv80', 'Al-Ándalus (2.º ESO)', 'leccionesdehistoria')],
     mas=r'''<p>Visita (o busca en la web del Ayuntamiento de Murcia) el Centro de Interpretación de San Esteban o el Museo de Santa Clara. Anota qué restos de la Murcia andalusí se conservan.</p>''',
 )

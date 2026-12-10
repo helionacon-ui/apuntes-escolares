@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Neo = nuevo: piedra pulida y agricultura.', 'Cobre → bronce → hierro.', 'Argar = Bronce del sureste.'],
     errores=['Pensar que la agricultura nació en Europa.', 'Confundir piedra tallada y pulida.', 'Creer que todos los megalitos son tumbas.'],
-    videos=[],
+    videos=[('QIr5CLMI4mk', 'El Neolítico (1.º ESO)', 'historia en comentarios')],
     mas=r'''<p>Busca información sobre La Bastida de Totana y dibuja cómo crees que era un día en el poblado: casas, murallas y oficios.</p>''',
 )

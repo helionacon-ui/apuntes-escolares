@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['622 Hégira, 632 muerte de Mahoma, 711 península.', 'Omeyas Damasco, abasíes Bagdad.', 'Cinco pilares: fe, oración, limosna, ayuno, peregrinación.'],
     errores=['Confundir árabe y musulmán.', 'Pensar que todos los conquistados tuvieron que convertirse.', 'Confundir mihrab y alminar.'],
-    videos=[],
+    videos=[('VNA0vLIhl6I', 'Nacimiento y expansión del islam (2.º ESO)', 'Fran Profe Sociales')],
     mas=r'''<p>Busca en un diccionario etimológico diez palabras españolas de origen árabe relacionadas con el agua, la agricultura o la casa. ¿Cuántas usas a diario?</p>''',
 )

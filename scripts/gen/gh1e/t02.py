@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Placas chocan → montañas, terremotos, volcanes.', 'Meseta = llanura alta.', 'Cabo entra en el mar; golfo, el mar entra en la tierra.'],
     errores=['Confundir cabo y golfo.', 'Llamar continente a Europa y Asia como si estuvieran separadas por mar.', 'Olvidar la Antártida.'],
-    videos=[],
+    videos=[('vhAHhCmX3I4', 'El relieve terrestre (1.º ESO)', 'leccionesdehistoria')],
     mas=r'''<p>Dibuja un perfil topográfico desde la costa de Mazarrón hasta Sierra Espuña con un visor de mapas: anota la altitud cada 5 km y une los puntos.</p>''',
 )

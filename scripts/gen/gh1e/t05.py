@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Meseta en el centro, montañas alrededor.', 'Segura: nace en Jaén, muere en Alicante.', 'Rambla con agua: nunca cruzar.'],
     errores=['Situar el Segura en la vertiente atlántica.', 'Pensar que en la Región no hay montañas altas.', 'Confundir Béticas y Pirineos.'],
-    videos=[],
+    videos=[('c_EH_xcFeKU', 'Mapa físico de España (1.º ESO)', 'leccionesdehistoria')],
     mas=r'''<p>Busca en un mapa el recorrido completo del Segura y anota los municipios de la Región por los que pasa.</p>''',
 )

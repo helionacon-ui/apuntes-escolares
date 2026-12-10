@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['L-C-A: Lutero (Alemania), Calvino (Ginebra), Anglicanos (Inglaterra).', 'Trento = Contrarreforma.', 'Augsburgo (1555): «cada región, la religión de su príncipe».'],
     errores=['Confundir Reforma y Contrarreforma.', 'Pensar que la Reforma fue solo religiosa.', 'Atribuir la predestinación a Lutero.'],
-    videos=[],
+    videos=[('58bXRSTCzV0', 'La reforma luterana y la Contrarreforma (3.º ESO)', 'elmosaicodelahistoria-Sergio Paredes')],
     mas=r'''<p>Escribe un diálogo respetuoso entre un luterano y un católico del siglo XVI en el que cada uno explique sus ideas. ¿Qué podrían aprender hoy sobre la tolerancia?</p>''',
 )

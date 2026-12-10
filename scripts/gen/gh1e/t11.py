@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Íberos este, celtas oeste.', '227 fundan, 209 conquistan.', 'Latín → castellano.'],
     errores=['Pensar que Cartagena la fundaron los romanos.', 'Confundir íberos y celtas.', 'Creer que la conquista fue rápida (duró casi dos siglos).'],
-    videos=[],
+    videos=[('S16UxnlRMGI', 'Carthago Nova: reconstrucción virtual del teatro romano', 'kartageneroo')],
     mas=r'''<p>Diseña una ruta de un día por la Cartagena romana con cinco paradas y explica en una frase qué se ve en cada una.</p>''',
 )

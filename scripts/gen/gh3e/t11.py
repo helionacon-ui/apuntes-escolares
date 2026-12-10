@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Crisis = hambre + peste + guerra.', 'Francia absoluta, Inglaterra parlamentaria.', 'Galileo mira, Kepler calcula, Newton une.'],
     errores=['Pensar que el absolutismo existió en toda Europa igual.', 'Confundir Westfalia y Augsburgo.', 'Decir que el siglo XVII fue malo también en la cultura española.'],
-    videos=[],
+    videos=[('RapD4_tu7F8', 'La revolución científica de los siglos XVI y XVII', 'Cuaderno de Historia')],
     mas=r'''<p>Repite el experimento del péndulo de Galileo con un hilo y una piedra: mide con el móvil el tiempo de 10 oscilaciones con hilos de 25, 50 y 100 cm. ¿Qué observas?</p>''',
 )

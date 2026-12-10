@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['722-1085-1212-1248-1492.', 'Castilla mira al sur; Aragón, al Mediterráneo.', 'Frontera → órdenes militares.'],
     errores=['Pensar que la expansión fue rápida y continua.', 'Confundir Castilla y Aragón.', 'Creer que todos los musulmanes se fueron.'],
-    videos=[],
+    videos=[('_3VLHHAilyI', 'Los reinos cristianos (2.º ESO)', 'leccionesdehistoria')],
     mas=r'''<p>Busca un mapa de la península en 1000, 1150 y 1270. Dibújalos y colorea los reinos cristianos y al-Ándalus. ¿Qué observas?</p>''',
 )

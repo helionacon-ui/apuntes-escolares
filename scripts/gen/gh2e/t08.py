@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Campo produce más → más gente → comercio → ciudades.', 'Aprendiz → oficial → maestro.', 'Mediterráneo y Hansa: las dos grandes rutas.'],
     errores=['Pensar que las ciudades medievales eran grandes como hoy.', 'Confundir burgués con noble.', 'Olvidar que los gremios controlaban precios y calidad.'],
-    videos=[],
+    videos=[('m0EXtS81glg', 'Las ciudades medievales (2.º ESO)', 'Profe Héctor GH_HG')],
     mas=r'''<p>Da un paseo (real o con un mapa) por el centro de Murcia o de Lorca y anota calles con nombres de oficios o de antiguas puertas de la muralla. Dibuja un plano con ellas.</p>''',
 )

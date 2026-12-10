@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Meso-potamia = entre ríos.', 'Cuña (cuneiforme) en barro; jeroglífico en papiro.', 'Nilo = vida de Egipto.'],
     errores=['Confundir zigurat y pirámide.', 'Pensar que solo esclavos hicieron las pirámides.', 'Situar Mesopotamia en Egipto.'],
-    videos=[],
+    videos=[('mu84m6iy_z0', 'Mesopotamia y Egipto (1.º ESO)', 'leccionesdehistoria')],
     mas=r'''<p>Escribe tu nombre con un alfabeto jeroglífico simplificado (búscalo en una web educativa) y explica por qué los jeroglíficos no son un alfabeto como el nuestro.</p>''',
 )
