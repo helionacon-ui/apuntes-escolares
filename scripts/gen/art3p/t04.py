@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Seca sin agua, húmeda con agua.', 'Claro primero, oscuro después.'],
     errores=['Dejar los rotuladores destapados.', 'Usar mucha agua con la témpera.', 'Tirar materiales que se pueden reutilizar.'],
-    videos=[],
+    videos=[('jWMtPOS6zpg', 'Técnicas y materiales de pintura: acuarela, témpera, pastel, ceras y lápices', 'Infantil Pintar con Marta')],
     mas=r'''<p>Guarda en una caja materiales para reciclar (tapones, cartones, telas) y crea una escultura con tu familia.</p>''',
 )

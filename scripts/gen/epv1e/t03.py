@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['H duro, B blando.', 'Acuarela de claro a oscuro.', 'Papel grueso para técnicas húmedas.'],
     errores=['Usar papel fino con acuarela.', 'Tapar con blanco en acuarela.', 'Dejar los pinceles sin limpiar.'],
-    videos=[],
+    videos=[('jWMtPOS6zpg', 'Técnicas y materiales de pintura: acuarela, témpera, pastel, ceras y lápices', 'Infantil Pintar con Marta')],
     mas=r'''<p>Haz una tabla de muestras: un mismo cuadrado pintado con seis técnicas distintas, y anota qué sensación da cada una.</p>''',
 )

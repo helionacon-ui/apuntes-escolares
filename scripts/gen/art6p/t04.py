@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Acuarela: de claro a oscuro. Témpera: puedes tapar errores.', 'Para que el papel no se ondule con agua, usa papel grueso.'],
     errores=['Pintar con acuarela sobre papel muy fino.', 'Mezclar todos los colores en el agua del pincel: se ensucian.', 'Usar cúter sin un adulto.'],
-    videos=[],
+    videos=[('jWMtPOS6zpg', 'Técnicas y materiales de pintura: acuarela, témpera, pastel, ceras y lápices', 'Infantil Pintar con Marta')],
     mas=r'''<p>Visita un taller de alfarería o un museo con esculturas y fíjate en el material. Prueba técnicas mixtas: cera y acuarela, collage y rotulador.</p>''',
 )

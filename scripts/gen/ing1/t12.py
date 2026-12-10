@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Esquema antes de escribir: 4 párrafos.', 'Usa al menos cinco conectores distintos.', 'Deja 5 minutos para revisar.'],
     errores=['Mezclar registro formal e informal.', 'Justificar con párrafos enteros.', 'Escribir sin párrafos.'],
-    videos=[],
+    videos=[('EzoB74hcfvE', 'Cómo escribir un opinion essay: estructura, ejemplos y frases útiles', 'Peleando El Inglés')],
     mas=r'''<p>Lee noticias adaptadas para estudiantes en sitios como News in Levels o BBC Learning English y practica resumiendo cada una en tres frases.</p>''',
 )

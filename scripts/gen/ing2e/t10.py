@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['AT hora, ON día, IN mes/año.', 'Verbo + me/him/her/us/them.', 'mine, yours, hers: sin nombre detrás.'],
     errores=['*in Monday.', '*Is raining (falta it).', '*Help I.'],
-    videos=[],
+    videos=[('J2DHn27Hv0o', 'Subject pronouns, object pronouns and possessive adjectives', 'Learn English With Elmoudni')],
     mas=r'''<p>Dibuja un plano de tu barrio y escribe instrucciones para llegar del instituto a tu casa: «Go straight on, turn left… The bakery is opposite the park».</p>''',
 )

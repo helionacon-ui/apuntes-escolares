@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Divide en 3 × 3 antes de colocar.', 'Diagonal = acción.', 'Color intenso pesa más.'],
     errores=['Poner siempre el horizonte en el centro.', 'Llenar todo el formato sin dejar aire.', 'Confundir textura visual y táctil.'],
-    videos=[],
+    videos=[('MLYVEp5sDp0', 'La composición en el arte', 'Ernesto Engel')],
     mas=r'''<p>Haz tres fotos del mismo objeto con el motivo en el centro, en un punto fuerte y en el borde, y compara qué transmite cada una.</p>''',
 )

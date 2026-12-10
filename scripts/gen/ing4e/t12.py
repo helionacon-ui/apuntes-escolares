@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Haz un esquema de 2 minutos antes de escribir.', 'Usa al menos cuatro conectores distintos.', 'Deja 5 minutos para revisar.'],
     errores=['Mezclar registro formal e informal.', 'No dividir en párrafos.', 'Traducir literalmente del español.'],
-    videos=[],
+    videos=[('EzoB74hcfvE', 'Cómo escribir un opinion essay: estructura, ejemplos y frases útiles', 'Peleando El Inglés')],
     mas=r'''<p>Escribe una reseña (review) de 120 palabras de un lugar de la Región que te guste para una web de viajes en inglés imaginaria: qué es, qué se puede hacer y tu recomendación.</p>''',
 )

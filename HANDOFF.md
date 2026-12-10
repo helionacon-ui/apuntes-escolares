@@ -144,3 +144,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: vídeos en Valores 3.º, Francés 3.º-4.º, EF 1.º-2.º Primaria y Artística (Murcia, taumatropo): quedan 155.
 - 2026-12-10: vídeos en EF (entrenamiento, expresión corporal, juego limpio) y Plástica (arte contemporáneo): quedan 133.
 - 2026-12-10: vídeos en Artística (obras de arte), Plástica (grabado), EF (fuerza) y Latín (perfecto): quedan 117.
+- 2026-12-10: vídeos en EF Primaria (equilibrio), Artística y Plástica (técnicas, composición) e Inglés (opinion essay, pronombres): quedan 100.

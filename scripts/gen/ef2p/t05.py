@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Brazos abiertos, mirada al frente.', 'Si caes, otra vez.'],
     errores=['Ir demasiado deprisa.', 'Mirar los pies.', 'Rendirse al primer intento.'],
-    videos=[],
+    videos=[('UKCiXA8Pa7g', '7 ejercicios de equilibrio y coordinación para niños', 'Little Sports Español')],
     mas='<p>Haz un circuito en casa con cojines y una cuerda en el suelo para andar en equilibrio.</p>',
 )
