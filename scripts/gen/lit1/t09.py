@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Recurso + efecto: nunca uno sin el otro en un comentario.', 'Baudelaire = ciudad + spleen + belleza del mal.', 'Simbolismo = música + sugerencia.'],
     errores=['Hacer listas de figuras sin explicar su sentido.', 'Confundir símbolo con metáfora aislada.', 'Pensar que el verso libre no tiene ritmo.'],
-    videos=[],
+    videos=[('K0zSdXt7Fig', 'Poesía moderna: Charles Baudelaire', 'TV BUAP')],
     mas=r'''<p>Escribe un poema en verso libre sobre un lugar de tu ciudad (el puerto de Cartagena, el río Segura, una plaza) usando al menos una sinestesia, una anáfora y un símbolo.</p>''',
 )

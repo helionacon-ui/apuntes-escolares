@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Arcos auxiliares finos; resultado grueso.', 'Mismo radio desde los dos extremos.', 'Piensa en lugares geométricos para cada condición.'],
     errores=['Usar radios distintos en la mediatriz.', 'Medir ángulos con transportador cuando se pide construirlos.', 'Borrar las construcciones auxiliares (se valoran).'],
-    videos=[],
+    videos=[('1yWlp91s_tk', 'Mediatriz y bisectriz', 'Raúl Menéndez')],
     mas=r'''<p>Mira un plano de Cartagena: ¿dónde colocarías un punto equidistante del Teatro Romano, el puerto y la Muralla del Mar? Resuélvelo con mediatrices.</p>''',
 )

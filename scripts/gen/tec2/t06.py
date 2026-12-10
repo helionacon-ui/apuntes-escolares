@@ -82,6 +82,6 @@ T = dict(
     ],
     trucos=['Trabaja en cm: la cilindrada sale en cm³.', 'Vc = Vu/(rc − 1).', 'Potencia: pasa rpm a rad/s multiplicando por 2π/60.'],
     errores=['Usar la cilindrada total para la relación de compresión.', 'Olvidar dividir entre 2 las explosiones en 4T.', 'Mezclar CV y kW.'],
-    videos=[],
+    videos=[('3oTQexMAj-I', 'Motor de 4 tiempos y motor de 2 tiempos', 'El Inge Teddy')],
     mas=r'''<p>El artículo <a href="https://es.wikipedia.org/wiki/Ciclo_de_cuatro_tiempos" rel="noopener" target="_blank">Ciclo de cuatro tiempos</a> de Wikipedia incluye una animación del motor.</p>''',
 )

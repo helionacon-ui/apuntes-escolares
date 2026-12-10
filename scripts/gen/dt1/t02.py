@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Tales: une el último y traza paralelas.', 'Áreas k², volúmenes k³.', 'Pasa todo a las mismas unidades antes de aplicar la escala.'],
     errores=['Confundir ampliación y reducción.', 'Olvidar elevar al cuadrado para las áreas.', 'Medir en vez de construir.'],
-    videos=[],
+    videos=[('zU4Fd1zwbtc', 'Introducción a las escalas en dibujo técnico', 'Luciapm618')],
     mas=r'''<p>Mide tu habitación y dibuja su planta a escala 1:50 con las puertas y ventanas.</p>''',
 )

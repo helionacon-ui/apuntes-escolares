@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Dibuja las flechas Q₁, Q₂ y W antes de calcular.', 'COP ideal: T del foco que interesa entre la diferencia de temperaturas.', 'Q₁ = Q₂ + W siempre.'],
     errores=['Usar °C en el COP ideal.', 'Tomar Q₂ como calor útil en una bomba de calor.', 'Llamar «rendimiento» al COP.'],
-    videos=[],
+    videos=[('Ew5wAgfXlxg', 'Máquina frigorífica y bomba de calor: funcionamiento y rendimiento', 'Tecnonauta.3du')],
     mas=r'''<p>El IDAE explica la aerotermia y su eficiencia en su web: <a href="https://www.idae.es/" rel="noopener" target="_blank">idae.es</a>.</p>''',
 )

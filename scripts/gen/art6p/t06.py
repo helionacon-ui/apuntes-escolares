@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Fotos necesarias = fotos por segundo × segundos.', 'Fija bien la cámara: si se mueve, la animación tiembla.'],
     errores=['Empezar a grabar sin storyboard.', 'Mover mucho el muñeco entre foto y foto: va a saltos.', 'Usar música sin decir de quién es.'],
-    videos=[],
+    videos=[('uWA4ZBaVZyA', 'Cómo construir un taumatropo paso a paso', 'Kids & Teens online')],
     mas=r'''<p>Construye un taumatropo con un círculo de cartulina, dos dibujos y una cuerda. Con tu familia, mira los créditos de una película: ¡cuánta gente trabaja en ella!</p>''',
 )

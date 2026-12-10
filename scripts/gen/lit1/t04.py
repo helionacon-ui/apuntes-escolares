@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Para un soneto: cuenta versos, marca rimas con letras y busca el giro en los tercetos.', 'Petrarca = introspección y antítesis.', 'Ensayo = yo + reflexión + libertad.'],
     errores=['Llamar soneto a cualquier poema de catorce versos sin mirar la rima.', 'Pensar que el Renacimiento rechaza la religión.', 'Confundir el ensayo con un artículo académico.'],
-    videos=[],
+    videos=[('PfK6JiDRPTU', 'Petrarca: el Cancionero (análisis literario)', 'Crónicas Lunares di Sun (CLdS)')],
     mas=r'''<p>Escribe tu propio soneto sobre un tema actual siguiendo el esquema ABBA ABBA CDE CDE. No hace falta que sea perfecto: intenta que los tercetos den un giro.</p>''',
 )

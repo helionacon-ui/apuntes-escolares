@@ -85,6 +85,6 @@ T = dict(
     ],
     trucos=['Avance lineal por vuelta: cremallera z · p; husillo p · entradas.', 'Para pasar de mm/vuelta a mm/s, multiplica por rpm/60.', 'Dibuja la biela-manivela en los dos puntos muertos para ver la carrera.'],
     errores=['Pensar que el émbolo de una biela-manivela se mueve a velocidad constante.', 'Olvidar las entradas del husillo.', 'Confundir embrague (conecta ejes) con freno (para el eje).'],
-    videos=[],
+    videos=[('kIuuEjwC6pA', 'Mecanismos de transformación de movimiento', 'Elena Zubi')],
     mas=r'''<p>Busca un juguete o un electrodoméstico viejo que ya no funcione y, con permiso y con cuidado, desmóntalo: lo normal es encontrar engranajes, algún piñón-cremallera o una leva. Dibuja la cadena desde el motor hasta lo que se mueve.</p>''',
 )

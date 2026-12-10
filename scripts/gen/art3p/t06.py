@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Cambios pequeños = movimiento suave.', 'Idea, guion, storyboard, grabar, montar.'],
     errores=['Mover mucho el muñeco entre fotos.', 'Mover la cámara durante el stop motion.', 'Empezar a grabar sin plan.'],
-    videos=[],
+    videos=[('uWA4ZBaVZyA', 'Cómo construir un taumatropo paso a paso', 'Kids & Teens online')],
     mas=r'''<p>Haz un flipbook en la esquina de una libreta vieja: una pelota que bota.</p>''',
 )

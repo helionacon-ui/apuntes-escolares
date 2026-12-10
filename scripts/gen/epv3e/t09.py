@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Logotipo: vectorial.', 'Foto para imprimir: 300 ppp.', 'Cartel: qué, cuándo, dónde.'],
     errores=['Ampliar fotos pequeñas para imprimir grandes.', 'Usar cinco tipografías en un cartel.', 'Guardar logotipos solo en JPG.'],
-    videos=[],
+    videos=[('iWLAHQUvWnE', 'Diseño gráfico: concepto y fundamentos', 'PRO GLOBAL EDUCATION')],
     mas=r'''<p>Diseña con un programa vectorial libre el logotipo de una asociación imaginaria de tu barrio y pruébalo en tamaño grande y pequeño.</p>''',
 )

@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Mira el genitivo del enunciado: te da la declinación y la raíz.', 'Ante una forma en -a, piensa: ¿femenino singular o neutro plural?', 'Une con una línea cada adjetivo con su sustantivo antes de traducir.'],
     errores=['Concordar por la terminación y no por el género.', 'Confundir templa (neutro plural) con un femenino singular.', 'Olvidar que ager pierde la e: agri.'],
-    videos=[],
+    videos=[('y-jB10zB_sA', 'Segunda declinación del latín', 'LatínOnline.es - Samuel González Ruiz')],
     mas=r'''<p>Busca lemas latinos de instituciones o ciudades y analiza sus sustantivos y adjetivos. Por ejemplo, <i>Citius, altius, fortius</i> (lema olímpico) son comparativos de adverbios; intenta averiguar de qué adjetivos vienen.</p>''',
 )

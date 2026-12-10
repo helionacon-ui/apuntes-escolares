@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Foco → sombra al lado contrario.', 'Luz lateral = más volumen.', 'Modelar añade, tallar quita.'],
     errores=['Olvidar la luz reflejada.', 'Poner la sombra arrojada en el lado del foco.', 'Confundir relieve y bulto redondo.'],
-    videos=[],
+    videos=[('ck0BZzXLW4w', 'Luces y sombras: el claroscuro', 'Lineas y Colores')],
     mas=r'''<p>Dibuja un huevo blanco iluminado con una linterna lateral y marca las seis zonas de luz y sombra.</p>''',
 )

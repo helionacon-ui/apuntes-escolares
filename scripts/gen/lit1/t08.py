@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Realismo = espejo de la sociedad; Naturalismo = experimento científico.', 'Para el narrador, pregúntate: ¿quién sabe qué?', 'Busca frases en tercera persona que suenan a pensamiento: estilo indirecto libre.'],
     errores=['Confundir estilo indirecto con indirecto libre.', 'Atribuir Anna Karénina a Dostoievski.', 'Pensar que el Realismo carece de crítica social.'],
-    videos=[],
+    videos=[('m7VuflYzUFo', 'Realismo y naturalismo en la literatura', 'Fernando Galindo')],
     mas=r'''<p>Elige una novela realista y escribe una página contando un día de tu barrio de Cartagena o Murcia al estilo de Balzac: describe calles, tiendas y personajes con detalle.</p>''',
 )

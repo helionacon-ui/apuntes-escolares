@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Voz, cara y cuerpo.', 'Idea, ensayo, función.'],
     errores=['Dar la espalda al público.', 'Hablar tan bajito que no se oye.', 'Reírse de los compañeros cuando actúan.'],
-    videos=[],
+    videos=[('LdHpjlkcr9U', 'Nociones básicas del teatro de títeres para niños y niñas', 'Profe Ariel')],
     mas='<p>Organizad en casa una función de títeres con calcetines viejos.</p>',
 )

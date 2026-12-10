@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['O, S, T, MUS, TIS, NT.', 'Con sum, atributo en nominativo.', 'Infinitivo → conjugación.'],
     errores=['Buscar el infinitivo en el diccionario.', 'Poner el atributo en acusativo.', 'Añadir siempre un pronombre sujeto.'],
-    videos=[],
+    videos=[('8FboNFb4HZc', 'El presente de indicativo del verbo sum', 'Un Profe de Latín')],
     mas=r'''<p>Busca verbos castellanos que vengan de latinos que conoces (amar, leer, oír, ver) y compara su conjugación en presente.</p>''',
 )
