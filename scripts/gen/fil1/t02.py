@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Formaliza con letras antes de juzgar.', 'Busca un contraejemplo: premisas V y conclusión F.', 'Pregunta: ¿ataca la idea o a la persona?'],
     errores=['Confundir verdad y validez.', 'Creer que el condicional es verdadero solo si p y q lo son.', 'Llamar falacia a cualquier argumento con el que no estás de acuerdo.'],
-    videos=[],
+    videos=[('C0KXNaexs-I', 'Las falacias: qué son y cómo identificarlas', 'Roxana Kreimer')],
     mas=r'''<p>Busca en un debate televisado o en un vídeo de redes tres falacias distintas y explica por qué lo son.</p>''',
 )

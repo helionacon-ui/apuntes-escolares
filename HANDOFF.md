@@ -133,3 +133,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: vídeos verificados en Música, Plástica, Francés, Valores, EF y Tecnología.
 - 2026-12-10: más vídeos verificados en Francés, Música, Medio y Valores.
 - 2026-12-10: más vídeos verificados en Inglés y Matemáticas de Primaria, Matemáticas y Lengua de ESO.
+- 2026-12-10: más vídeos verificados en Bachillerato, Economía y Geografía e Historia.

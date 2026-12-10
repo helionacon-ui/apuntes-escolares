@@ -58,6 +58,6 @@ T = dict(
     ],
     trucos=['Para paralelas, copia A y B y cambia solo C.', 'Para perpendiculares, intercambia A y B y cambia un signo.', 'Comprueba que el punto dado cumple la ecuación final.'],
     errores=['Confundir vector normal y director.', 'Olvidar el valor absoluto en la distancia.', 'Usar la fórmula de la distancia con la recta en forma explícita.'],
-    videos=[],
+    videos=[('gY_n-MJU_xY', 'Ecuaciones de la recta: vectorial, paramétricas, continua y general', 'Ana Romero Girón')],
     mas=r'''<p>Descartes unió en el siglo XVII el álgebra y la geometría, y por eso hablamos de coordenadas «cartesianas». Con GeoGebra puedes escribir una ecuación y ver la recta, o dibujar la recta y leer su ecuación.</p>''',
 )

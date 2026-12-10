@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Busca tu barrio en un mapa y clasifica su plano.', 'Casco antiguo = historia; ensanche = burguesía; periferia = industria y obreros.', 'ODS 11: ciudades sostenibles.'],
     errores=['Confundir plano y estructura urbana.', 'Pensar que todas las ciudades crecen igual.', 'Olvidar los problemas sociales, no solo ambientales.'],
-    videos=[],
+    videos=[('ISJ5dbIwDF8', 'Las ciudades y sus planos urbanos', 'ProfeGacel')],
     mas=r'''<p>Haz un itinerario fotográfico por tu localidad con cinco paradas que muestren distintas épocas y funciones urbanas. Escribe un pie explicativo para cada foto.</p>''',
 )

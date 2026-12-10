@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Frontal: todo lo que va al fondo, a P.', 'Profundidades con D.', 'Verticales siempre verticales.'],
     errores=['Hacer fugar las líneas horizontales frontales.', 'Poner el observador demasiado cerca.', 'Olvidar que la LH es la altura de los ojos.'],
-    videos=[],
+    videos=[('_rXK-XZ9k5o', 'Perspectiva cónica frontal: introducción y elementos', 'AG Dibujo y Mates')],
     mas=r'''<p>Haz una foto de una calle recta de tu ciudad (por ejemplo, la calle Mayor de Cartagena) y traza sobre ella las líneas de fuga hasta encontrar P.</p>''',
 )

@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Regla del 72: el capital se duplica en unos 72 / interés años (al 6 %, en unos 12).', 'Compara préstamos por la TAE y por el total que acabas pagando.', 'Antes de comprar algo caro, calcula cuántas horas de trabajo te cuesta.'],
     errores=['Mirar solo la cuota mensual y no el plazo ni el total.', 'Usar el interés anual como si fuera mensual.', 'Invertir en algo que no entiendes porque «lo hace todo el mundo».'],
-    videos=[],
+    videos=[('AsIub8Z67_k', 'Educación financiera «Tu dinero y tú»: el presupuesto', 'Asociación Española de Banca')],
     mas=r'''<p>El portal <a href="https://www.finanzasparatodos.es/" rel="noopener" target="_blank">Finanzas para todos</a>, del Banco de España y la CNMV, tiene guías y calculadoras gratuitas sin registro. Haz con ellas tu propio presupuesto mensual.</p>''',
 )

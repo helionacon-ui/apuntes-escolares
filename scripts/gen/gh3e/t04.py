@@ -77,6 +77,6 @@ T = dict(
     ],
     trucos=['Pregunta: ¿extrae, transforma o presta un servicio?', 'Paro = parados / activos.', 'Oferta y demanda deciden el precio en el mercado.'],
     errores=['Incluir a estudiantes y jubilados entre los parados.', 'Pensar que la construcción es terciario: es secundario.', 'Confundir economía de mercado y mixta.'],
-    videos=[],
+    videos=[('tv2T_or2VjY', 'Los sectores económicos', 'Economia Desde Casa')],
     mas=r'''<p>Investiga en qué trabajan cinco adultos de tu entorno y clasifica sus empleos por sectores. ¿Se parece el resultado al de España o al de la Región?</p>''',
 )

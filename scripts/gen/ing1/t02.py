@@ -57,6 +57,6 @@ T = dict(
     ],
     trucos=['When + acción corta; while + acción larga.', 'Pregunta: ¿qué pasó antes? → past perfect.', 'Repasa una lista de 60 verbos irregulares.'],
     errores=['Usar would con estados.', 'Confundir used to y be used to.', 'Abusar del past perfect.'],
-    videos=[],
+    videos=[('VLj-Dbz-CWk', 'Past simple vs past continuous', 'Clases de inglés en español. Gramática fácil.')],
     mas=r'''<p>Escribe un relato de 150 palabras que empiece con «It was a hot August night in Cartagena…» y usa al menos dos past continuous y un past perfect.</p>''',
 )

@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Than con comparativo; the con superlativo.', 'Incontables: sin a/an y sin -s.', 'Habla en general sin artículo.'],
     errores=['«More bigger».', '«The people are…» para hablar en general.', '«An information».'],
-    videos=[],
+    videos=[('j-ihO5w2Jik', 'Comparativos y superlativos en inglés', 'Mr. Javier English Academy')],
     mas=r'''<p>Escribe un párrafo comparando dos lugares de la Región (por ejemplo, Cartagena y Caravaca) con al menos cinco comparativos y un superlativo.</p>''',
 )

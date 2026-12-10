@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Origen y destino: analiza siempre los dos lados.', 'Comprueba datos en fuentes oficiales.', 'Recuerda que España fue país de emigrantes.'],
     errores=['Confundir emigrar e inmigrar.', 'Generalizar a partir de un caso.', 'Llamar «ilegal» a una persona: lo irregular es su situación administrativa.'],
-    videos=[],
+    videos=[('BS6Un6D1cdE', 'Tipos de migraciones en el mundo', 'Profe Carlos Chaves')],
     mas=r'''<p>Entrevista a un familiar mayor: ¿alguien de la familia emigró o llegó de otro lugar? Escribe su historia en una página y compártela con tu clase.</p>''',
 )

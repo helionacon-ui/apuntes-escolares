@@ -55,6 +55,6 @@ T = dict(
     ],
     trucos=['Pasa la temperatura a kelvin lo primero.', 'Con R = 0,082 usa atm y litros.', 'En diluciones, M₁V₁ = M₂V₂ con los volúmenes en la misma unidad.'],
     errores=['Usar °C en las leyes de los gases.', 'Mezclar mL y L.', 'Usar el volumen del disolvente en la molaridad.'],
-    videos=[],
+    videos=[('V8LLXr_81Ak', 'Leyes de los gases', 'Antonio José González Pareja')],
     mas=r'''<p>El simulador «Propiedades de los gases» de PhET permite cambiar temperatura, volumen y número de partículas y medir la presión. Comprueba con él las leyes de Boyle y Gay-Lussac.</p>''',
 )

@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Coste de oportunidad de X = horas de X / horas de Y (en unidades de Y).', 'Euro fuerte: viajar fuera es barato, exportar es difícil.', 'Pregunta siempre: ¿entra dinero del exterior (exportación) o sale (importación)?'],
     errores=['Confundir ventaja absoluta y comparativa.', 'Pensar que el comercio solo beneficia al país más eficiente.', 'Contar el turismo extranjero como importación.'],
-    videos=[],
+    videos=[('p7Hwvx9HqFs', 'La globalización: concepto, tipos, ventajas e inconvenientes', 'Geo Mundo')],
     mas=r'''<p>Mira las etiquetas de diez cosas de tu casa (ropa, móvil, comida) y apunta dónde se fabricaron. Después piensa qué exporta la Región de Murcia al mundo. ¿Por qué crees que es así?</p>''',
 )

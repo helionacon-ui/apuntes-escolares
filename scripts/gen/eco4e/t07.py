@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Directo = según quién eres; indirecto = según lo que compras.', 'IVA: multiplica por 1,21.', 'El tipo marginal solo afecta al último tramo.'],
     errores=['Creer que cobrar más puede hacerte ganar menos por el IRPF.', 'Confundir tasa con impuesto.', 'Pensar que los servicios públicos son gratis.'],
-    videos=[],
+    videos=[('F_2liBXOWYA', 'Impuestos directos e indirectos explicados con ejemplos', 'Contabilidad para Todos')],
     mas=r'''<p>Busca los presupuestos de tu ayuntamiento: ¿cuáles son sus principales ingresos y en qué gasta más?</p>''',
 )

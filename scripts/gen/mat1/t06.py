@@ -57,6 +57,6 @@ T = dict(
     ],
     trucos=[r'Perpendicular a \((a,b)\): intercambia y cambia un signo, \((-b,a)\).', 'Antes del ángulo, calcula producto y módulos por separado.', 'Dibuja: el signo del producto escalar se ve.'],
     errores=['Restar al revés: el vector AB es B − A.', 'Dar el producto escalar como vector.', 'Olvidar la raíz en el módulo.'],
-    videos=[],
+    videos=[('Ib6Lyqm1uE4', 'Vectores en el plano desde cero (1.º Bachillerato)', 'Mates con Andrés')],
     mas=r'''<p>Los videojuegos y los GPS usan vectores constantemente: la posición de un personaje se actualiza sumando su velocidad (un vector) en cada fotograma. Prueba GeoGebra para arrastrar dos vectores y ver cómo cambia su producto escalar.</p>''',
 )

@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Gradúa la seguridad: must > may/might/could > can’t.', 'En pasado: modal + have + participio.', 'Have to cambia de tiempo; must no.'],
     errores=['Confundir mustn’t y don’t have to.', 'Poner to tras un modal (must to).', 'Usar has to be para deducir.'],
-    videos=[],
+    videos=[('9wVe8IylVJY', 'Modal verbs: must, have to, can y should explicados en español', 'Inglés fácil con Miss Esperanza')],
     mas=r'''<p>Escribe las normas de tu instituto con must, mustn’t, have to y don’t have to, y añade tres consejos con should.</p>''',
 )

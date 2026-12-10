@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Del ludismo al partido: de lo espontáneo a lo organizado.', 'Marx = partido + Estado; Bakunin = sin Estado.', 'Une la lucha obrera con la sufragista.'],
     errores=['Confundir socialismo y anarquismo.', 'Decir que la II Internacional era anarquista.', 'Olvidar a las mujeres trabajadoras.'],
-    videos=[],
+    videos=[('wyaww1S242o', 'Los orígenes del movimiento obrero (1800-1914)', 'Mundo e Historia')],
     mas=r'''<p>Investiga las huelgas mineras de La Unión a principios del siglo XX. ¿Qué reclamaban los trabajadores?</p>''',
 )

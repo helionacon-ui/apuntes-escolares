@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Ahorra al cobrar, no al final del mes.', 'Anota todo durante un mes.', 'Antes de comprar, espera 24 horas.'],
     errores=['Olvidar los pequeños gastos.', 'Confundir necesidad y capricho.', 'No tener objetivo de ahorro.'],
-    videos=[],
+    videos=[('AsIub8Z67_k', 'Educación financiera «Tu dinero y tú»: el presupuesto', 'Asociación Española de Banca')],
     mas=r'''<p>Haz una hoja de cálculo con tus ingresos y gastos de un mes y una gráfica de sectores. ¿Qué gasto te sorprende más?</p>''',
 )

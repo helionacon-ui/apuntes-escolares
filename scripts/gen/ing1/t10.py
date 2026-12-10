@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Tell + persona; say sin persona (o say to).', 'Pregunta indirecta = orden de afirmación.', 'Cambia las referencias de tiempo y lugar.'],
     errores=['«He said me…».', 'Inversión en preguntas indirectas.', '«Suggested to go».'],
-    videos=[],
+    videos=[('LHIyX5QAguQ', 'Reported speech explicado en español (parte I)', 'AlbertoPerez_fluency')],
     mas=r'''<p>Cuenta en estilo indirecto una conversación de tu última clase: qué preguntó el profesor y qué respondisteis.</p>''',
 )

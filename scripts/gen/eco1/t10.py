@@ -81,6 +81,6 @@ T = dict(
     ],
     trucos=['En los impuestos por tramos, calcula tramo a tramo y suma.', 'Tipo medio = impuesto / renta; marginal = el del último tramo alcanzado.', 'Expansiva = más gasto o menos impuestos.'],
     errores=['Aplicar el tipo del último tramo a toda la renta.', 'Confundir déficit (un año) con deuda (acumulada).', 'Mezclar política fiscal (Gobierno) y monetaria (BCE).'],
-    videos=[],
+    videos=[('F_2liBXOWYA', 'Impuestos directos e indirectos explicados con ejemplos', 'Contabilidad para Todos')],
     mas=r'''<p>Los Presupuestos de la Región de Murcia se publican cada año en la web de la Comunidad. Busca qué porcentaje del gasto va a sanidad y a educación y compáralo con lo que imaginabas.</p>''',
 )

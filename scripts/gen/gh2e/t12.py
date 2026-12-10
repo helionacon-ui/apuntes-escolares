@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Siglo XIV = hambre + peste + guerra.', '1348 peste, 1453 fin de Bizancio, 1492 fin de la Edad Media.', 'Menos gente → trabajo más valioso → conflictos.'],
     errores=['Culpar a las minorías como se hizo entonces.', 'Pensar que la crisis fue solo sanitaria.', 'Confundir el Cisma de Occidente con el de 1054.'],
-    videos=[],
+    videos=[('Yw_DZ5MtSpM', 'La crisis del siglo XIV y el final de la Edad Media', 'Historia Como Quieras')],
     mas=r'''<p>Compara la peste negra con la pandemia de COVID-19: causas, forma de contagio, medidas que se tomaron y consecuencias. Haz una tabla con semejanzas y diferencias.</p>''',
 )

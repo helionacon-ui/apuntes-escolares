@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Servicio = no se fabrica, se presta.', 'Ventajas e inconvenientes siempre en pareja.', 'PIB mide riqueza; IDH, bienestar.'],
     errores=['Pensar que la globalización solo es económica.', 'Confundir PIB y PIB por habitante.', 'Olvidar los servicios públicos.'],
-    videos=[],
+    videos=[('p7Hwvx9HqFs', 'La globalización: concepto, tipos, ventajas e inconvenientes', 'Geo Mundo')],
     mas=r'''<p>Elige un producto de tu casa y rastrea su origen (etiqueta, web del fabricante). Dibuja en un mapa el recorrido de sus componentes y escribe una conclusión sobre la globalización.</p>''',
 )

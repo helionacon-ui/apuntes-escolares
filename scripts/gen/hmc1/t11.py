@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['URSS: 85 Gorbachov, 89 Muro, 91 fin.', 'Europa: 51 CECA, 57 Roma, 86 España, 92 Maastricht, 2002 euro.', 'Globalización con ventajas y riesgos.'],
     errores=['Confundir CEE y UE.', 'Decir que el muro cayó en 1991.', 'Ver solo lo positivo o solo lo negativo de la globalización.'],
-    videos=[],
+    videos=[('p7Hwvx9HqFs', 'La globalización: concepto, tipos, ventajas e inconvenientes', 'Geo Mundo')],
     mas=r'''<p>Busca en tu localidad un cartel de obra «financiada por la Unión Europea». ¿Qué proyecto fue?</p>''',
 )

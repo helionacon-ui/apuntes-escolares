@@ -53,6 +53,6 @@ T = dict(
     ],
     trucos=['Recuerda las cuatro variedades con «tiempo, lugar, nivel y situación».', 'En el comentario, cita rasgos concretos del texto.', 'Distingue nivel (formación del hablante) de registro (situación).'],
     errores=['Llamar «lengua» a un dialecto o «dialecto» a una lengua cooficial.', 'Confundir seseo y ceceo.', 'Considerar incorrecto todo rasgo dialectal.'],
-    videos=[],
+    videos=[('pdBbOoDegc8', 'Variedades diacrónicas, diastráticas, diatópicas y diafásicas', 'El don de la palabra')],
     mas=r'''<p>Busca en el Atlas Lingüístico de la Península Ibérica o en vocabularios murcianos cómo se dice «guisante» o «grifo» en los pueblos de la Región. Compara con tus familiares mayores.</p>''',
 )
