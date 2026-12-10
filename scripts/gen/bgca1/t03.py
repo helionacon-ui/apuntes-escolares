@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Causa → efecto → solución en cada problema.', 'Ejemplos de la Región: Mar Menor, agua, Calblanque.', 'Distingue invernadero y ozono.'],
     errores=['Confundir efecto invernadero con agujero de ozono.', 'Pensar que el efecto invernadero es malo en sí.', 'Dar soluciones sin explicar el problema.'],
-    videos=[],
+    videos=[('lzYAXu7Om4s', '¿Qué es la huella ecológica?', 'En Minutos • Educación')],
     mas=r'''<p>Busca los datos de calidad del agua del portal Canal Mar Menor (Comunidad Autónoma) y prepara un gráfico de la clorofila en el último año.</p>''',
 )

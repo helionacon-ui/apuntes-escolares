@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Busca la raíz histórica de cada problema.', 'Cita fuentes fiables.', 'Une lo global con un ejemplo de la Región.'],
     errores=['Opinar sin datos.', 'Confundir migrante económico y refugiado.', 'Compartir noticias sin verificar.'],
-    videos=[],
+    videos=[('MCKH5xk8X-g', 'Los Objetivos de Desarrollo Sostenible: qué son y cómo alcanzarlos', 'UNESCO en español')],
     mas=r'''<p>Elige un ODS y busca qué hace tu ayuntamiento o tu instituto para cumplirlo.</p>''',
 )

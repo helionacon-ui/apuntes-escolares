@@ -58,6 +58,6 @@ T = dict(
     ],
     trucos=['Nervioso = rápido y breve; endocrino = lento y duradero.', 'Asexual = clones; sexual = variabilidad.', 'Reflejo: receptor → médula → efector.'],
     errores=['Confundir hermafroditismo con reproducción asexual.', 'Pensar que todas las respuestas pasan por el encéfalo.', 'Confundir hormona y neurotransmisor.'],
-    videos=[],
+    videos=[('WUEOFM8pzq0', 'Reproducción sexual y asexual (Crash Course Biología #47)', 'Crash Course en Español')],
     mas=r'''<p>Repite varias veces el simulador de reflejos, calcula la media y compárala con la de tus compañeros: ¿influye el cansancio?</p>''',
 )

@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Igualdad: lo mismo. Equidad: lo necesario.', 'Directo = renta; indirecto = consumo.', 'Impuestos = servicios de todos.'],
     errores=['Pensar que lo justo siempre es repartir a partes iguales.', 'Creer que los impuestos «desaparecen».', 'Confundir solidaridad con dar limosna.'],
-    videos=[],
+    videos=[('MCKH5xk8X-g', 'Los Objetivos de Desarrollo Sostenible: qué son y cómo alcanzarlos', 'UNESCO en español')],
     mas=r'''<p>Haz una lista de los servicios públicos que usas en una semana (instituto, centro de salud, autobús, biblioteca, parque) y busca cuánto cuesta aproximadamente una plaza escolar al año en la escuela pública.</p>''',
 )

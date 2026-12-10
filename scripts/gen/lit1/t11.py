@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Ibsen y Chéjov = teatro moderno; Brecht = pensar; Beckett = absurdo.', 'Distopías: ¿cómo controla la sociedad?, ¿quién se rebela?, ¿qué advierte?', 'Relaciona cada distopía con un problema actual.'],
     errores=['Confundir distopía con utopía.', 'Pensar que el absurdo significa «sin sentido» como defecto: es una propuesta.', 'Atribuir Un mundo feliz a Orwell.'],
-    videos=[],
+    videos=[('oWxBhOHon84', '¿Qué es el existencialismo?', 'Profesor Paolo Astorga')],
     mas=r'''<p>Lee una de las tres distopías y escribe un capítulo nuevo ambientado en tu ciudad en el año 2084. ¿Qué tecnología actual usarías para controlar a la población?</p>''',
 )

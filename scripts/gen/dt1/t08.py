@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Trazas homónimas: α₁ con β₁, α₂ con β₂.', 'Para situar puntos en un plano, usa horizontales.', 'Proyectantes: todo cae sobre su traza.'],
     errores=['Mezclar trazas horizontales y verticales.', 'Olvidar que h₂ es paralela a la LT.', 'Dar por buena una recta sin comprobar sus dos trazas.'],
-    videos=[],
+    videos=[('jXOJMZ89tqo', 'Sistema diédrico: pertenencias punto-recta y recta-plano', 'Profe Pablo Dibujo Técnico')],
     mas=r'''<p>Dibuja en diédrico el tejado a dos aguas de una casa y halla la recta de cumbrera como intersección de dos planos.</p>''',
 )
