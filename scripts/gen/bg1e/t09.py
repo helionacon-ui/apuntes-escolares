@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['6 insecto, 8 araña, 10 cangrejo.', 'Artro-podo = pata articulada.', 'Equino-dermo = piel de erizo.'],
     errores=['Llamar insecto a la araña.', 'Pensar que el pulpo es un pez.', 'Confundir medusa y equinodermo.'],
-    videos=[],
+    videos=[('GfhI4OSWW1Q', 'Los invertebrados: poríferos y cnidarios (1.º ESO)', 'Manuel Greciano')],
     mas=r'''<p>Haz un inventario de invertebrados en un rincón del patio o un parque durante 15 minutos (sin capturarlos): fotografía o dibuja y clasifica al menos cinco.</p>''',
 )

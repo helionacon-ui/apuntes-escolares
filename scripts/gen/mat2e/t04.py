@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Antes de calcular, pregúntate: ¿más es más (directa) o más es menos (inversa)?', 'Porcentaje → índice → multiplica.', 'Para quitar el IVA, divide entre 1,21.'],
     errores=['Usar la regla de tres directa en un problema inverso.', 'Sumar porcentajes encadenados.', 'Restar el 21 % para quitar el IVA.'],
-    videos=[],
+    videos=[('qsZs4ZvUS-M', 'Problemas de proporcionalidad directa e inversa', 'Matemáticas para secu')],
     mas=r'''<p>Compara en dos supermercados el precio por kilo de un mismo producto en distintos formatos. ¿El paquete grande siempre sale más barato? Calcula el porcentaje de diferencia.</p>''',
 )

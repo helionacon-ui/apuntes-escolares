@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['m: cuánto subes por cada paso a la derecha.', 'n: dónde cortas al eje Y.', 'Dos puntos bastan para dibujar una recta.'],
     errores=['Confundir pendiente y ordenada.', 'Calcular la pendiente con x arriba e y abajo.', 'Unir con una recta puntos de una función que no es lineal.'],
-    videos=[],
+    videos=[('gXWNIX9zsow', 'Funciones: la función afín (2.º y 3.º ESO)', 'Aprueba mates con Encarna')],
     mas=r'''<p>Busca las tarifas de dos compañías de taxi o de alquiler de bicis eléctricas en tu ciudad, escribe sus funciones y dibújalas. ¿A partir de qué distancia conviene una u otra?</p>''',
 )

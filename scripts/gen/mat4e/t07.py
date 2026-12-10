@@ -76,6 +76,6 @@ T = dict(
     ],
     trucos=['Para dibujar una parábola: vértice, corte con Y y su simétrico.', 'La pendiente se lee: avanza 1 a la derecha y mira cuánto sube.', 'Haz una tabla de valores si dudas.'],
     errores=['Confundir pendiente y ordenada en el origen.', r'Olvidar el signo menos en \(x_v=-b/2a\).', 'Unir con una recta los dos trozos de una hipérbola.'],
-    videos=[],
+    videos=[('gXWNIX9zsow', 'Funciones: la función afín (2.º y 3.º ESO)', 'Aprueba mates con Encarna')],
     mas=r'''<p>Con una calculadora gráfica en línea puedes dibujar \(y=a(x-h)^2+k\) con deslizadores y descubrir qué hace cada parámetro. Prueba a ajustar una parábola a la forma de un chorro de agua de una fuente.</p>''',
 )

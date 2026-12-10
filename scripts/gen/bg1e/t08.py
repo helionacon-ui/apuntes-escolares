@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Foto-síntesis: con luz se fabrica.', 'Gimno = desnuda (semilla sin fruto).', 'Las plantas respiran siempre; fotosíntesis, solo con luz.'],
     errores=['Decir que las plantas no respiran.', 'Creer que la planta se alimenta de la tierra.', 'Confundir semilla y fruto.'],
-    videos=[],
+    videos=[('r95qDS8I-NA', 'La nutrición en las plantas (1.º ESO)', 'Cuaderno de ciencias')],
     mas=r'''<p>Germina lentejas en algodón húmedo: una caja a la luz y otra a oscuras. Mide durante una semana la altura y el color de los brotes y explica las diferencias.</p>''',
 )

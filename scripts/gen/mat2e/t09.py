@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Dibuja siempre la figura y marca el ángulo recto.', 'Triángulos rectángulos útiles: 3-4-5, 5-12-13, 8-15-17.', 'Escala: pasa todo a la misma unidad antes de calcular.'],
     errores=['Aplicar Pitágoras a triángulos no rectángulos.', 'Sumar los catetos en lugar de sus cuadrados.', 'Confundir unidades de longitud y de área.'],
-    videos=[],
+    videos=[('clhnAeF6n-w', 'El teorema de Pitágoras: enunciado y aplicaciones (2.º ESO)', 'La Web del Profe de Mates')],
     mas=r'''<p>Mide con el método de las sombras la altura de un edificio o un árbol de tu barrio. Compara tu resultado con el de tus compañeros y analiza por qué salen diferencias.</p>''',
 )

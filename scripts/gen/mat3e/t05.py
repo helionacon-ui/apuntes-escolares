@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Comprueba la solución en las dos ecuaciones.', 'Con decimales, multiplica por 10 para trabajar con enteros.', 'Elige el método que menos fracciones genere.'],
     errores=['Comprobar solo en una ecuación.', 'Mezclar las parejas de soluciones en los no lineales.', 'Olvidar cambiar el signo al restar ecuaciones.'],
-    videos=[],
+    videos=[('I1_EQSStB6U', 'Sistemas de ecuaciones: sustitución, reducción e igualación', 'Malditas mates')],
     mas=r'''<p>Los GPS calculan tu posición resolviendo sistemas de ecuaciones (no lineales) con las distancias a varios satélites. Busca cómo funciona la «trilateración».</p>''',
 )

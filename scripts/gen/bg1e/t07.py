@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Antibiótico ≠ antiviral.', 'Bacteria: bipartición = se duplica.', 'Seta = «fruto» del hongo.'],
     errores=['Pedir antibióticos para la gripe.', 'Llamar planta a un hongo.', 'Pensar que todas las bacterias son malas.'],
-    videos=[],
+    videos=[('e_5-WYp8tYg', 'Los cinco reinos: moneras, protoctistas y hongos (1.º ESO)', 'Bio[ESO]sfera')],
     mas=r'''<p>Deja una rebanada de pan húmeda en una bolsa cerrada (sin abrirla después) y observa cada día cómo crece el moho. Dibújalo y tira la bolsa cerrada al terminar.</p>''',
 )

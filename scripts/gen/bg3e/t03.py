@@ -77,6 +77,6 @@ T = dict(
     ],
     trucos=['Recuerda 4-4-9.', 'Compara siempre por 100 g, no por ración.', 'Fruta entera mejor que zumo: conserva la fibra.'],
     errores=['Confundir alimentación y nutrición.', 'Pensar que toda grasa es mala: el aceite de oliva es saludable.', 'Saltarse el desayuno y compensar con ultraprocesados.'],
-    videos=[],
+    videos=[('w3c8ThNa2Bo', 'Los nutrientes (3.º ESO)', 'Cuaderno de ciencias')],
     mas=r'''<p>Anota todo lo que comes durante tres días. Compáralo con el plato saludable y propón dos cambios realistas para mejorar tu dieta.</p>''',
 )

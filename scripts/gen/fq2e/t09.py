@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Reflexión: rebota. Refracción: se tuerce.', 'Los ángulos se miden desde la normal.', 'Color visto = color reflejado.'],
     errores=['Medir los ángulos desde la superficie.', 'Pensar que la luz necesita aire para viajar.', 'Creer que un día nublado no hay radiación UV.'],
-    videos=[],
+    videos=[('SlnmjvYvkKE', 'Propiedades de la luz: reflexión y refracción', 'Fabro Phys')],
     mas=r'''<p>Construye una cámara oscura con una caja de zapatos, papel vegetal y un agujero pequeño. Apunta a una ventana iluminada: ¿cómo aparece la imagen? Explícalo con la propagación rectilínea.</p>''',
 )

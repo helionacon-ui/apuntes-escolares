@@ -74,6 +74,6 @@ T = dict(
     ],
     trucos=['Simplifica antes de multiplicar: cruza factores comunes.', 'Para comparar fracciones, pásalas a decimal o a común denominador.', 'Un 9 por cada cifra del periodo, un 0 por cada cifra del anteperiodo.'],
     errores=[r'Sumar numeradores y denominadores: \(\frac12+\frac13\neq\frac25\).', 'Saltarse la jerarquía de operaciones.', 'Decir que 0,999… es menor que 1: es igual a 1.'],
-    videos=[],
+    videos=[('Dy6r4DCZJUI', 'Fracciones: tipos y números racionales (1.º ESO)', 'cesar bengoechea')],
     mas=r'''<p>Demuestra que \(0,\overline9=1\) con la regla de la generatriz y también razonando: ¿qué número cabría entre los dos?</p>''',
 )

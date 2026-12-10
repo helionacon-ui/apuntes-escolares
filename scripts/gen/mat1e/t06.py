@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Si a es negativo, multiplica todo por −1 antes de usar la fórmula.', 'Comprueba con la suma y el producto de soluciones.', 'Si b y c son pares, simplifica antes.'],
     errores=[r'Olvidar el \(\pm\).', 'Olvidar multiplicar todos los términos por el m.c.m.', 'Dividir entre x y perder la solución 0.'],
-    videos=[],
+    videos=[('II8ChOgDsoY', 'Resolución de ecuaciones de primer grado (1.º y 2.º ESO)', 'Mates con Tomate')],
     mas=r'''<p>La fórmula de segundo grado ya la usaban los matemáticos de Bagdad hace más de mil años con métodos geométricos («completar el cuadrado»). Intenta deducir la fórmula tú mismo completando el cuadrado en \(x^2+bx+c=0\).</p>''',
 )

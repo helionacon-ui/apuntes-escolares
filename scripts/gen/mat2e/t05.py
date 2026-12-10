@@ -74,6 +74,6 @@ T = dict(
     ],
     trucos=['Semejantes = misma letra con el mismo exponente.', 'Cuadrado de un binomio: primero², doble del primero por el segundo, segundo².', 'Comprueba con un número: x = 1.'],
     errores=[r'Escribir \((a+b)^2=a^2+b^2\).', 'Sumar monomios no semejantes.', 'Olvidar el signo al multiplicar por un negativo.'],
-    videos=[],
+    videos=[('QxB8Vse0_dY', 'Lenguaje algebraico y expresiones algebraicas (1.º y 2.º ESO)', 'matesencasa')],
     mas=r'''<p>Piensa un número, súmale 3, multiplícalo por 2, réstale 4, divídelo entre 2 y réstale el número pensado. Siempre sale 1. Demuéstralo con álgebra e inventa tu propio truco de magia.</p>''',
 )

@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Rey Felipe Come Ostras Frescas Gran Exquisitez: reino, filo, clase, orden, familia, género, especie.', 'Nombre científico: Mayúscula minúscula, cursiva.', 'Hongos no son plantas.'],
     errores=['Escribir el nombre científico sin cursiva o con dos mayúsculas.', 'Poner los hongos en las plantas.', 'Confundir clase y orden.'],
-    videos=[],
+    videos=[('Hl_OgXceSFY', 'Los cinco reinos de los seres vivos y cómo se clasifican (1.º ESO)', 'Aprende: BIG BANG CAMPANO')],
     mas=r'''<p>Diseña una clave dicotómica para identificar seis objetos de tu mochila. Pásala a un compañero y comprueba si llega al objeto correcto.</p>''',
 )

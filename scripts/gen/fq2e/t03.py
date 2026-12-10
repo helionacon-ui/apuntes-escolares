@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['¿Lo ves por partes? Heterogénea.', 'g/L: gramos de soluto entre litros de disolución.', 'Cada método de separación usa una propiedad.'],
     errores=['Llamar «agua pura» al agua del grifo.', 'Dividir entre el volumen de disolvente en vez del de disolución.', 'Confundir disolver con fundir.'],
-    videos=[],
+    videos=[('CzDuBEz8-JY', 'Cómo separar mezclas (2.º ESO)', 'AntonioProfe')],
     mas=r'''<p>Haz cromatografía en casa: dibuja un punto con rotulador negro soluble en una tira de papel de filtro de café, mete la punta en un vaso con un poco de agua y observa los colores que aparecen.</p>''',
 )

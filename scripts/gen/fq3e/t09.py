@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Dibuja siempre las fuerzas como flechas.', 'Masa en kg, peso en N.', 'Hooke: doble fuerza, doble alargamiento.'],
     errores=['Confundir masa y peso.', 'Sumar fuerzas opuestas.', 'Olvidar las unidades de k.'],
-    videos=[],
+    videos=[('bloqtMUkn5Q', 'Las fuerzas: leyes de Newton', 'AntonioProfe')],
     mas=r'''<p>Construye un dinamómetro casero con una goma elástica y una regla. Calíbralo con objetos de masa conocida y comprueba si cumple la ley de Hooke.</p>''',
 )

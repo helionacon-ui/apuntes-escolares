@@ -125,3 +125,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: PAU de junio 2026 de Matemáticas II añadida (mat2/pau.py ORD26; nueva estructura de 5 problemas). Fuente: PDF de Marea Verde (apuntesmareaverde.org.es, legible con WebFetch). Falta julio 2026 (solo en um.es, bloqueado) y las demás materias.
 - 2026-12-10: enlaces a los exámenes oficiales PAU 2026 de Murcia (examenesdepau.com) en las 15 guías de 2.º Bach restantes; estructura 2026 en el texto de MACCSS II y Física. El PDF de examenesdepau no se puede leer desde el contenedor (resolver los ejercicios queda pendiente).
 - 2026-12-10: vídeos verificados en Biología 3.º ESO t04-t08.
+- 2026-12-10: vídeos verificados en Matemáticas 1.º-4.º ESO, FyQ 2.º-3.º y Biología 1.º y 3.º (52 temas).

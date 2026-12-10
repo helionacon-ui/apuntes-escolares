@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Plumas = ave; pelo = mamífero.', 'Anfibio = doble vida: agua y tierra.', 'Ballenas, delfines y murciélagos: mamíferos.'],
     errores=['Llamar pez al delfín.', 'Pensar que la tortuga es anfibio.', 'Decir que todos los mamíferos son terrestres.'],
-    videos=[],
+    videos=[('A6VisZhxyjI', 'Vertebrados: anfibios y reptiles (1.º ESO)', 'Víctor Blanco Gozalo')],
     mas=r'''<p>Elige una especie protegida de la Región, investiga en fuentes oficiales dónde vive y qué la amenaza, y diseña un cartel para protegerla.</p>''',
 )

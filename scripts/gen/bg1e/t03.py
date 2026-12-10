@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Mohs: Talco, Yeso, Calcita, Fluorita, Apatito, Ortosa, Cuarzo, Topacio, Corindón, Diamante.', 'Mineral = una sustancia; roca = mezcla.', 'Fósiles → sedimentaria.'],
     errores=['Llamar mineral al granito.', 'Confundir dureza con dificultad para romperse.', 'Pensar que el color siempre identifica un mineral.'],
-    videos=[],
+    videos=[('vfFbJF3IbuY', 'Minerales (1.º ESO)', 'Aprende con Juan')],
     mas=r'''<p>Reúne cinco piedras de tu entorno (sin sacarlas de espacios protegidos). Prueba su dureza con la uña, una moneda y un clavo, y clasifícalas como puedas.</p>''',
 )

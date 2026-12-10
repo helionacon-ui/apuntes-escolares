@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Pasa todo a la misma base antes de operar.', 'Estima raíces entre dos cuadrados perfectos.', 'Comprueba que la mantisa esté entre 1 y 10.'],
     errores=[r'Escribir \(\sqrt{a+b}=\sqrt a+\sqrt b\).', r'Confundir \((-3)^2\) con \(-3^2\).', 'Multiplicar exponentes en un producto de potencias.'],
-    videos=[],
+    videos=[('q3xf0Po_jGU', 'Propiedades de las potencias para la notación científica', 'Olga Cardenas')],
     mas=r'''<p>Busca en tu libro de Física o en una enciclopedia la masa de la Tierra y la de un grano de arena. Escríbelas en notación científica y calcula cuántos granos de arena «pesan» lo mismo que la Tierra.</p>''',
 )

@@ -76,6 +76,6 @@ T = dict(
     ],
     trucos=['Nutrición, relación, reproducción: las tres R… y una N.', 'Vegetal = pared + cloroplastos + vacuola.', 'Pro = antes del núcleo; eu = núcleo verdadero.'],
     errores=['Decir que las plantas no respiran.', 'Pensar que los virus son células.', 'Empezar por el objetivo de más aumentos.'],
-    videos=[],
+    videos=[('nrdk7vWwPwM', 'La célula: eucariotas y orgánulos (animal y vegetal)', 'Ángel Bardasco')],
     mas=r'''<p>Si tu instituto tiene microscopio, prepara una muestra de piel de cebolla con una gota de agua y dibuja lo que ves a 100 y a 400 aumentos.</p>''',
 )

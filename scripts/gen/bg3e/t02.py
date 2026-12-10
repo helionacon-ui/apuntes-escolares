@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Recuerda la secuencia con una comparación: ladrillo, pared, habitación, piso, edificio.', 'Asocia cada tejido con una palabra: cubrir, unir, mover, comunicar.', 'Dibuja una célula y rotula sus partes de memoria.'],
     errores=['Confundir órgano con aparato.', 'Decir que las células humanas tienen pared celular.', 'Pensar que la sangre no es un tejido.'],
-    videos=[],
+    videos=[('vt5AuHSg0A0', 'Organización del cuerpo humano (parte 1)', 'YUCAAN')],
     mas=r'''<p>Observa al microscopio (o en fotografías del laboratorio de tu instituto) células de la mucosa de la boca teñidas con azul de metileno. Dibuja lo que ves y señala el núcleo y la membrana.</p>''',
 )

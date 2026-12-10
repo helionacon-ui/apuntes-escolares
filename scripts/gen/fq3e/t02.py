@@ -80,6 +80,6 @@ T = dict(
     ],
     trucos=['Densidad: «cuánto pesa cada cm³».', 'Gases: pasa siempre a kelvin.', 'Los tramos planos de la gráfica son cambios de estado.'],
     errores=['Usar °C en las leyes de los gases.', 'Confundir evaporación y ebullición.', 'Pensar que los objetos pesados siempre se hunden.'],
-    videos=[],
+    videos=[('V8LLXr_81Ak', 'Leyes de los gases (3.º ESO)', 'Antonio José González Pareja')],
     mas=r'''<p>Pon un globo poco inflado en el cuello de una botella vacía y mete la botella en agua caliente y después en agua con hielo. Explica lo que ocurre con la teoría cinética y la ley de Charles.</p>''',
 )

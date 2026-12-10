@@ -76,6 +76,6 @@ T = dict(
     ],
     trucos=['Restar un negativo = sumar.', 'Coinciden → m.c.m.; repartir → m.c.d.', 'm.c.m. · m.c.d. = a · b (para dos números).'],
     errores=[r'Confundir \(-3^2\) con \((-3)^2\).', 'Decir que el 1 es primo.', 'Tomar los factores al exponente equivocado.'],
-    videos=[],
+    videos=[('nXXkaZpCz20', 'Multiplicaciones y divisiones con números enteros (1.º ESO)', 'La Noguera Matemática')],
     mas=r'''<p>Investiga la criba de Eratóstenes y úsala para encontrar todos los primos menores que 100. ¿Cuántos hay? ¿Hay alguna pareja de primos que se diferencie en 2 (primos gemelos)?</p>''',
 )

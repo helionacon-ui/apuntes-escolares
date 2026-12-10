@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Virus → vacunas; bacterias → antibióticos (y vacunas).', 'Lávate las manos 20 segundos.', 'Si algo te preocupa, cuéntalo.'],
     errores=['Tomar antibióticos para un catarro.', 'Pensar que las vacunas solo protegen a quien se vacuna.', 'Olvidar la salud mental.'],
-    videos=[],
+    videos=[('_n8_vUWprFQ', 'Repaso del sistema inmunitario (3.º ESO)', 'BPT La eterna estudiante')],
     mas=r'''<p>Consulta tu cartilla de vacunación con tu familia: ¿qué vacunas tienes y contra qué enfermedades protegen? Investiga qué enfermedades han desaparecido o casi desaparecido en España gracias a las vacunas.</p>''',
 )

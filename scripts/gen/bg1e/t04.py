@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['78-21-1: nitrógeno, oxígeno, resto.', 'Ozono = protector solar del planeta.', 'Evapora, condensa, llueve, corre, se infiltra.'],
     errores=['Decir que el aire es sobre todo oxígeno.', 'Confundir ozono y efecto invernadero.', 'Pensar que el agua dulce es abundante.'],
-    videos=[],
+    videos=[('p09KpYHy5Z4', 'La atmósfera: composición, estructura y funciones (1.º ESO)', 'Manuel Greciano')],
     mas=r'''<p>Durante una semana, mide el agua que usa tu familia (mira el contador o estima duchas y lavados) y propone tres medidas de ahorro.</p>''',
 )

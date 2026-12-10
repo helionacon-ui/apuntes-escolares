@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Haz una columna xᵢ·fᵢ y otra xᵢ²·fᵢ: la media y la varianza salen solas.', 'Con la calculadora en modo estadístico, comprueba tus cálculos.', 'Mira primero el gráfico: anticipa si la media será alta o baja.'],
     errores=['Calcular la mediana sin ordenar.', 'Olvidar restar x̄² en la varianza.', 'Usar la media con valores muy extremos sin mirar la mediana.'],
-    videos=[],
+    videos=[('cG0NVVk-C1E', 'Cómo calcular la media, la moda y la mediana (1.º ESO)', 'Numerable')],
     mas=r'''<p>El Centro Regional de Estadística de Murcia publica datos abiertos de población, empleo o turismo. Elige una serie y calcula sus parámetros con una hoja de cálculo.</p>''',
 )

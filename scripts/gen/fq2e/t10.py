@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Tono-frecuencia, intensidad-amplitud, timbre-forma.', 'Eco: divide entre 2.', 'Trueno: segundos ÷ 3 ≈ kilómetros.'],
     errores=['Olvidar dividir entre 2 en el eco.', 'Confundir tono con intensidad.', 'Pensar que el sonido viaja más rápido en el aire que en los sólidos.'],
-    videos=[],
+    videos=[('vviXL9u_2V4', 'Cualidades del sonido explicadas paso a paso', 'Canal domisol - Música Fácil y Divertida')],
     mas=r'''<p>Con un sonómetro del laboratorio o una aplicación de móvil que no pida crear cuenta, mide los decibelios en tu clase, el patio y tu calle. Haz un mapa de ruido de tu entorno.</p>''',
 )

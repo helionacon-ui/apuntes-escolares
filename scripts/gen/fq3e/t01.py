@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Escribe siempre la unidad junto al número.', 'En los factores de conversión, la unidad que quieres quitar va abajo.', 'Varias medidas y la media.'],
     errores=['Olvidar elevar el factor en áreas y volúmenes.', 'Dar más cifras de las que mide el instrumento.', 'Confundir precisión y exactitud.'],
-    videos=[],
+    videos=[('izgjyraaYSA', 'Cambio de unidades al Sistema Internacional (2.º ESO)', 'Pascal uni Formación')],
     mas=r'''<p>Mide diez veces con un cronómetro el tiempo que tarda una pelota en caer desde la mesa. Calcula la media, el error de cada medida y comenta qué causa la dispersión.</p>''',
 )

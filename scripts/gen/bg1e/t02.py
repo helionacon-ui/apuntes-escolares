@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Rotación = día; traslación = año.', 'Mi Vieja Tía María Jamás Supo Usar Nada: orden de los planetas.', 'Año luz = distancia.'],
     errores=['Pensar que en verano estamos más cerca del Sol.', 'Llamar planeta a Plutón (es planeta enano).', 'Creer que el año luz mide tiempo.'],
-    videos=[],
+    videos=[('l80lA4CCcIk', 'El sistema solar y los planetas (1.º ESO)', 'Aprende con Juan')],
     mas=r'''<p>Construye un modelo a escala del Sistema Solar en el patio: si el Sol es una pelota de 20 cm, la Tierra sería una cabeza de alfiler a 21 m. Calcula dónde irían Marte y Júpiter.</p>''',
 )

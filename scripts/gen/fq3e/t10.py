@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Triángulo de Ohm: tapa la magnitud que buscas.', 'Serie suma; paralelo reduce.', 'Pasa los W a kW y los minutos a horas para los kWh.'],
     errores=['Conectar el amperímetro en paralelo.', 'Sumar resistencias en paralelo.', 'Confundir potencia (W) con energía (kWh).'],
-    videos=[],
+    videos=[('J3_Q3nFjm7U', 'Circuito en serie: ejercicios resueltos de la ley de Ohm', 'CursoTutorial')],
     mas=r'''<p>Haz un inventario de los aparatos de tu casa con su potencia (viene en la etiqueta) y estima su consumo mensual. ¿Cuál gasta más? Propón tres medidas de ahorro.</p>''',
 )
