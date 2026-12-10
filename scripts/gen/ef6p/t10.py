@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Mapa orientado: norte con norte.', '1:10 000 → 1 cm = 100 m (quita dos ceros y son metros).'],
     errores=['Salirse del sendero.', 'Mirar el mapa sin orientarlo.', 'Ir sin agua suficiente.'],
-    videos=[],
+    videos=[('490Yu-0c7oU', 'Formas de orientarse: puntos cardinales, mapas, el sol y la brújula', 'Smile and Learn - Español')],
     mas=r'''<p>Haz con tu familia una ruta corta señalizada de la Región. Dibuja después un plano sencillo del recorrido con su leyenda.</p>''',
 )

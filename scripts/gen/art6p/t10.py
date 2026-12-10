@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['¿Qué vibra? Cuerda, aire o superficie: así sabes la familia.', 'Mujer: soprano y contralto. Hombre: tenor y bajo.'],
     errores=['Pensar que la flauta dulce de plástico no es de madera: la familia depende de cómo se toca.', 'Gritar al cantar.', 'Confundir banda y orquesta.'],
-    videos=[],
+    videos=[('Ieuxuvo3wF0', 'Los instrumentos de cuerda para niños (episodio 1)', 'Smile and Learn - Español')],
     mas=r'''<p>Ve con tu familia a un concierto gratuito de la banda de tu pueblo y apunta los instrumentos que reconozcas. ¿Te animas a fabricar uno con material reciclado?</p>''',
 )

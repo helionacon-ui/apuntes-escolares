@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['R-F-V-F: resistencia, fuerza, velocidad, flexibilidad.', 'Pulso en 15 s × 4.'],
     errores=['Hacer estiramientos con rebotes.', 'Seguir si te mareas.', 'Hacer fuerza con pesos de adultos.'],
-    videos=[],
+    videos=[('gzIHU242R1M', 'Frecuencia cardiaca o pulsaciones', 'Enrique Perales')],
     mas='<p>Haz con tu familia una tabla de juegos: uno para cada capacidad física.</p>',
 )

@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Agua, gorra, crema y bolsa de basura.', 'Por el sendero, siempre en grupo.'],
     errores=['Salir en las horas de más calor.', 'Arrancar plantas o molestar animales.', 'Dejar basura.'],
-    videos=[],
+    videos=[('490Yu-0c7oU', 'Formas de orientarse: puntos cardinales, mapas, el sol y la brújula', 'Smile and Learn - Español')],
     mas='<p>Elige con tu familia un sendero corto de la Región y hacedlo un fin de semana.</p>',
 )

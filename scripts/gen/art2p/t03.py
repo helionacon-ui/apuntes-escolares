@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Amarillo, rojo, azul: primarios.', 'Blanco aclara, negro oscurece.'],
     errores=['Mezclar demasiados colores: sale marrón.', 'Echar mucho negro.', 'No lavar el pincel entre colores.'],
-    videos=[],
+    videos=[('HV33Wrfh7f8', 'Los colores primarios y secundarios', 'Happy Learning Español')],
     mas='<p>Pinta un paisaje solo con colores cálidos y otro solo con fríos.</p>',
 )

@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Altura = agudo/grave, intensidad = fuerte/suave: no los confundas.', 'Piano = suave, forte = fuerte, como «fortaleza».'],
     errores=['Decir «más alto» cuando se quiere decir «más fuerte».', 'Pensar que el silencio no es música.', 'Llevar los auriculares al máximo.'],
-    videos=[],
+    videos=[('vviXL9u_2V4', 'Cualidades del sonido explicadas paso a paso', 'Canal domisol - Música Fácil y Divertida')],
     mas=r'''<p>Haz un «mapa de sonidos» de tu calle: apunta qué oyes durante dos minutos y clasifícalo en agudo o grave, fuerte o suave.</p>''',
 )

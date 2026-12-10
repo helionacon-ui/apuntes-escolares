@@ -79,6 +79,6 @@ T = dict(
     ],
     trucos=['Pie = pulso; palmas = ritmo.', 'El número de arriba del compás dice cuántos pulsos hay.'],
     errores=['Confundir pulso y ritmo.', 'Acelerar sin querer al tocar en grupo: escucha a los demás.', 'Poner más tiempos de los que caben en un compás.'],
-    videos=[],
+    videos=[('U6UmUzU3qHw', 'Jugamos con el pulso, el acento y el ritmo', 'Lovemusic')],
     mas=r'''<p>Inventa un ritmo de cuatro compases de 4/4 con percusión corporal y enséñaselo a tu familia. En ESO verás los compases compuestos, como el 6/8.</p>''',
 )

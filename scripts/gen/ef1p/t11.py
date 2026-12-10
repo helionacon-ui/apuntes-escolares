@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Sendero, grupo, adulto.', 'Nada en el suelo.'],
     errores=['Separarse del grupo.', 'Dejar basura en la naturaleza.', 'Ir sin agua ni gorra en verano.'],
-    videos=[],
+    videos=[('490Yu-0c7oU', 'Formas de orientarse: puntos cardinales, mapas, el sol y la brújula', 'Smile and Learn - Español')],
     mas='<p>Organizad un paseo en familia por un parque o un monte cercano y recoged la basura que encontréis.</p>',
 )

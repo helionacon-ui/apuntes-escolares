@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['PAS: Proteger, Avisar, Socorrer.', '112 + dónde + qué pasa.'],
     errores=['Mover a alguien que se ha dado un golpe fuerte.', 'Jugar con el material de forma peligrosa.', 'No avisar a un adulto.'],
-    videos=[],
+    videos=[('EtdYprHNfWA', 'Jóvenes seguros: la conducta PAS', 'Fundación Mapfre')],
     mas='<p>Aprende con tu familia tu dirección completa y practica cómo sería una llamada al 112 (sin llamar).</p>',
 )

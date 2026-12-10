@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Pulso = latido.', 'Palmas, pies, muslos, pitos.'],
     errores=['Acelerar sin darse cuenta.', 'Dar palmas fuera del pulso.', 'Confundir lento con suave.'],
-    videos=[],
+    videos=[('U6UmUzU3qHw', 'Jugamos con el pulso, el acento y el ritmo', 'Lovemusic')],
     mas='<p>Pon una canción en casa y seguid el pulso en familia con palmas.</p>',
 )

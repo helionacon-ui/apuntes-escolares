@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Potencias de 2: 128, 64, 32, 16, 8, 4, 2, 1.', 'MB × 8 = Mb.', 'RAM se borra; almacenamiento no.'],
     errores=['Confundir MB con Mb.', 'Pensar que la nube no es un ordenador de alguien.', 'Contar mal la posición de los bits.'],
-    videos=[],
+    videos=[('UVRfI16jf8k', 'Cómo funciona Internet en casa: router, switch y wifi', 'Pedro Lino Cáceres')],
     mas=r'''<p>Averigua (sin instalar nada) qué velocidad tiene la conexión del instituto según la ficha del operador y calcula cuánto tardaría en descargarse un vídeo de clase.</p>''',
 )

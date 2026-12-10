@@ -78,6 +78,6 @@ T = dict(
     ],
     trucos=['Tres primarios + blanco = casi todos los colores.', 'Negro, siempre poquito.'],
     errores=['Echar mucho negro de golpe.', 'Mezclar todos los colores: sale marrón.', 'No limpiar el pincel entre colores.'],
-    videos=[],
+    videos=[('HV33Wrfh7f8', 'Los colores primarios y secundarios', 'Happy Learning Español')],
     mas=r'''<p>Busca en tu casa objetos de los seis colores del círculo cromático y fotografíalos juntos.</p>''',
 )

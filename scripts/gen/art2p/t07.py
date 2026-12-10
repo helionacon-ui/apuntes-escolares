@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Fuerte/suave, largo/corto, agudo/grave.', 'El silencio también es música.'],
     errores=['Confundir fuerte con agudo.', 'Gritar en vez de cantar.', 'Ponerse cascos muy altos.'],
-    videos=[],
+    videos=[('vviXL9u_2V4', 'Cualidades del sonido explicadas paso a paso', 'Canal domisol - Música Fácil y Divertida')],
     mas='<p>Haz un «paseo de sonidos» con tu familia y clasificad lo que oís: fuerte o suave, agudo o grave.</p>',
 )

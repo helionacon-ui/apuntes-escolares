@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Calentar de cabeza a pies.', 'Sesión: antes, durante, después.'],
     errores=['Empezar a correr a tope sin calentar.', 'Llevar zapatillas sin atar.', 'Olvidar el agua.'],
-    videos=[],
+    videos=[('XtR8tTCMCTg', 'El calentamiento (definición, objetivos y fases)', 'Javi Cas')],
     mas='<p>Inventa un calentamiento de cinco ejercicios y enséñaselo a tu familia.</p>',
 )

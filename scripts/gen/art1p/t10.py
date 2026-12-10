@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Golpear: percusión. Cuerdas: cuerda. Soplar: viento.', 'Cada instrumento tiene su timbre.'],
     errores=['Pensar que el piano es de viento.', 'Golpear fuerte los instrumentos y romperlos.', 'Confundir violín y guitarra.'],
-    videos=[],
+    videos=[('Ieuxuvo3wF0', 'Los instrumentos de cuerda para niños (episodio 1)', 'Smile and Learn - Español')],
     mas='<p>Fabrica un instrumento con material reciclado y toca el pulso de una canción.</p>',
 )

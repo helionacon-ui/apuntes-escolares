@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Movilidad de abajo arriba: tobillos, rodillas, caderas, hombros y cuello.', 'Estirar sin dolor y sin rebotes.'],
     errores=['Empezar a jugar en frío.', 'Estirar con rebotes.', 'Olvidar la botella de agua.'],
-    videos=[],
+    videos=[('XtR8tTCMCTg', 'El calentamiento (definición, objetivos y fases)', 'Javi Cas')],
     mas=r'''<p>Diseña con un compañero una tarjeta con un calentamiento de 10 minutos para tu deporte favorito. En ESO verás calentamientos específicos.</p>''',
 )

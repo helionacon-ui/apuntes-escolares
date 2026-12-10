@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['PAS: «Primero Asegura, luego Socorre».', '112: qué, dónde y cuántos.'],
     errores=['Mover a alguien que se ha dado un golpe fuerte.', 'Echar la cabeza atrás si sangra la nariz.', 'Poner hielo directamente en la piel.'],
-    videos=[],
+    videos=[('EtdYprHNfWA', 'Jóvenes seguros: la conducta PAS', 'Fundación Mapfre')],
     mas=r'''<p>Aprende de memoria tu dirección completa: es lo primero que te pedirán en el 112. Repasa con tu familia dónde está el botiquín de casa.</p>''',
 )

@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Recta, curva, zigzag, espiral.', 'Textura: se toca.'],
     errores=['Apretar tanto el lápiz que se rompe el papel.', 'Confundir forma y color.', 'Hacer todas las líneas iguales.'],
-    videos=[],
+    videos=[('N4DRW1pUSNs', 'Punto, línea y plano (para niños y no tan niños)', 'Artes Plásticas E Cuauhtemoc')],
     mas='<p>Haz un dibujo solo con líneas curvas y otro solo con rectas. ¿Cuál parece más tranquilo?</p>',
 )

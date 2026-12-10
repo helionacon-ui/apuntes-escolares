@@ -77,6 +77,6 @@ T = dict(
     ],
     trucos=['Escala 1:25 000: multiplica los cm por 250 para tener metros.', 'Orienta siempre el mapa antes de decidir.', 'Agua, gorra, aviso: las tres claves del verano.'],
     errores=['Calcular el tiempo sin contar el desnivel.', 'Salir en las horas de más calor.', 'Llevar el móvil pegado a la brújula.'],
-    videos=[],
+    videos=[('490Yu-0c7oU', 'Formas de orientarse: puntos cardinales, mapas, el sol y la brújula', 'Smile and Learn - Español')],
     mas=r'''<p>Planifica con tu grupo una ruta por un espacio natural cercano: mapa, distancia, desnivel, tiempo estimado, material y plan de seguridad. Si podéis, hacedla acompañados de un adulto.</p>''',
 )

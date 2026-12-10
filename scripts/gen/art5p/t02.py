@@ -78,6 +78,6 @@ T = dict(
     ],
     trucos=['Recta = calma, diagonal = movimiento, quebrada = nervio.', 'Para la textura visual, haz frottage: frota un lápiz sobre un papel encima de una moneda o una hoja.'],
     errores=['Poner siempre lo importante en el centro.', 'Confundir textura visual y táctil.', 'Hacer el dibujo final sin boceto.'],
-    videos=[],
+    videos=[('N4DRW1pUSNs', 'Punto, línea y plano (para niños y no tan niños)', 'Artes Plásticas E Cuauhtemoc')],
     mas=r'''<p>Busca texturas en tu casa o en el patio y haz una colección de frottages. En ESO aprenderás más sobre composición en Educación Plástica, Visual y Audiovisual.</p>''',
 )

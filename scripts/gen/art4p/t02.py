@@ -76,6 +76,6 @@ T = dict(
     ],
     trucos=['Recta calma, quebrada movimiento.', 'Lo importante, un poco a un lado.'],
     errores=['Dibujar siempre todo en el centro y pequeño.', 'Apretar tanto el lápiz que no se puede borrar.', 'Olvidar el fondo.'],
-    videos=[],
+    videos=[('N4DRW1pUSNs', 'Punto, línea y plano (para niños y no tan niños)', 'Artes Plásticas E Cuauhtemoc')],
     mas=r'''<p>Haz una colección de texturas con frotados de cera de objetos de tu casa y ponles nombre.</p>''',
 )

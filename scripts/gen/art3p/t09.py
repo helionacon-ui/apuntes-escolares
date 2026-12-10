@@ -78,6 +78,6 @@ T = dict(
     ],
     trucos=['Pie = pulso. Palmas en sílabas = ritmo.', 'Marcha 2, vals 3.'],
     errores=['Confundir pulso y ritmo.', 'Acelerar sin querer al tocar.', 'Confundir tempo (velocidad) con intensidad.'],
-    videos=[],
+    videos=[('U6UmUzU3qHw', 'Jugamos con el pulso, el acento y el ritmo', 'Lovemusic')],
     mas=r'''<p>Pon tu canción favorita y marca el pulso con el pie y el ritmo con las palmas.</p>''',
 )

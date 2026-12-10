@@ -80,6 +80,6 @@ T = dict(
     ],
     trucos=['Primarios: «amarillo, rojo y azul, los demás los haces tú».', 'Para recordar los complementarios, busca el color de enfrente en el círculo.'],
     errores=['Echar mucho negro de golpe: oscurece demasiado.', 'Pensar que la luz y la pintura se mezclan igual.', 'Usar complementarios en todo: cansa la vista.'],
-    videos=[],
+    videos=[('HV33Wrfh7f8', 'Los colores primarios y secundarios', 'Happy Learning Español')],
     mas=r'''<p>Fabrica tu propio círculo cromático con témperas y guárdalo en el cuaderno. Observa los colores de una fiesta de tu pueblo: ¿predominan los cálidos o los fríos?</p>''',
 )

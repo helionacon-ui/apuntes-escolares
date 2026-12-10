@@ -129,3 +129,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: vídeos verificados en Lengua e Inglés de ESO (57 temas).
 - 2026-12-10: vídeos verificados en Matemáticas y Conocimiento del Medio de Primaria (96 temas).
 - 2026-12-10: vídeos verificados en Lengua e Inglés de Primaria (82 temas).
+- 2026-12-10: vídeos verificados en Artística y EF de Primaria, EF y Tecnología de ESO (64 temas).

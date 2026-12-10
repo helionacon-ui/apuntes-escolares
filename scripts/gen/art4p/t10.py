@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['¿Qué vibra? Cuerda, aire o parche.', 'Voz: postura, respiración, sin gritar.'],
     errores=['Gritar en vez de cantar.', 'Pensar que el piano es de viento.', 'Confundir orquesta y banda.'],
-    videos=[],
+    videos=[('Ieuxuvo3wF0', 'Los instrumentos de cuerda para niños (episodio 1)', 'Smile and Learn - Español')],
     mas=r'''<p>Busca con tu familia la banda de música de tu pueblo o barrio y ve a escuchar un concierto gratuito.</p>''',
 )

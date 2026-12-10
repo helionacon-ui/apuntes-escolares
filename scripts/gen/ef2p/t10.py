@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Calentar, jugar, calma.', 'Agua y zapatillas atadas.'],
     errores=['Empezar a correr sin calentar.', 'No beber agua cuando hace calor.', 'Jugar con los cordones desatados.'],
-    videos=[],
+    videos=[('hz7Nhi3klfo', 'Plato saludable en Educación Física', 'Mi Educación Física')],
     mas='<p>Haz un calentamiento en casa con tu familia antes de salir a jugar.</p>',
 )

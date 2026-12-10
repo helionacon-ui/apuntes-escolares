@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Primero piensa, luego corta.', 'Marca en rojo el camino crítico.', 'Anota cada decisión en la memoria.'],
     errores=['Empezar a fabricar sin planos.', 'Sumar todas las tareas como si fueran seguidas.', 'Usar imágenes sin citar.'],
-    videos=[],
+    videos=[('t068vdmj_Ck', 'Fases de un proyecto de Tecnología en la ESO', 'Francisco Jose')],
     mas=r'''<p>Elige un problema de tu entorno (en clase, en casa o en tu barrio de Cartagena o Murcia) y escribe una ficha con el problema, tres ideas y la elegida.</p>''',
 )

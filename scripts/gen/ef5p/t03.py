@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Pulso: 15 segundos × 4.', 'Prueba del habla: si no puedes hablar, es intenso.'],
     errores=['Tomar el pulso con el pulgar (tiene su propio latido).', 'Apretar demasiado el cuello.', 'Pensar que la flexibilidad no importa.'],
-    videos=[],
+    videos=[('gzIHU242R1M', 'Frecuencia cardiaca o pulsaciones', 'Enrique Perales')],
     mas=r'''<p>Tómate el pulso al despertar, después de subir escaleras y tras jugar en el recreo, y haz una gráfica. En ESO calcularás tus zonas de entrenamiento.</p>''',
 )
