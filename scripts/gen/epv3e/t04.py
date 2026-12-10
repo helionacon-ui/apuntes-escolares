@@ -78,6 +78,6 @@ T = dict(
     ],
     trucos=['Matriz = espejo.', 'Relieve sobresale; hueco, surco.', 'Numera a lápiz.'],
     errores=['Tallar el texto al derecho.', 'Usar la gubia hacia la mano.', 'Entintar demasiado y emborronar.'],
-    videos=[],
+    videos=[('pv_6DQKldCM', 'Grabado y técnicas de estampación', 'Escuela de Arte Zaragoza')],
     mas=r'''<p>Diseña un ex libris (sello para tus libros) y estámpalo con una plancha de goma EVA o de linóleo.</p>''',
 )

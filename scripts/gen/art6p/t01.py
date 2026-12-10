@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Para opinar, empieza con «me gusta porque…» o «no me gusta porque…».', 'Pregunta siempre quién, cuándo y para qué se hizo la obra.'],
     errores=['Decir solo «es bonito» sin explicar por qué.', 'Pensar que el arte solo está en los museos.', 'Tocar las obras para ver cómo son.'],
-    videos=[],
+    videos=[('HA3kCFM7848', 'Diez obras de arte imprescindibles para niños', 'Rafael López Borrego')],
     mas=r'''<p>Visita con tu familia un museo de tu municipio (muchos son gratis algunos días) y elige una obra para contarla en clase. En ESO estudiarás los estilos artísticos con más detalle.</p>''',
 )

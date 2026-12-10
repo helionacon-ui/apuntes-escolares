@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Mirar, describir, sentir, opinar.', 'Mira con los ojos, no con las manos.'],
     errores=['Decir solo «es feo» sin explicar por qué.', 'Tocar las obras.', 'Hablar alto en un concierto.'],
-    videos=[],
+    videos=[('HA3kCFM7848', 'Diez obras de arte imprescindibles para niños', 'Rafael López Borrego')],
     mas=r'''<p>Visita con tu familia un museo de tu localidad y elige tu obra favorita para explicarla en clase.</p>''',
 )

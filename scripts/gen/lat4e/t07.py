@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['-ba- = pasado durativo.', 'Futuro: «bo, bis, bit» en 1.ª y 2.ª; «am, es, et» en 3.ª y 4.ª.', 'Perfecto: mira la 4.ª forma del enunciado.'],
     errores=['Confundir legam (futuro) con un acusativo.', 'Formar el perfecto con el tema de presente.', 'Traducir «eius» como reflexivo.'],
-    videos=[],
+    videos=[('0XSmqDrl5bw', 'Pretérito perfecto de indicativo en latín', 'LAURA LAMATA')],
     mas=r'''<p>Cuenta en latín, con verbos en perfecto, lo que hiciste ayer: surrexi (me levanté), ambulavi (paseé), legi (leí)…</p>''',
 )

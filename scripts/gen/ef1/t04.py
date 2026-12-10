@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Primero técnica, luego repeticiones, luego carga.', 'Expulsa el aire en el esfuerzo.', 'Alterna piernas, empuje, tracción y core.'],
     errores=['Bloquear la respiración.', 'Sacrificar la técnica para hacer más repeticiones.', 'Entrenar solo los músculos que se ven en el espejo.'],
-    videos=[],
+    videos=[('KgKiK_x4j2E', 'Pautas de entrenamiento de fuerza en niños y adolescentes', 'ullesportiu')],
     mas=r'''<p>Diseña un circuito de 8 estaciones que puedas hacer en casa o en un parque sin material y pruébalo con un compañero que revise tu técnica.</p>''',
 )

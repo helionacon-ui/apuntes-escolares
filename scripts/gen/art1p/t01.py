@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['¿Qué veo? ¿Qué siento?', 'Museo: mirar sin tocar.'],
     errores=['Decir «no me gusta» sin mirar con calma.', 'Tocar las obras.', 'Pensar que solo es arte la pintura.'],
-    videos=[],
+    videos=[('HA3kCFM7848', 'Diez obras de arte imprescindibles para niños', 'Rafael López Borrego')],
     mas='<p>Elige un cuadro famoso en un libro y cuéntale a tu familia qué ves y qué sientes.</p>',
 )

@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Aprende los verbos con su enunciado completo: el perfecto no se adivina.', 'Perfecto: -isti y -erunt son inconfundibles.', 'Relativo: género y número del antecedente, caso de su función.'],
     errores=['Formar el perfecto desde el tema de presente.', 'Poner al relativo el caso de su antecedente.', 'Traducir suus siempre como «su» sin mirar a quién se refiere.'],
-    videos=[],
+    videos=[('0XSmqDrl5bw', 'Pretérito perfecto de indicativo en latín', 'LAURA LAMATA')],
     mas=r'''<p>Lee frases célebres en perfecto: <i>Veni, vidi, vici</i> (César), <i>Alea iacta est</i> «La suerte está echada» (que es pasiva) o <i>Vixit</i> «vivió», que aparece en muchas inscripciones funerarias. Busca alguna en el Museo Arqueológico de Cartagena.</p>''',
 )
