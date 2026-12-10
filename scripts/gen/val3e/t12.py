@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Reducir > reutilizar > reparar > reciclar.', 'Antes de comprar: ¿lo necesito?', 'Adopta, no abandones.'],
     errores=['Pensar que reciclar compensa cualquier consumo.', 'Creer que lo barato no tiene costes.', 'Tratar a los animales como objetos.'],
-    videos=[],
+    videos=[('FLVCLv3LdUs', 'Objetivos de Desarrollo Sostenible: ¿qué son los ODS?', 'Smile and Learn - Español')],
     mas=r'''<p>Durante una semana, pesa la basura de envases de tu casa. Propón tres cambios para reducirla y mide si lo consigues la semana siguiente.</p>''',
 )

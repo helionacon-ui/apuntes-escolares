@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['¿Se ven las partes? Heterogénea. ¿No? Homogénea.', '¿Hay sustancia nueva? Cambio químico.'],
     errores=['Pensar que el aire no es materia.', 'Confundir evaporación y condensación.', 'Creer que disolver es un cambio químico.'],
-    videos=[],
+    videos=[('fxDKpEYAoSE', 'Estados de la materia: sólido, líquido y gaseoso', 'Smile and Learn - Español')],
     mas=r'''<p>Haz cristales de sal: disuelve sal en agua caliente, déjala en un plato al sol unos días y observa. En ESO estudiarás las sustancias y las reacciones químicas.</p>''',
 )

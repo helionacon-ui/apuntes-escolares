@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Barroco = bajo continuo + contraste.', 'Vivaldi concierto, Bach fuga, Händel oratorio.', '1600-1750: de Orfeo a la muerte de Bach.'],
     errores=['Situar a Mozart en el Barroco.', 'Confundir ópera y oratorio.', 'Pensar que el piano era el teclado barroco.'],
-    videos=[],
+    videos=[('yN9CEwmcfpw', 'Barroco musical: Bach, Vivaldi y la ópera', 'Tutoriales Musicales')],
     mas=r'''<p>Escucha «La primavera» de Las cuatro estaciones y anota qué sonidos de la naturaleza imitan los violines (pájaros, tormenta, arroyos).</p>''',
 )

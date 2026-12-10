@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Cada figura, la mitad de la anterior.', 'Puntillo = + la mitad.', 'Ppm: 60 / tempo = segundos por pulso.'],
     errores=['Contar seis pulsos en 6/8.', 'Confundir ritmo con tempo.', 'Olvidar los silencios al completar compases.'],
-    videos=[],
+    videos=[('I0xyjGQ9sQY', 'El compás musical: 4/4, 3/4, 6/8...', 'Guitarrista Paso a Paso')],
     mas=r'''<p>Escucha una parranda murciana y una canción pop actual: marca el pulso con palmas y averigua cuál está en compás ternario.</p>''',
 )

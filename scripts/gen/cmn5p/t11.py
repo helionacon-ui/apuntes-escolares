@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Siglo: quita las dos últimas cifras y suma 1 (1492 → 14 + 1 = XV).', 'Haz una línea del tiempo con colores por edades.'],
     errores=['Confundir el año 1500 (siglo XV) con el siglo XVI.', 'Mezclar las fechas de las dos Constituciones.', 'Pensar que la historia solo pasa lejos de aquí.'],
-    videos=[],
+    videos=[('0CfKXpyQTXo', 'La Edad Media: 5 cosas que deberías saber', 'Smile and Learn - Español')],
     mas=r'''<p>Pregunta a tus abuelos cómo era su escuela y compárala con la tuya. En ESO estudiarás cada edad de la historia con mucho más detalle.</p>''',
 )

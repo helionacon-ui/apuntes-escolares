@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Futur simple: piensa en el infinitivo + avoir.', 'Repite la lista de raíces: ser, aur, ir, fer, pourr, voudr.', 'demain, l’année prochaine, dans deux ans: marcadores de futuro.'],
     errores=['*Si tu viendras → Si tu viens.', '*je prendreai → je prendrai.', '*Je vais à partir → Je vais partir.'],
-    videos=[],
+    videos=[('7DDYeilRsXQ', 'El futuro en francés: futuro simple y próximo', 'Clases de Francés Fácil con Nelson')],
     mas=r'''<p>Escribe cómo imaginas tu vida en 2040 (diez frases en futur simple): dónde vivirás, en qué trabajarás, cómo será Cartagena.</p>''',
 )

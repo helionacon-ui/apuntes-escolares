@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['1789 → 1948 → 1989.', 'Generaciones: libertad, igualdad, solidaridad.', 'Universal, inalienable, indivisible.'],
     errores=['Pensar que los derechos no tienen límites.', 'Confundir la Declaración de 1948 con la de 1789.', 'Creer que en los países ricos no se vulneran.'],
-    videos=[],
+    videos=[('AN4pfLBZFeI', 'La Declaración Universal de los Derechos Humanos en dos minutos', 'Amnistía Internacional España')],
     mas=r'''<p>Lee los 30 artículos de la Declaración Universal en la web de la ONU (naciones unidas, en español) y elige uno. Busca una noticia actual en la que se defienda o se vulnere.</p>''',
 )

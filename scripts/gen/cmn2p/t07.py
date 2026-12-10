@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Amarillo envases, azul papel, verde vidrio.', 'Frío: sólido. Calor: líquido y gas.'],
     errores=['Tirar el vidrio al contenedor amarillo.', 'Dejar el grifo abierto.', 'Pensar que el vapor no es agua.'],
-    videos=[],
+    videos=[('3QVj99UGk3Q', 'El ciclo del agua: ¿por qué llueve?', 'Smile and Learn - Español')],
     mas='<p>Busca en casa un objeto de cada material y haz una lista.</p>',
 )

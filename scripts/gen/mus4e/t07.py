@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Blues: 12 compases, 3 acordes.', 'Jazz = improvisar.', 'Swing: corcheas largo-corto.'],
     errores=['Pensar que el jazz es solo música antigua.', 'Confundir blues con «triste».', 'Olvidar el origen afroamericano.'],
-    videos=[],
+    videos=[('UIgqB5IwjtQ', 'Cómo el jazz revolucionó la música', 'Actual')],
     mas=r'''<p>Improvisa con una flauta, un teclado o la voz sobre la progresión del simulador usando solo las notas de la escala de blues.</p>''',
 )

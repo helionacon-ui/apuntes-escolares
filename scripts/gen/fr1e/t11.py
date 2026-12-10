@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Escucha radio y música de distintos países francófonos.', 'Apunta las palabras propias de Quebec o Bélgica que descubras.', 'Mediar = explicar la idea con palabras sencillas.'],
     errores=['Pensar que el francés solo se habla en Francia.', '*Je joue le football → Je joue au football.', 'Traducir palabra por palabra al mediar.'],
-    videos=[],
+    videos=[('NKjdGkygGm0', 'Où parle-t-on le français dans le monde ?', 'Le monde en cartes')],
     mas=r'''<p>Elige un país francófono de África o América y prepara una presentación de un minuto en francés: dónde está, su capital, cómo es su bandera y algo que te llame la atención.</p>''',
 )

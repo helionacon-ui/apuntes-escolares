@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Aprende los irregulares como una canción: je suis, tu es, il est…', 'La edad, el hambre y el frío van con avoir: j’ai 15 ans, j’ai faim, j’ai froid.', 'Lee en voz alta: así recordarás qué letras no suenan.'],
     errores=['*Je suis 15 ans → J’ai 15 ans.', 'Olvidar ne: *Je parle pas.', '*Je ai → J’ai.'],
-    videos=[],
+    videos=[('sk38oHcD6gs', 'La negación en francés: el uso de ne... pas', 'Lección Francés Fácil')],
     mas=r'''<p>Escribe diez frases sobre tu rutina en presente y cinco sobre lo que no haces nunca (ne… jamais). Léelas en voz alta y grábate para comprobar la pronunciación.</p>''',
 )

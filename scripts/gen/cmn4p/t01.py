@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Una sola cosa cambia; todo lo demás, igual.', 'Lo que no se apunta, se olvida.'],
     errores=['Cambiar varias cosas a la vez.', 'No anotar las medidas.', 'Pensar que una predicción fallida es un fracaso.'],
-    videos=[],
+    videos=[('IbGtpup-1rE', 'El método científico: un experimento con chocolate', 'Smile and Learn - Español')],
     mas=r'''<p>Germina lentejas en dos vasos con algodón, uno con luz y otro en un armario, y anota cada día lo que ves.</p>''',
 )

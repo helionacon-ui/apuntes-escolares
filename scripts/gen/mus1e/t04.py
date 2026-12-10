@@ -76,6 +76,6 @@ T = dict(
     ],
     trucos=['T T s T T T s.', 'Tríada: salta una nota cada vez.', 'I-IV-V acompaña casi todo.'],
     errores=['Poner un tono entre Mi y Fa.', 'Confundir la 3.ª mayor y la menor.', 'Olvidar las alteraciones de la escala.'],
-    videos=[],
+    videos=[('Fu5-4ws8ckc', 'Acordes de la escala mayor: mayores, menores y disminuido', 'Crea Tu Música')],
     mas=r'''<p>Con una aplicación de piano sin registro, toca I-IV-V-I en Do mayor y canta encima una melodía inventada.</p>''',
 )

@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Escribe la hipótesis como «Creo que… porque…».', 'Haz una tabla antes de empezar a medir.'],
     errores=['Cambiar varias cosas a la vez.', 'Sacar conclusiones con un solo dato.', 'No anotar los resultados.'],
-    videos=[],
+    videos=[('IbGtpup-1rE', 'El método científico: un experimento con chocolate', 'Smile and Learn - Español')],
     mas=r'''<p>Repite en casa el experimento de las plantas con lentejas en algodón. En ESO aprenderás a hacer gráficos de tus datos y a calcular medias.</p>''',
 )

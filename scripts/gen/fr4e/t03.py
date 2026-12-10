@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Imparfait = decorado; passé composé = acción.', 'Las terminaciones -ais, -ait, -aient suenan igual.', 'Usa soudain, tout à coup, un jour para lanzar la acción.'],
     errores=['*nous étons → nous étions.', 'Contar toda la historia en imparfait: nada avanza.', '*je mangais → je mangeais.'],
-    videos=[],
+    videos=[('giKe4YBCHxY', "L'imparfait: cómo y cuándo usarlo", 'Francés Versión Beta')],
     mas=r'''<p>Escribe un relato de 80 palabras que empiece por «C’était une nuit d’été à Carthagène…». Subraya los verbos en imparfait en un color y los de passé composé en otro.</p>''',
 )

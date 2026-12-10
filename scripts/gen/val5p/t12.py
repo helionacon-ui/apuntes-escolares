@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['¿Lo necesito o lo deseo?', 'Mascota: compromiso para toda su vida.'],
     errores=['Comprar por impulso después de un anuncio.', 'Tirar lo que se puede reparar.', 'Pedir una mascota sin pensar quién la cuidará.'],
-    videos=[],
+    videos=[('FLVCLv3LdUs', 'Objetivos de Desarrollo Sostenible: ¿qué son los ODS?', 'Smile and Learn - Español')],
     mas=r'''<p>Haz una lista de la compra con tu familia y marca los productos de la Región y de temporada. Visita con tu familia un mercado de abastos.</p>''',
 )

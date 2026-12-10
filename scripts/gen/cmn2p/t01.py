@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Observo, pregunto, pruebo, cuento.', 'Si fallas, también aprendes.'],
     errores=['Probar sin pensar antes qué pasará.', 'No apuntar lo que pasa.', 'Experimentar sin un adulto.'],
-    videos=[],
+    videos=[('IbGtpup-1rE', 'El método científico: un experimento con chocolate', 'Smile and Learn - Español')],
     mas='<p>Haz un diario de científico: cada día apunta algo que has observado.</p>',
 )
