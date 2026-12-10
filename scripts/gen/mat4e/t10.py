@@ -74,6 +74,6 @@ T = dict(
     ],
     trucos=['Dibuja siempre los puntos: la pendiente debe tener el signo que se ve.', 'Para la perpendicular, da la vuelta a la pendiente y cámbiale el signo.', 'Comprueba que los puntos cumplen la ecuación.'],
     errores=['Restar las coordenadas en orden distinto arriba y abajo.', 'Olvidar la raíz al calcular el módulo.', 'Usar m\' = 1/m para la perpendicular sin cambiar el signo.'],
-    videos=[],
+    videos=[('gY_n-MJU_xY', 'Ecuaciones de la recta: vectorial, paramétricas, continua y general (4.º ESO)', 'Ana Romero Girón')],
     mas=r'''<p>Los mapas digitales usan coordenadas y vectores para calcular rutas. Abre un mapa de tu barrio con cuadrícula y estima distancias en línea recta con la fórmula; compáralas con la distancia por calle.</p>''',
 )

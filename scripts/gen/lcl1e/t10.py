@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Vocal + vocal entre palabras = sinalefa.', 'Aguda +1, llana 0, esdrújula −1.', 'Romance: 8 sílabas, rima asonante en los pares.'],
     errores=['Olvidar la sinalefa.', 'Contar letras en vez de sílabas.', 'Confundir metáfora y comparación.'],
-    videos=[],
+    videos=[('-zX1wElrRrQ', 'La rima asonante y consonante, verso y estrofa', 'SmartFun')],
     mas=r'''<p>Escribe una redondilla (cuatro octosílabos, rima abba) sobre tu lugar favorito de la Región y mide los versos con el simulador.</p>''',
 )

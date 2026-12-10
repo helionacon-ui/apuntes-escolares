@@ -78,6 +78,6 @@ T = dict(
     ],
     trucos=['Comprueba que la media está entre el dato menor y el mayor.', 'Para la mediana, tacha uno por cada lado hasta llegar al centro.'],
     errores=['Calcular la mediana sin ordenar los datos.', 'Dividir entre un número equivocado de datos.', 'Pensar que si salió cara tres veces, ahora «toca» cruz.'],
-    videos=[],
+    videos=[('ytExXjzYY8Q', 'Organizar datos: gráfico de barras y pictograma', 'Patico De Hule'), ('cG0NVVk-C1E', 'Cómo calcular la media, la moda y la mediana', 'Numerable')],
     mas=r'''<p>Haz una encuesta en clase y presenta los resultados en un gráfico con una hoja de cálculo. En ESO estudiarás la regla de Laplace y los diagramas de árbol.</p>''',
 )

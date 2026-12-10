@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Pelota → play. ¿Acaba en -ing? → go.', 'Ordena los adverbios del 100 % al 0 %.'],
     errores=['*I play swimming.', '*I go always…', 'Doble negación con never.'],
-    videos=[],
+    videos=[('tZdNh5p0WBw', 'Sports in English: vocabulary for beginners and children', 'Baby Nenes')],
     mas=r'''<p>Haz una encuesta en inglés en clase: How often do you play sport? Dibuja un gráfico con los resultados. En ESO hablarás de tus aficiones con más detalle.</p>''',
 )

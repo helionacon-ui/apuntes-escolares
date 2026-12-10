@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Busca la fecha y el autor antes de creer una información.', 'En publicidad, fíjate en lo que no dicen.'],
     errores=['Copiar y pegar sin entender ni citar.', 'Creer un titular sin leer la noticia.', 'Compartir datos personales.'],
-    videos=[],
+    videos=[('pEfxZpAjO7k', 'La publicidad para niños', 'Mister Peter')],
     mas=r'''<p>Haced en clase un periódico mural con noticias del barrio. En ESO estudiarás otros géneros periodísticos, como la entrevista y el artículo de opinión.</p>''',
 )

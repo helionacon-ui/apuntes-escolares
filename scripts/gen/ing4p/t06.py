@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['He likes, she likes: con -s.', 'an + vocal.'],
     errores=['Decir *She like pizza.', 'Decir *a apple.', 'Olvidar «please».'],
-    videos=[],
+    videos=[('unv3EbqRS6w', "Food and drinks: I like / I don't like", 'EngKids')],
     mas=r'''<p>Haz una encuesta en clase: «Do you like…?» y dibuja un gráfico con los resultados.</p>''',
 )

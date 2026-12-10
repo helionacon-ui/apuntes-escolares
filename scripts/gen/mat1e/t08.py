@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Complementario → 90; suplementario → 180.', 'Triángulo 180°, cuadrilátero 360°.', '(n − 2) · 180 para cualquier polígono.'],
     errores=['Confundir complementario y suplementario.', 'Dividir entre n la suma de un polígono no regular.', 'Leer el transportador por la escala equivocada.'],
-    videos=[],
+    videos=[('Khvtvlqm6vc', 'Los ángulos', 'Aprende con Tía Viviana'), ('E3i2ptq-G5w', 'Los polígonos', 'Smile and Learn - Español')],
     mas=r'''<p>Busca en tu casa o en tu calle baldosas, señales o ventanas con forma de polígono. Fotografía tres, clasifícalas y calcula la suma de sus ángulos.</p>''',
 )

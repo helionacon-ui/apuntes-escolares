@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['What’s this? — It’s a…', 'Simon says!'],
     errores=['Decir «It’s pencil» sin «a».', 'Confundir rubber (goma) y ruler (regla).', 'Decir «a apple» en vez de «an apple».'],
-    videos=[],
+    videos=[('m4ri3ciWEak', 'School objects: English song', 'Il Burbero Maestro Nicola')],
     mas='<p>Pon etiquetas en inglés a las cosas de tu mesa de estudio.</p>',
 )

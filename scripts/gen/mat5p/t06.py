@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Para el 10 %, quita una cifra (o mueve la coma un lugar a la izquierda).', 'El 5 % es la mitad del 10 %.', 'Calcula primero cuánto vale una unidad.'],
     errores=['Restar el número del porcentaje al precio (60 − 50 en vez de la mitad).', 'Usar la regla de tres en problemas que no son proporcionales.', 'Olvidar pasar las unidades en las escalas.'],
-    videos=[],
+    videos=[('qsZs4ZvUS-M', 'Problemas de proporcionalidad directa e inversa', 'Matemáticas para secu')],
     mas=r'''<p>Busca un folleto de ofertas y comprueba si «3 × 2» sale más barato que un 30 % de descuento. En ESO verás la proporcionalidad inversa y los porcentajes encadenados.</p>''',
 )

@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Can es un verbo vago: nunca cambia.', 'Haz fichas de animales con dibujo y tres frases.'],
     errores=['*She can swims.', '*I can to dance.', 'Poner plural al adjetivo.'],
-    videos=[],
+    videos=[('AFhHgz6_888', 'Wild animals song: zoo animals', 'WordSong ESL')],
     mas=r'''<p>Elige un animal del Mar Menor o de Sierra Espuña y prepara una ficha en inglés. En ESO usarás could para el pasado y must para las obligaciones.</p>''',
 )

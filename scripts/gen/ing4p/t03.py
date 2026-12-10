@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['On = encima; in = dentro.', 'Please y thank you en cada petición.'],
     errores=['Confundir ruler (regla) y rubber (goma).', 'Decir *in the table para «encima de la mesa».', 'Olvidar «please».'],
-    videos=[],
+    videos=[('m4ri3ciWEak', 'School objects: English song', 'Il Burbero Maestro Nicola')],
     mas=r'''<p>Esconde un objeto en tu cuarto y da pistas en inglés: «It’s under the bed!».</p>''',
 )

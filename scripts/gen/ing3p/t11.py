@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Left: la L que forma tu mano izquierda con el pulgar y el índice.', 'Excuse me… Thank you!'],
     errores=['Decir library para «librería».', 'Decir *next the bank (falta to).', 'Confundir left y right.'],
-    videos=[],
+    videos=[('vzHDBOxn5ts', 'Places in town: 20 places in the city', 'Smart future')],
     mas=r'''<p>Dibuja el mapa de tu barrio con los nombres en inglés y explica cómo ir de tu casa al colegio.</p>''',
 )

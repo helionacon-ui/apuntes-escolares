@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Grande arriba, pequeño abajo.', 'Comprueba siempre con una suma.'],
     errores=['Restar el pequeño del grande en cada columna sin pedir prestado.', 'Olvidar quitar la decena prestada.', 'Poner el número pequeño arriba.'],
-    videos=[],
+    videos=[('T4kxTtdUuys', 'Las restas llevando para alumnos de Primaria', 'tekman Education')],
     mas='<p>Juega a las tiendas en casa: paga y calcula cuánto dinero te queda.</p>',
 )

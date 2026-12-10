@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Pasa todo a la misma base antes de operar potencias.', 'Descompón en factores primos para simplificar raíces.', 'Para estimar un log en base 10, cuenta las cifras: log 5000 está entre 3 y 4.'],
     errores=[r'Escribir \(\sqrt{a+b}=\sqrt a+\sqrt b\).', r'Confundir \((-2)^4\) con \(-2^4\).', r'Aplicar \(\log(x+y)=\log x+\log y\).'],
-    videos=[],
+    videos=[('4RV5iXc4SaY', 'Aprender bien logaritmos desde cero', 'shurprofe')],
     mas=r'''<p>La escala de magnitud de los terremotos es logarítmica: cada punto más supone unas 32 veces más energía liberada. El terremoto de Lorca de 2011 fue de magnitud 5,1. Calcula cuántas veces más energía libera uno de magnitud 7,1.</p>''',
 )

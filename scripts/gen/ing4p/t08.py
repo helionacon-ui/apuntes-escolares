@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Can no cambia nunca: I can, she can.', 'Can + verbo sin to.'],
     errores=['Decir *He cans swim.', 'Decir *I can to swim.', 'Olvidar el artículo: *Dolphin can swim.'],
-    videos=[],
+    videos=[('AFhHgz6_888', 'Wild animals song: zoo animals', 'WordSong ESL')],
     mas=r'''<p>Haz una ficha de tu animal favorito en inglés: dónde vive, cómo es y qué puede hacer.</p>''',
 )

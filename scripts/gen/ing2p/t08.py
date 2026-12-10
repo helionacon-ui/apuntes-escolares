@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['I like / I don’t like.', 'Fruit and vegetables: healthy.'],
     errores=['Decir «I no like».', 'Confundir orange (naranja) con el color: ¡son la misma palabra!', 'Olvidar la -s: I like apple.'],
-    videos=[],
+    videos=[('unv3EbqRS6w', "Food and drinks: I like / I don't like", 'EngKids')],
     mas='<p>Haz con tu familia el menú de la cena en inglés.</p>',
 )

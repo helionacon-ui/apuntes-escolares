@@ -74,6 +74,6 @@ T = dict(
     ],
     trucos=['Resta términos consecutivos: si la diferencia es fija, es aritmética.', 'Divide términos consecutivos: si el cociente es fijo, es geométrica.', 'Comprueba la fórmula con n = 1.'],
     errores=['Usar n en vez de n − 1 en el término general.', 'Aplicar la suma aritmética a una geométrica.', 'Olvidar el signo de una diferencia negativa.'],
-    videos=[],
+    videos=[('X6VnD8VGa2A', 'Sucesiones y progresiones aritméticas (3.º ESO)', 'Omega Formación')],
     mas=r'''<p>Cuenta la leyenda que el inventor del ajedrez pidió un grano de trigo por la primera casilla, dos por la segunda, cuatro por la tercera… Calcula con la suma geométrica cuántos granos son en total en las 64 casillas y exprésalo en notación científica.</p>''',
 )

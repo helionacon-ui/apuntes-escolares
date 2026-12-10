@@ -78,6 +78,6 @@ T = dict(
     ],
     trucos=['Dibuja la escalera en el margen del examen.', 'Si el resultado no tiene sentido (un lápiz de 15 km), revisa los escalones.'],
     errores=['Multiplicar cuando hay que dividir.', 'Usar saltos de 10 en superficie.', 'Mezclar unidades distintas en la misma suma.'],
-    videos=[],
+    videos=[('D-Txj8PaB_I', 'Unidades de medida: el centímetro y el metro', 'Peques Aprenden Jugando')],
     mas=r'''<p>Mide tu habitación con pasos y luego con cinta métrica. ¿Cuánto te has equivocado? En ESO usarás el metro cúbico y verás que 1 dm³ = 1 L.</p>''',
 )

@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Pon puntos de colores en cada grupo de tres cifras para leer sin perderte.', 'En romanos, lee de izquierda a derecha y fíjate si la letra siguiente es mayor.'],
     errores=['Olvidar los ceros al escribir: «dos millones seis mil» es 2 006 000.', 'Redondear mirando una cifra equivocada.', 'Pensar que −8 es mayor que −3.'],
-    videos=[],
+    videos=[('eC6-OOfx1tQ', 'Unidades, decenas y centenas: el valor posicional', 'Smile and Learn - Español')],
     mas=r'''<p>Busca en la calle o en un museo una fecha escrita en números romanos y tradúcela. En ESO trabajarás con los números enteros, positivos y negativos, y sabrás sumarlos y restarlos.</p>''',
 )

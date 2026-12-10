@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Pelota → play. -ing → go. Lo demás → do.', 'Always…never: delante del verbo.'],
     errores=['Decir *play swimming.', 'Decir *I play always.', 'Olvidar la -s: *She play.'],
-    videos=[],
+    videos=[('tZdNh5p0WBw', 'Sports in English: vocabulary for beginners and children', 'Baby Nenes')],
     mas=r'''<p>Haz una tabla con lo que hace tu familia en su tiempo libre y con qué frecuencia.</p>''',
 )

@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Pets, farm, sea.', 'Big y small antes del animal.'],
     errores=['Confundir horse (caballo) y house (casa).', 'Decir «a dog big».', 'Decir «fishes» para varios peces: se dice fish.'],
-    videos=[],
+    videos=[('AFhHgz6_888', 'Wild animals song: zoo animals', 'WordSong ESL')],
     mas='<p>Haz un álbum de animales con dibujos y su nombre en inglés.</p>',
 )

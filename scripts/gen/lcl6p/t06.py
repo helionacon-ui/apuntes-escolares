@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Si puedes poner «el/la» delante, probablemente es un sustantivo.', 'Si puedes cambiarlo a femenino y plural, no es adverbio.'],
     errores=['Confundir determinante y pronombre.', 'Pensar que todos los adverbios acaban en -mente.', 'Olvidar la mayúscula en los sustantivos propios.'],
-    videos=[],
+    videos=[('59zlV_wZ1fM', 'Tipos de palabras o categorías gramaticales', 'José Luis Usero')],
     mas=r'''<p>Juega en familia a «Palabras encadenadas» pero diciendo la clase de cada palabra. En ESO aprenderás la función de cada palabra dentro de la oración.</p>''',
 )
