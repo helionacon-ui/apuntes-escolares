@@ -422,7 +422,65 @@
        "nombre": "Educación Física",
        "color": "#ea580c",
        "icono": "🏃",
-       "estado": "pendiente"
+       "estado": "lista",
+       "url": "primaria/2/ed-fisica/",
+       "clave": "primaria2-ed-fisica",
+       "temas": 12,
+       "recursos": [
+        "reels",
+        "simuladores",
+        "ejemplos",
+        "test",
+        "pau",
+        "chuleta",
+        "pdf"
+       ],
+       "saberes": {
+        "A1": [
+         2,
+         10,
+         11
+        ],
+        "A2": [
+         1,
+         5
+        ],
+        "B1": [
+         10,
+         12
+        ],
+        "B2": [
+         12
+        ],
+        "C1": [
+         1,
+         2,
+         3,
+         4,
+         5
+        ],
+        "C2": [
+         4,
+         6,
+         7
+        ],
+        "D1": [
+         7,
+         9,
+         12
+        ],
+        "E1": [
+         6,
+         8
+        ],
+        "E2": [
+         8,
+         9
+        ],
+        "F1": [
+         11
+        ]
+       }
       }
      ]
     },
