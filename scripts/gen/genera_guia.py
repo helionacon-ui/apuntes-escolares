@@ -14,7 +14,7 @@ RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..'))
 sys.path.insert(0, AQUI)
 import ej  # noqa: E402
 
-V = '20261210d'  # versión de los recursos comunes (cambia para saltar la caché)
+V = '20261210e'  # versión de los recursos comunes (cambia para saltar la caché)
 
 
 def esc(s):

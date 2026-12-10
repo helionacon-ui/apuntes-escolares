@@ -1,9 +1,9 @@
 // Service worker de Apuntes Escolares: guarda el portal, el código común y las páginas visitadas para usarlas sin conexión.
 // Páginas: primero la red (siempre la última versión); sin conexión, la copia guardada.
-const CACHE = 'ae-20261210d';
+const CACHE = 'ae-20261210e';
 const CORE = ['./', './index.html', './aviso.html', './estilos.html', './curriculo.json', './busqueda.json', './manifest.webmanifest',
-  './comun/guia.css?v=20261210d', './comun/piel.css?v=20261210d', './comun/piel-temas.css?v=20261210d', './comun/asig-nav.js?v=20261210d',
-  './comun/piel.js?v=20261210d', './comun/guia.js?v=20261210d', './comun/sugerencias.js?v=20261210d', './comun/reels.js?v=20261210d', './comun/sims.js?v=20261210d',
+  './comun/guia.css?v=20261210e', './comun/piel.css?v=20261210e', './comun/piel-temas.css?v=20261210e', './comun/asig-nav.js?v=20261210e',
+  './comun/piel.js?v=20261210e', './comun/guia.js?v=20261210e', './comun/sugerencias.js?v=20261210e', './comun/reels.js?v=20261210e', './comun/sims.js?v=20261210e', './comun/ejercicios.js?v=20261210e', './comun/ejercicios.css?v=20261210e',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(CORE.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));
