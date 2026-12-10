@@ -80,6 +80,6 @@ T = dict(
     ],
     trucos=['Sentido → nervio → cerebro → nervio → músculo.', 'Haz una foto mental de tu plato: ¿hay color verde?'],
     errores=['Pensar que el corazón «piensa».', 'Saltarse el desayuno.', 'Burlarse de los cambios del cuerpo de otros.'],
-    videos=[],
+    videos=[('FGfIZXUBy7Q', 'Sistema reproductor femenino y masculino', 'Smile and Learn - Español')],
     mas=r'''<p>Apunta durante una semana lo que comes y compáralo con el plato saludable. En ESO estudiarás la nutrición, las enfermedades y la salud con más detalle.</p>''',
 )

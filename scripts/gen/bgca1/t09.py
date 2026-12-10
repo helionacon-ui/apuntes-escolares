@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Agua disponible ↔ tipo de excreción.', 'Circulación: abierta/cerrada y simple/doble.', 'Tejidos: «Epi-Con-Mus-Ner».'],
     errores=['Decir que los peces tienen circulación doble.', 'Confundir tráqueas de insectos con tráquea humana.', 'Olvidar que la sangre es un tejido.'],
-    videos=[],
+    videos=[('-FHyl9pWFYQ', 'Cómo funcionan los tejidos animales', 'Academia La Profe Mónica')],
     mas=r'''<p>Observa al microscopio (o en imágenes) un corte de intestino y señala epitelio, conjuntivo y músculo liso.</p>''',
 )

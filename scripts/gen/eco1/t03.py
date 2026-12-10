@@ -80,6 +80,6 @@ T = dict(
     ],
     trucos=['En el umbral, divide el coste fijo entre lo que deja cada unidad (p − CVu).', 'Si CMg < CMe, la media baja; si CMg > CMe, sube.', 'Productividad: siempre «producción entre factor».'],
     errores=['Usar el coste variable total en lugar del unitario en el umbral.', 'Confundir producción con productividad.', 'Pensar que los costes fijos desaparecen si no se produce.'],
-    videos=[],
+    videos=[('ebGR8HaYowo', 'Coste medio, marginal, fijo y variable paso a paso', 'SubeLaMedia')],
     mas=r'''<p>Imagina un pequeño negocio para el verano (un puesto de limonada, clases particulares, reparación de bicis). Haz una lista de costes fijos y variables, fija un precio y calcula tu umbral de rentabilidad. ¿Es realista llegar a él?</p>''',
 )

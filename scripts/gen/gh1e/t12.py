@@ -76,6 +76,6 @@ T = dict(
     ],
     trucos=['Dórico: duro y simple; jónico: espirales; corintio: hojas.', 'Grecia: belleza ideal; Roma: retrato y obras públicas.', 'Arco = Roma.'],
     errores=['Pensar que las estatuas griegas eran blancas.', 'Confundir teatro y anfiteatro.', 'Atribuir a Grecia los acueductos.'],
-    videos=[],
+    videos=[('D1XpBMadSRY', 'Arte clásico: resumen fundamental', 'La cuna de Halicarnaso')],
     mas=r'''<p>Fotografía (o busca) tres edificios de tu localidad con columnas, arcos o frontones de inspiración clásica y clasifica sus elementos.</p>''',
 )

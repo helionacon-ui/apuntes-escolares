@@ -138,3 +138,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: vídeos en Plástica (claroscuro, diseño gráfico), Artística Primaria (títeres, taumatropo), DT I, Tecnología I-II, Literatura Universal y Latín: quedan 236 temas sin vídeo.
 - 2026-12-10: vídeos en Matemáticas (movimientos, reales, funciones, estadística, cálculo mental), Literatura (Ilustración, Romanticismo), Inglés Primaria (colours, toys) y Medio (paso del tiempo): quedan 216.
 - 2026-12-10: vídeos en BGCA, Filosofía 1.º, HMC, GH 2.º-3.º y Tecnología II: quedan 209.
+- 2026-12-10: vídeos en Medio 5.º-6.º (reproducción), GH 1.º (arte clásico), BGCA (tejidos), Economía (costes) y Tecnología ESO (impresión 3D): quedan 200.

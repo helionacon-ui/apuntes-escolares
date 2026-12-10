@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Material = función + precio + reciclaje.', 'Aditiva añade, sustractiva quita.', 'Relleno 20 % casi siempre basta.'],
     errores=['Confundir duro con tenaz.', 'Imprimir al 100 % de relleno sin necesidad.', 'Trabajar sin gafas.'],
-    videos=[],
+    videos=[('sE8tKwdxWiE', '¿Qué es una impresora 3D y cómo funciona?', 'RogerMind')],
     mas=r'''<p>Diseña y, si tu centro tiene impresora, imprime un llavero con la silueta del faro de Cabo de Palos o de la catedral de Murcia.</p>''',
 )
