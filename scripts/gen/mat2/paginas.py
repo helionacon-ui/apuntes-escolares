@@ -44,4 +44,4 @@ CHULETA = [
 
 PAGINAS = paginas(dict(cur=curriculo, pau=pau, chuleta=CHULETA,
                        para='Para preparar Matemáticas II desde cero hasta el nivel de la PAU de la Región de Murcia.',
-                       pills=['▶ 12 reels', '🎛 12 simuladores', '✎ 36 ejemplos + PAU 2025', '✔ Test en cada tema']))
+                       pills=['▶ 12 reels', '🎛 12 simuladores', '✎ 36 ejemplos + PAU 2026 y 2025', '✔ Test en cada tema']))

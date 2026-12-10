@@ -1,11 +1,12 @@
 """PAU de Matemáticas II de la Región de Murcia (2025). Enunciados redactados con palabras propias
 conservando los datos; soluciones propias. Todos los resultados se comprueban en scripts/verifica_mat2.py."""
 
-TITULO = 'PAU de Murcia 2025 resueltas'
-INTRO = 'Cuatro cuestiones (una por bloque: álgebra, análisis, geometría y probabilidad) de 2,5 puntos cada una. En cada cuestión eliges la opción A o la B. Tiempo: 90 minutos.'
+TITULO = 'PAU de Murcia 2026 y 2025 resueltas'
+INTRO = 'Desde 2026 el examen tiene cinco problemas de 2 puntos: los tres primeros son obligatorios y en el 4 y el 5 eliges una de dos opciones. En 2025 eran cuatro cuestiones (una por bloque: álgebra, análisis, geometría y probabilidad) de 2,5 puntos cada una. En cada cuestión eliges la opción A o la B. Tiempo: 90 minutos.'
 VERIFICADO = ' y cada resultado está comprobado con Python (SymPy)'
 
 FUENTES = [
+    ('PAU 2026 de Murcia, enunciados y soluciones (PDF, Marea Verde)', 'https://www.apuntesmareaverde.org.es/grupos/mat/Selectividad/2026/M%20143%202026%20Mat%20II%20Sel%20Murcia.pdf'),
     ('PAU 2025 ordinaria (PDF)', 'https://www.ebaumatematicas.com/wp-content/uploads/2025/06/2oBachCC_EBAU_Murcia_2025-Ordinaria_Resuelto_Oficial.pdf'),
     ('PAU 2025 extraordinaria (PDF)', 'https://www.ebaumatematicas.com/wp-content/uploads/2025/07/2oBachCC_EBAU_Murcia_2025-Extraordinaria.pdf'),
     ('Exámenes anteriores de Matemáticas II (Universidad de Murcia)', 'https://um.es/web/vic-estudios/contenido/acceso/pau/ebau-materias-coordinadores/matematicas-ii/examenes-anteriores'),
@@ -115,4 +116,38 @@ EXT = dict(id='ext25', nombre='Julio 2025 (extraordinaria)', nota='Del apartado 
 <p class="sol-ok">b) ≈ 0,93 · c) ≈ 0,066 · d) ≈ 0,028. (Exactos por ordenador: 0,9287, 0,0713 y 0,0277.)</p>'''),
 ])
 
-EXAMENES = [ORD, EXT]
+ORD26 = dict(id='ord26', nombre='Junio 2026 (ordinaria)', q=[
+    dict(id='1', t='Inversión de dos socios', temas='3', enun=r'''<p>Darío y Cayetana invierten \(x\) (publicidad), \(y\) (materiales) y \(z\) (logística), en miles de euros, con un parámetro \(k&gt;0\). En total invierten 12 mil euros. Darío propone que publicidad más el doble de materiales sea igual a logística más \(k\). Cayetana quiere que el doble de publicidad menos materiales más logística sea 4 mil euros.</p>
+<p>a) Plantea el sistema. [0,75] b) Discútelo y, si tiene solución única, hállala en función de \(k\). [1,25]</p>''',
+         sol=r'''<p>a) \(\begin{cases}x+y+z=12\\ x+2y-z=k\\ 2x-y+z=4\end{cases}\)</p>
+<p>b) \(|A|=\begin{vmatrix}1&1&1\\1&2&-1\\2&-1&1\end{vmatrix}=-7\neq0\): rango 3 para cualquier \(k\), <b>sistema compatible determinado</b>.</p>
+<p class="sol-ok">\(x=\frac{2k}{7},\ y=4+\frac{k}{7},\ z=8-\frac{3k}{7}\) (miles de euros).</p>'''),
+    dict(id='2', t='Rectángulo inscrito de área máxima', temas='8', enun=r'''<p>El punto \(P=(a,b)\) está en el primer cuadrante, sobre la circunferencia de centro el origen y radio 10. Sea \(x\) el ángulo (en radianes) entre \(OP\) y el eje horizontal.</p>
+<p>a) Comprueba que el área del rectángulo de vértices \(O\), \((a,0)\), \((0,b)\) y \(P\) es \(f(x)=100\,\text{sen}\,x\cos x\). [0,75] b) Halla el ángulo de área máxima. [1,25]</p>''',
+         sol=r'''<p>a) \(a=10\cos x\), \(b=10\,\text{sen}\,x\): área \(=ab=100\,\text{sen}\,x\cos x\), con \(0&lt;x&lt;\frac{\pi}{2}\).</p>
+<p>b) \(f(x)=50\,\text{sen}\,2x\), \(f'(x)=100\cos 2x=0\Rightarrow x=\frac{\pi}{4}\). \(f''(\frac{\pi}{4})=-200&lt;0\): máximo.</p>
+<p class="sol-ok">\(x=\frac{\pi}{4}\) (un cuadrado de lado \(5\sqrt2\)), con área 50.</p>'''),
+    dict(id='3', t='Recta y plano', temas='5, 6', enun=r'''<p>Sean el plano \(\pi:\ 2x-y+3z-5=0\) y la recta \(r\) que pasa por \((1,-1,2)\) con vector director \((2,1,-1)\).</p>
+<p>a) Estudia la posición relativa de \(r\) y \(\pi\). [0,75] b) Si se cortan, halla el punto y el ángulo; si son paralelos, la distancia. [1,25]</p>''',
+         sol=r'''<p>a) \(\vec n\cdot\vec v=(2,-1,3)\cdot(2,1,-1)=4-1-3=0\): la recta es paralela al plano o está contenida. El punto \((1,-1,2)\) da \(2+1+6-5=4\neq0\): no está en el plano. <b>Paralelos.</b></p>
+<p class="sol-ok">b) \(d(r,\pi)=\frac{|4|}{\sqrt{4+1+9}}=\frac{4}{\sqrt{14}}\approx1{,}07\).</p>'''),
+    dict(id='4.1', t='Teorema de Rolle', temas='8', enun=r'''<p>Justifica que la derivada de \(f(x)=e^x(x-1)+1-x\) se anula en algún punto de \((0,1)\). [2]</p>''',
+         sol=r'''<p>\(f\) es continua y derivable en todo \(\mathbb R\). \(f(0)=-1+1=0\) y \(f(1)=0+1-1=0\).</p>
+<p class="sol-ok">Por el teorema de Rolle existe \(c\in(0,1)\) con \(f'(c)=0\).</p>'''),
+    dict(id='4.2', t='Integral por cambio de variable', temas='9', enun=r'''<p>a) Calcula \(\int\frac{dx}{x\ln x}\). [1,5] b) Halla la primitiva de \(f(x)=\frac{1}{x\ln^2x}\) que pasa por \((e,1)\). [0,5]</p>''',
+         sol=r'''<p>a) Con \(t=\ln x\), \(dt=\frac{dx}{x}\): \(\int\frac{dt}{t}=\ln|\ln x|+C\).</p>
+<p>b) \(\int t^{-2}dt=-\frac1t\): \(F(x)=-\frac{1}{\ln x}+C\); \(F(e)=-1+C=1\Rightarrow C=2\).</p>
+<p class="sol-ok">a) \(\ln|\ln x|+C\) · b) \(F(x)=2-\frac{1}{\ln x}\)</p>'''),
+    dict(id='5.1', t='Tres máquinas y piezas defectuosas', temas='11', enun=r'''<p>La máquina A fabrica el 50 % de las piezas (3 % defectuosas), la B el 30 % (4 %) y la C el 20 % (5 %). Se elige una pieza al azar.</p>
+<p>a) Probabilidad de que sea defectuosa. [0,75] b) Si es defectuosa, probabilidad de que venga de B. [0,75] c) Probabilidad de que no sea defectuosa si viene de C. [0,5]</p>''',
+         sol=r'''<p>a) Probabilidad total: \(0{,}5\cdot0{,}03+0{,}3\cdot0{,}04+0{,}2\cdot0{,}05=0{,}037\).</p>
+<p>b) Bayes: \(\frac{0{,}012}{0{,}037}\approx0{,}324\). c) \(1-0{,}05=0{,}95\).</p>
+<p class="sol-ok">a) 0,037 · b) ≈ 0,324 · c) 0,95</p>'''),
+    dict(id='5.2', t='Bombillas defectuosas', temas='12', enun=r'''<p>El 5 % de las bombillas de una fábrica son defectuosas.</p>
+<p>a) Probabilidad de que, de 9 bombillas, exactamente 3 sean defectuosas. [0,75] b) Probabilidad de que, de 200, al menos 10 sean defectuosas. [1,25]</p>''',
+         sol=r'''<p>a) \(X\sim B(9;\,0{,}05)\): \(P(X=3)=\binom93 0{,}05^3\,0{,}95^6\approx0{,}0077\).</p>
+<p>b) \(X\sim B(200;\,0{,}05)\), \(\mu=10\), \(\sigma=\sqrt{9{,}5}\approx3{,}08\). Aproximamos por la normal con corrección de continuidad: \(P(X\ge10)\approx P(Z\ge\frac{9{,}5-10}{3{,}08})=P(Z\ge-0{,}16)\approx0{,}564\).</p>
+<p class="sol-ok">a) ≈ 0,0077 · b) ≈ 0,564</p>'''),
+])
+
+EXAMENES = [ORD26, ORD, EXT]
