@@ -447,4 +447,113 @@ figure.fig.dibujo svg{max-height:360px}
   :root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) h2::before,:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) h2::before{display:none}
   :root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .min1,:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) .min1{transform:none;box-shadow:none;background:#fff;color:#000;border:1px solid #999}
 }
+
+/* =================== 2.ª versión: más viva (cabecera ilustrada, colores por sección, mascota, animaciones) =================== */
+:root[data-nivel]:not([data-piel]){--mc2:color-mix(in srgb,var(--mc) 55%,#ff3d8b);--mcd:color-mix(in srgb,var(--mc) 82%,#000)}
+@supports (color:oklch(from red l c h)){
+  :root[data-nivel]:not([data-piel]){--mc2:oklch(from var(--mc) calc(l + .04) c calc(h + 48))}
+  :root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]){--mc2:oklch(from var(--mc) calc(l + .08) calc(c + .03) calc(h + 70))}
+}
+/* color propio de cada sección */
+:root[data-nivel]:not([data-piel]) h2#cero{--hc:var(--c6)} :root[data-nivel]:not([data-piel]) h2#img{--hc:var(--c3)} :root[data-nivel]:not([data-piel]) h2#reel{--hc:var(--c5)} :root[data-nivel]:not([data-piel]) h2#sim{--hc:var(--c2)}
+:root[data-nivel]:not([data-piel]) h2#ej{--hc:var(--c4)} :root[data-nivel]:not([data-piel]) h2#test{--hc:var(--c7)} :root[data-nivel]:not([data-piel]) h2#trucos{--hc:var(--c1)} :root[data-nivel]:not([data-piel]) h2#videos{--hc:var(--c5)}
+:root[data-nivel]:not([data-piel]) h2#mas{--hc:var(--c3)} :root[data-nivel]:not([data-piel]) h2#progreso{--hc:var(--c6)}
+
+/* ---- cabecera del tema y de la guía: banda de color con dibujo ---- */
+:root[data-nivel]:not([data-piel]) main>.sh{position:relative;overflow:hidden;isolation:isolate;padding:28px 30px;margin:6px 0 26px;border-radius:30px;color:#fff;
+  background:radial-gradient(circle at 92% 12%,rgba(255,255,255,.22) 0 70px,transparent 71px),
+    radial-gradient(circle at 74% 118%,rgba(255,255,255,.16) 0 110px,transparent 111px),
+    radial-gradient(circle at 4% 100%,rgba(255,255,255,.12) 0 60px,transparent 61px),
+    linear-gradient(125deg,var(--mcd),var(--mc) 45%,var(--mc2));
+  box-shadow:0 18px 40px -14px color-mix(in srgb,var(--mc) 65%,transparent)}
+:root[data-nivel]:not([data-piel]) main>.sh::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;
+  background-image:radial-gradient(circle,rgba(255,255,255,.55) 2px,transparent 3px),radial-gradient(circle,rgba(255,255,255,.35) 1.5px,transparent 2.5px);
+  background-size:46px 46px,74px 74px;background-position:0 0,23px 31px;
+  -webkit-mask-image:linear-gradient(100deg,transparent 30%,#000 75%);mask-image:linear-gradient(100deg,transparent 30%,#000 75%)}
+:root[data-nivel]:not([data-piel]) main>.sh .kick,:root[data-nivel]:not([data-piel]) main>.sh h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.18)}
+:root[data-nivel]:not([data-piel]) main>.sh .kick{opacity:.92}
+:root[data-nivel]:not([data-piel]) main>.sh .badge{background:#fff;color:var(--mcd);box-shadow:0 8px 0 rgba(0,0,0,.15),0 12px 28px rgba(0,0,0,.18)}
+:root[data-nivel]:not([data-piel]) main>.sh .pill{border:0;background:rgba(255,255,255,.94);color:#16202a;box-shadow:0 3px 0 rgba(0,0,0,.12)}
+:root[data-nivel]:not([data-piel]) main>.sh a.pill:hover{background:#fff;transform:translateY(-1px)}
+:root[data-nivel]:not([data-piel]) main>.sh>.ae-art{background:#fff!important;opacity:.6!important;flex-basis:150px!important;width:150px;height:150px}
+:root[data-nivel="bach"]:not([data-piel]) main>.sh{border-radius:16px;padding:24px 26px;
+  background:radial-gradient(circle at 92% 10%,rgba(255,255,255,.14) 0 60px,transparent 61px),linear-gradient(120deg,var(--mcd),var(--mc));
+  box-shadow:0 12px 30px -16px color-mix(in srgb,var(--mc) 70%,transparent)}
+:root[data-nivel="bach"]:not([data-piel]) main>.sh::before{opacity:.25}
+:root[data-nivel="bach"]:not([data-piel]) main>.sh .badge{border:0;background:rgba(255,255,255,.95);color:var(--mcd);width:56px;height:56px}
+:root[data-nivel="bach"]:not([data-piel]) main>.sh .pill{border-radius:6px;box-shadow:none}
+:root[data-nivel="p12"]:not([data-piel]) main>.sh{border-radius:38px;padding:30px 32px}
+:root[data-nivel="p12"]:not([data-piel]) main>.sh .badge,:root:is([data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) main>.sh .badge{box-shadow:0 7px 0 rgba(0,0,0,.18)}
+
+/* ---- Primaria: confeti de fondo, títulos de sección de colores, mascota ---- */
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) body{background-image:radial-gradient(circle,color-mix(in srgb,var(--c4) 22%,transparent) 2.5px,transparent 3.5px),
+  radial-gradient(circle,color-mix(in srgb,var(--c2) 22%,transparent) 2.5px,transparent 3.5px),
+  radial-gradient(circle,color-mix(in srgb,var(--c5) 26%,transparent) 2px,transparent 3px);
+  background-size:120px 120px,170px 170px,95px 95px;background-position:0 0,60px 80px,30px 50px;background-attachment:fixed}
+:root[data-nivel="p12"]:not([data-piel]) h2{background:var(--hc,var(--tc));box-shadow:0 6px 0 color-mix(in srgb,var(--hc,var(--tc)) 60%,#000)}
+:root:is([data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) h2{border-bottom-color:color-mix(in srgb,var(--hc,var(--tc)) 40%,transparent)}
+:root:is([data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) h2::before{background:var(--hc,var(--tc));box-shadow:0 4px 0 color-mix(in srgb,var(--hc,var(--tc)) 55%,#000);transform:rotate(-6deg)}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) p.obj{position:relative;padding-left:128px;min-height:130px;
+  background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20112%22%3E%3Cpath%20d%3D%22M22%2034%20L20%206%20L42%2022Z%20M78%2034%20L80%206%20L58%2022Z%22%20fill%3D%22%238a5a33%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2264%22%20rx%3D%2240%22%20ry%3D%2244%22%20fill%3D%22%23a0683c%22%2F%3E%3Cpath%20d%3D%22M12%2062%20Q2%2088%2026%20100%20Q20%2080%2022%2062Z%20M88%2062%20Q98%2088%2074%20100%20Q80%2080%2078%2062Z%22%20fill%3D%22%237a4b28%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2276%22%20rx%3D%2225%22%20ry%3D%2228%22%20fill%3D%22%23f6dcb3%22%2F%3E%3Cpath%20d%3D%22M38%2070%20q4%204%208%200%20M54%2070%20q4%204%208%200%20M42%2082%20q4%204%208%200%20M50%2082%20q4%204%208%200%20M46%2094%20q4%204%208%200%22%20stroke%3D%22%23d9b27c%22%20stroke-width%3D%222.4%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2233%22%20cy%3D%2244%22%20r%3D%2216%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2267%22%20cy%3D%2244%22%20r%3D%2216%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2246%22%20r%3D%228%22%20fill%3D%22%231d1d2b%22%2F%3E%3Ccircle%20cx%3D%2265%22%20cy%3D%2246%22%20r%3D%228%22%20fill%3D%22%231d1d2b%22%2F%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2243%22%20r%3D%222.8%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%2243%22%20r%3D%222.8%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M44%2056%20L56%2056%20L50%2066Z%22%20fill%3D%22%23f59e0b%22%2F%3E%3Cpath%20d%3D%22M38%20106%20l-5%205%20M44%20107%20v5%20M62%20106%20l5%205%20M56%20107%20v5%22%20stroke%3D%22%23f59e0b%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M24%2022%20L50%2010%20L76%2022%20L50%2032Z%22%20fill%3D%22%2326324a%22%2F%3E%3Cpath%20d%3D%22M50%2032%20L50%2022%22%20stroke%3D%22%2326324a%22%2F%3E%3Cpath%20d%3D%22M74%2022%20v14%22%20stroke%3D%22%23f5b800%22%20stroke-width%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2274%22%20cy%3D%2238%22%20r%3D%223.4%22%20fill%3D%22%23f5b800%22%2F%3E%3C%2Fsvg%3E") 20px 50%/92px auto no-repeat,color-mix(in srgb,var(--tc) 7%,var(--surface))}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) p.obj::after{content:"";position:absolute;left:104px;top:50%;width:16px;height:16px;transform:translate(0,-50%) rotate(45deg);
+  background:color-mix(in srgb,var(--tc) 18%,var(--surface));border-radius:3px}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .zero{position:relative}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .box:not(.key):not(.trap){background:color-mix(in srgb,var(--c1) 6%,var(--surface))}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .box.key{background:color-mix(in srgb,var(--c6) 8%,var(--surface))}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .box.trap{background:color-mix(in srgb,var(--warn) 8%,var(--surface))}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .sim{background:linear-gradient(180deg,color-mix(in srgb,var(--c2) 9%,var(--surface)),var(--surface) 140px)}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .sim::before{content:"🎮 ¡A jugar!";display:inline-block;margin:-2px 0 8px;padding:5px 12px;border-radius:999px;font:800 14px/1.3 var(--body);
+  background:var(--c2);color:#fff}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .qz{background:linear-gradient(180deg,color-mix(in srgb,var(--c7) 8%,var(--surface)),var(--surface) 90px)}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .qz-o.ok{box-shadow:0 4px 0 color-mix(in srgb,var(--ok) 60%,#000)}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .prob .enun{background:color-mix(in srgb,var(--c4) 7%,var(--surface))}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) figure.fig.dibujo{border-style:dashed}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .card{background:linear-gradient(180deg,color-mix(in srgb,var(--tc) 7%,var(--surface)),var(--surface) 70px)}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .hecho-b{background:linear-gradient(120deg,color-mix(in srgb,var(--ok) 12%,var(--surface)),color-mix(in srgb,#ffd84d 18%,var(--surface)))}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .barra-p{height:18px}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .barra-p i{background:linear-gradient(90deg,var(--c6),#ffd84d,var(--c4))}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .toc a.cur{box-shadow:0 4px 0 color-mix(in srgb,var(--tc) 55%,#000)}
+:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .mas{background:linear-gradient(135deg,color-mix(in srgb,var(--c3) 14%,var(--surface)),color-mix(in srgb,var(--c5) 10%,var(--surface)))}
+@media (max-width:600px){:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) p.obj{padding-left:22px;padding-top:86px;background-position:18px 14px;background-size:64px auto}
+  :root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) p.obj::after{display:none}}
+
+/* ---- ESO: más brillo ---- */
+:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) body{background-image:radial-gradient(1200px 600px at 100% -10%,color-mix(in srgb,var(--mc2) 14%,transparent),transparent 60%),
+  radial-gradient(900px 500px at -10% 30%,color-mix(in srgb,var(--mc) 12%,transparent),transparent 60%);background-attachment:fixed}
+:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) main>.sh{background-size:auto,auto,auto,200% 200%}
+:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) h2::before{background:linear-gradient(90deg,var(--hc,var(--tc)),var(--mc2));width:80px}
+:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) h2{--hc2:var(--hc,var(--tc))}
+:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) .box{background:color-mix(in srgb,var(--surface) 85%,transparent);backdrop-filter:blur(6px)}
+:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) .sim{border:2px solid transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,linear-gradient(120deg,var(--c2),var(--mc2)) border-box}
+:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) .qz{border-left:5px solid var(--mc2)}
+:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) .barra-p i{background:linear-gradient(90deg,var(--mc),var(--mc2))}
+:root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) .mas{background:linear-gradient(135deg,color-mix(in srgb,var(--mc) 14%,var(--surface)),color-mix(in srgb,var(--mc2) 14%,var(--surface)))}
+
+/* ---- Bachillerato: sobrio pero con color ---- */
+:root[data-nivel="bach"]:not([data-piel]) h2{display:flex;align-items:center;gap:.5em}
+:root[data-nivel="bach"]:not([data-piel]) h2::before{content:"";flex:none;width:.55em;height:.55em;border-radius:3px;background:var(--hc,var(--tc));transform:rotate(45deg)}
+:root[data-nivel="bach"]:not([data-piel]) .card{border-top:3px solid var(--tc)}
+:root[data-nivel="bach"]:not([data-piel]) .barra-p i{background:linear-gradient(90deg,var(--mc),var(--mc2))}
+
+/* ---- animaciones suaves ---- */
+@keyframes ae-sube{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
+@keyframes ae-flota{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -9px;rotate:3deg}}
+@keyframes ae-baila{0%,100%{rotate:0deg}25%{rotate:-8deg}75%{rotate:8deg}}
+@keyframes ae-brillo{0%{background-position:0 0,0 0,0 0,0% 50%}100%{background-position:0 0,0 0,0 0,100% 50%}}
+@keyframes ae-pop{0%{scale:1}40%{scale:1.05}100%{scale:1}}
+@media (prefers-reduced-motion:no-preference){
+  :root[data-nivel]:not([data-piel]) main>.sh{animation:ae-sube .55s ease-out both}
+  :root[data-nivel]:not([data-piel]) main>.sh>.ae-art{animation:ae-flota 6s ease-in-out infinite}
+  :root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) main>.sh .badge:hover,:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .card:hover .cn{animation:ae-baila .5s ease-in-out}
+  :root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel]) main>.sh{animation:ae-sube .55s ease-out both,ae-brillo 9s ease-in-out infinite alternate}
+  :root[data-nivel]:not([data-piel]) .qz-o.ok{animation:ae-pop .35s ease-out}
+  :root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) h2::before{transition:rotate .2s}
+  :root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) h2:hover::before{rotate:12deg}
+  @supports (animation-timeline:view()){
+    :root[data-nivel]:not([data-piel]) main figure.fig,:root[data-nivel]:not([data-piel]) main .prob,:root[data-nivel]:not([data-piel]) main .qz,:root[data-nivel]:not([data-piel]) main .box,:root[data-nivel]:not([data-piel]) main .card,:root[data-nivel]:not([data-piel]) main .sim,:root[data-nivel]:not([data-piel]) main .vcard,:root[data-nivel]:not([data-piel]) main .min1,:root[data-nivel]:not([data-piel]) main p.obj{
+      animation:ae-sube linear both;animation-timeline:view();animation-range:entry 0% entry 30%}
+  }
+}
+@media print{:root[data-nivel]:not([data-piel]) main>.sh{background:none;color:#000;box-shadow:none;padding:0}:root[data-nivel]:not([data-piel]) main>.sh .kick,:root[data-nivel]:not([data-piel]) main>.sh h1{color:#000;text-shadow:none}
+  :root[data-nivel]:not([data-piel]) main>.sh::before,:root[data-nivel]:not([data-piel]) main>.sh>.ae-art{display:none}:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) p.obj{padding-left:16px;background:none}:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) p.obj::after,:root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel]) .sim::before{display:none}}
 /* ==== fin estilo según la edad ==== */

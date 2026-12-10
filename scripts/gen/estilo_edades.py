@@ -21,6 +21,7 @@ TOK = {
     'PRI': ':root:is([data-nivel="p12"],[data-nivel="p34"],[data-nivel="p56"]):not([data-piel])',
     'ESO': ':root:is([data-nivel="e12"],[data-nivel="e34"]):not([data-piel])',
     'BA': ':root[data-nivel="bach"]:not([data-piel])',
+    'ALL': ':root[data-nivel]:not([data-piel])',
 }
 
 FUENTE = r'''
@@ -183,11 +184,137 @@ FUENTE = r'''
   @PRI h2::before,@ESO h2::before{display:none}
   @PRI .min1,@ESO .min1{transform:none;box-shadow:none;background:#fff;color:#000;border:1px solid #999}
 }
+
+/* =================== 2.ª versión: más viva (cabecera ilustrada, colores por sección, mascota, animaciones) =================== */
+@ALL{--mc2:color-mix(in srgb,var(--mc) 55%,#ff3d8b);--mcd:color-mix(in srgb,var(--mc) 82%,#000)}
+@supports (color:oklch(from red l c h)){
+  @ALL{--mc2:oklch(from var(--mc) calc(l + .04) c calc(h + 48))}
+  @PRI{--mc2:oklch(from var(--mc) calc(l + .08) calc(c + .03) calc(h + 70))}
+}
+/* color propio de cada sección */
+@ALL h2#cero{--hc:var(--c6)} @ALL h2#img{--hc:var(--c3)} @ALL h2#reel{--hc:var(--c5)} @ALL h2#sim{--hc:var(--c2)}
+@ALL h2#ej{--hc:var(--c4)} @ALL h2#test{--hc:var(--c7)} @ALL h2#trucos{--hc:var(--c1)} @ALL h2#videos{--hc:var(--c5)}
+@ALL h2#mas{--hc:var(--c3)} @ALL h2#progreso{--hc:var(--c6)}
+
+/* ---- cabecera del tema y de la guía: banda de color con dibujo ---- */
+@ALL main>.sh{position:relative;overflow:hidden;isolation:isolate;padding:28px 30px;margin:6px 0 26px;border-radius:30px;color:#fff;
+  background:radial-gradient(circle at 92% 12%,rgba(255,255,255,.22) 0 70px,transparent 71px),
+    radial-gradient(circle at 74% 118%,rgba(255,255,255,.16) 0 110px,transparent 111px),
+    radial-gradient(circle at 4% 100%,rgba(255,255,255,.12) 0 60px,transparent 61px),
+    linear-gradient(125deg,var(--mcd),var(--mc) 45%,var(--mc2));
+  box-shadow:0 18px 40px -14px color-mix(in srgb,var(--mc) 65%,transparent)}
+@ALL main>.sh::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;
+  background-image:radial-gradient(circle,rgba(255,255,255,.55) 2px,transparent 3px),radial-gradient(circle,rgba(255,255,255,.35) 1.5px,transparent 2.5px);
+  background-size:46px 46px,74px 74px;background-position:0 0,23px 31px;
+  -webkit-mask-image:linear-gradient(100deg,transparent 30%,#000 75%);mask-image:linear-gradient(100deg,transparent 30%,#000 75%)}
+@ALL main>.sh .kick,@ALL main>.sh h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.18)}
+@ALL main>.sh .kick{opacity:.92}
+@ALL main>.sh .badge{background:#fff;color:var(--mcd);box-shadow:0 8px 0 rgba(0,0,0,.15),0 12px 28px rgba(0,0,0,.18)}
+@ALL main>.sh .pill{border:0;background:rgba(255,255,255,.94);color:#16202a;box-shadow:0 3px 0 rgba(0,0,0,.12)}
+@ALL main>.sh a.pill:hover{background:#fff;transform:translateY(-1px)}
+@ALL main>.sh>.ae-art{background:#fff!important;opacity:.6!important;flex-basis:150px!important;width:150px;height:150px}
+@BA main>.sh{border-radius:16px;padding:24px 26px;
+  background:radial-gradient(circle at 92% 10%,rgba(255,255,255,.14) 0 60px,transparent 61px),linear-gradient(120deg,var(--mcd),var(--mc));
+  box-shadow:0 12px 30px -16px color-mix(in srgb,var(--mc) 70%,transparent)}
+@BA main>.sh::before{opacity:.25}
+@BA main>.sh .badge{border:0;background:rgba(255,255,255,.95);color:var(--mcd);width:56px;height:56px}
+@BA main>.sh .pill{border-radius:6px;box-shadow:none}
+@P12 main>.sh{border-radius:38px;padding:30px 32px}
+@P12 main>.sh .badge,@PM main>.sh .badge{box-shadow:0 7px 0 rgba(0,0,0,.18)}
+
+/* ---- Primaria: confeti de fondo, títulos de sección de colores, mascota ---- */
+@PRI body{background-image:radial-gradient(circle,color-mix(in srgb,var(--c4) 22%,transparent) 2.5px,transparent 3.5px),
+  radial-gradient(circle,color-mix(in srgb,var(--c2) 22%,transparent) 2.5px,transparent 3.5px),
+  radial-gradient(circle,color-mix(in srgb,var(--c5) 26%,transparent) 2px,transparent 3px);
+  background-size:120px 120px,170px 170px,95px 95px;background-position:0 0,60px 80px,30px 50px;background-attachment:fixed}
+@P12 h2{background:var(--hc,var(--tc));box-shadow:0 6px 0 color-mix(in srgb,var(--hc,var(--tc)) 60%,#000)}
+@PM h2{border-bottom-color:color-mix(in srgb,var(--hc,var(--tc)) 40%,transparent)}
+@PM h2::before{background:var(--hc,var(--tc));box-shadow:0 4px 0 color-mix(in srgb,var(--hc,var(--tc)) 55%,#000);transform:rotate(-6deg)}
+@PRI p.obj{position:relative;padding-left:128px;min-height:130px;
+  background:@OWL 20px 50%/92px auto no-repeat,color-mix(in srgb,var(--tc) 7%,var(--surface))}
+@PRI p.obj::after{content:"";position:absolute;left:104px;top:50%;width:16px;height:16px;transform:translate(0,-50%) rotate(45deg);
+  background:color-mix(in srgb,var(--tc) 18%,var(--surface));border-radius:3px}
+@PRI .zero{position:relative}
+@PRI .box:not(.key):not(.trap){background:color-mix(in srgb,var(--c1) 6%,var(--surface))}
+@PRI .box.key{background:color-mix(in srgb,var(--c6) 8%,var(--surface))}
+@PRI .box.trap{background:color-mix(in srgb,var(--warn) 8%,var(--surface))}
+@PRI .sim{background:linear-gradient(180deg,color-mix(in srgb,var(--c2) 9%,var(--surface)),var(--surface) 140px)}
+@PRI .sim::before{content:"🎮 ¡A jugar!";display:inline-block;margin:-2px 0 8px;padding:5px 12px;border-radius:999px;font:800 14px/1.3 var(--body);
+  background:var(--c2);color:#fff}
+@PRI .qz{background:linear-gradient(180deg,color-mix(in srgb,var(--c7) 8%,var(--surface)),var(--surface) 90px)}
+@PRI .qz-o.ok{box-shadow:0 4px 0 color-mix(in srgb,var(--ok) 60%,#000)}
+@PRI .prob .enun{background:color-mix(in srgb,var(--c4) 7%,var(--surface))}
+@PRI figure.fig.dibujo{border-style:dashed}
+@PRI .card{background:linear-gradient(180deg,color-mix(in srgb,var(--tc) 7%,var(--surface)),var(--surface) 70px)}
+@PRI .hecho-b{background:linear-gradient(120deg,color-mix(in srgb,var(--ok) 12%,var(--surface)),color-mix(in srgb,#ffd84d 18%,var(--surface)))}
+@PRI .barra-p{height:18px}
+@PRI .barra-p i{background:linear-gradient(90deg,var(--c6),#ffd84d,var(--c4))}
+@PRI .toc a.cur{box-shadow:0 4px 0 color-mix(in srgb,var(--tc) 55%,#000)}
+@PRI .mas{background:linear-gradient(135deg,color-mix(in srgb,var(--c3) 14%,var(--surface)),color-mix(in srgb,var(--c5) 10%,var(--surface)))}
+@media (max-width:600px){@PRI p.obj{padding-left:22px;padding-top:86px;background-position:18px 14px;background-size:64px auto}
+  @PRI p.obj::after{display:none}}
+
+/* ---- ESO: más brillo ---- */
+@ESO body{background-image:radial-gradient(1200px 600px at 100% -10%,color-mix(in srgb,var(--mc2) 14%,transparent),transparent 60%),
+  radial-gradient(900px 500px at -10% 30%,color-mix(in srgb,var(--mc) 12%,transparent),transparent 60%);background-attachment:fixed}
+@ESO main>.sh{background-size:auto,auto,auto,200% 200%}
+@ESO h2::before{background:linear-gradient(90deg,var(--hc,var(--tc)),var(--mc2));width:80px}
+@ESO h2{--hc2:var(--hc,var(--tc))}
+@ESO .box{background:color-mix(in srgb,var(--surface) 85%,transparent);backdrop-filter:blur(6px)}
+@ESO .sim{border:2px solid transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,linear-gradient(120deg,var(--c2),var(--mc2)) border-box}
+@ESO .qz{border-left:5px solid var(--mc2)}
+@ESO .barra-p i{background:linear-gradient(90deg,var(--mc),var(--mc2))}
+@ESO .mas{background:linear-gradient(135deg,color-mix(in srgb,var(--mc) 14%,var(--surface)),color-mix(in srgb,var(--mc2) 14%,var(--surface)))}
+
+/* ---- Bachillerato: sobrio pero con color ---- */
+@BA h2{display:flex;align-items:center;gap:.5em}
+@BA h2::before{content:"";flex:none;width:.55em;height:.55em;border-radius:3px;background:var(--hc,var(--tc));transform:rotate(45deg)}
+@BA .card{border-top:3px solid var(--tc)}
+@BA .barra-p i{background:linear-gradient(90deg,var(--mc),var(--mc2))}
+
+/* ---- animaciones suaves ---- */
+@keyframes ae-sube{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
+@keyframes ae-flota{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -9px;rotate:3deg}}
+@keyframes ae-baila{0%,100%{rotate:0deg}25%{rotate:-8deg}75%{rotate:8deg}}
+@keyframes ae-brillo{0%{background-position:0 0,0 0,0 0,0% 50%}100%{background-position:0 0,0 0,0 0,100% 50%}}
+@keyframes ae-pop{0%{scale:1}40%{scale:1.05}100%{scale:1}}
+@media (prefers-reduced-motion:no-preference){
+  @ALL main>.sh{animation:ae-sube .55s ease-out both}
+  @ALL main>.sh>.ae-art{animation:ae-flota 6s ease-in-out infinite}
+  @PRI main>.sh .badge:hover,@PRI .card:hover .cn{animation:ae-baila .5s ease-in-out}
+  @ESO main>.sh{animation:ae-sube .55s ease-out both,ae-brillo 9s ease-in-out infinite alternate}
+  @ALL .qz-o.ok{animation:ae-pop .35s ease-out}
+  @PRI h2::before{transition:rotate .2s}
+  @PRI h2:hover::before{rotate:12deg}
+  @supports (animation-timeline:view()){
+    @ALL main figure.fig,@ALL main .prob,@ALL main .qz,@ALL main .box,@ALL main .card,@ALL main .sim,@ALL main .vcard,@ALL main .min1,@ALL main p.obj{
+      animation:ae-sube linear both;animation-timeline:view();animation-range:entry 0% entry 30%}
+  }
+}
+@media print{@ALL main>.sh{background:none;color:#000;box-shadow:none;padding:0}@ALL main>.sh .kick,@ALL main>.sh h1{color:#000;text-shadow:none}
+  @ALL main>.sh::before,@ALL main>.sh>.ae-art{display:none}@PRI p.obj{padding-left:16px;background:none}@PRI p.obj::after,@PRI .sim::before{display:none}}
 '''
 
 
+BUHO = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 112">'
+    '<path d="M22 34 L20 6 L42 22Z M78 34 L80 6 L58 22Z" fill="#8a5a33"/>'
+    '<ellipse cx="50" cy="64" rx="40" ry="44" fill="#a0683c"/>'
+    '<path d="M12 62 Q2 88 26 100 Q20 80 22 62Z M88 62 Q98 88 74 100 Q80 80 78 62Z" fill="#7a4b28"/>'
+    '<ellipse cx="50" cy="76" rx="25" ry="28" fill="#f6dcb3"/>'
+    '<path d="M38 70 q4 4 8 0 M54 70 q4 4 8 0 M42 82 q4 4 8 0 M50 82 q4 4 8 0 M46 94 q4 4 8 0" stroke="#d9b27c" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
+    '<circle cx="33" cy="44" r="16" fill="#fff"/><circle cx="67" cy="44" r="16" fill="#fff"/>'
+    '<circle cx="35" cy="46" r="8" fill="#1d1d2b"/><circle cx="65" cy="46" r="8" fill="#1d1d2b"/>'
+    '<circle cx="38" cy="43" r="2.8" fill="#fff"/><circle cx="68" cy="43" r="2.8" fill="#fff"/>'
+    '<path d="M44 56 L56 56 L50 66Z" fill="#f59e0b"/>'
+    '<path d="M38 106 l-5 5 M44 107 v5 M62 106 l5 5 M56 107 v5" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>'
+    '<path d="M24 22 L50 10 L76 22 L50 32Z" fill="#26324a"/><path d="M50 32 L50 22" stroke="#26324a"/>'
+    '<path d="M74 22 v14" stroke="#f5b800" stroke-width="2.5"/><circle cx="74" cy="38" r="3.4" fill="#f5b800"/>'
+    '</svg>')
+
+
 def css():
-    s = FUENTE
+    from urllib.parse import quote
+    s = FUENTE.replace('@OWL', 'url("data:image/svg+xml,' + quote(BUHO, safe='') + '")')
     for k in sorted(TOK, key=len, reverse=True):
         s = re.sub('@' + k + r'(?![A-Z0-9])', TOK[k], s)
     return INI + s + FIN + '\n'
