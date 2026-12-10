@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Aprende las palabras en familias.', 'Guarda los phrasal verbs con una frase de ejemplo.', 'Haz una lista de falsos amigos y repásala.'],
     errores=['*I enjoy to swim.', 'Usar «actually» como «actualmente».', '*I’m good at draw.'],
-    videos=[],
+    videos=[('D4QJ_irvoyw', 'Gerund (-ing) or infinitive (to)', 'JForrest English')],
     mas=r'''<p>Usa un diccionario monolingüe en línea gratuito para buscar la familia de una palabra (por ejemplo, <i>create</i>) y prepara un mapa mental con todas sus formas.</p>''',
 )

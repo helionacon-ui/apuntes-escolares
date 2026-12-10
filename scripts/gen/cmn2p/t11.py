@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Rojo paro, verde cruzo mirando.', 'Todos los oficios son importantes.'],
     errores=['Cruzar sin mirar.', 'Ir en el coche sin cinturón.', 'Pensar que algunos trabajos son solo de chicos o de chicas.'],
-    videos=[],
+    videos=[('Xsg3ntmmlC0', 'La localidad para niños de Primaria', 'Clases Particulares en Ávila')],
     mas='<p>Dibuja un mapa sencillo del camino de tu casa al cole con los semáforos y pasos de cebra.</p>',
 )

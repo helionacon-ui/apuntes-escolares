@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Haz dos listas: verbos + -ing y verbos + to.', 'Preposición → -ing siempre.', 'Although + sujeto y verbo; despite + sustantivo.'],
     errores=['«Despite of».', '«I’m looking forward to see you».', '«Suggest to do».'],
-    videos=[],
+    videos=[('D4QJ_irvoyw', 'Gerund (-ing) or infinitive (to)', 'JForrest English')],
     mas=r'''<p>Elige diez phrasal verbs de esta guía y escribe una pequeña historia que los use todos.</p>''',
 )

@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Encima/debajo, delante/detrás, dentro/fuera: parejas contrarias.', 'Derecha e izquierda cambian si te das la vuelta.'],
     errores=['Confundir derecha e izquierda.', 'Olvidar desde dónde se mira.', 'Pensar que todas las líneas curvas son cerradas.'],
-    videos=[],
+    videos=[('JQ9Ovm1X4oE', 'Nociones espaciales: arriba-abajo, dentro-fuera, delante-detrás', 'APRENDO A TODO COLOR')],
     mas='<p>Dibuja un mapa sencillo de tu habitación y marca dónde está cada mueble.</p>',
 )

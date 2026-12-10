@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['¿La oyen los personajes? → diegética.', 'Leitmotiv = tema con nombre propio.', 'Videojuego: capas y bucles.'],
     errores=['Llamar banda sonora solo a las canciones.', 'Confundir jingle con sintonía.', 'Olvidar los efectos de sonido.'],
-    videos=[],
+    videos=[('ug4RRgRi2Iw', 'Funciones de la música de cine', 'Juan Antonio César')],
     mas=r'''<p>Elige una escena de una película apta para tu edad, quítale el sonido y ponle tres músicas distintas: describe cómo cambia la emoción.</p>''',
 )

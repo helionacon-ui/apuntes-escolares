@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Platón: dos mundos; Aristóteles: uno.', 'Explica cada posición con un ejemplo.', 'En Dios: argumento + objeción.'],
     errores=['Decir que Aristóteles cree en el mundo de las Ideas.', 'Confundir agnosticismo y ateísmo.', 'Pensar que determinismo = destino mágico.'],
-    videos=[],
+    videos=[('c0jcnkMUXaQ', 'La explicación metafísica (1.ª parte)', 'Leyendo Historia de la Filosofía')],
     mas=r'''<p>Compara la alegoría de la caverna con una película sobre realidades simuladas. ¿Qué papel tiene en ambas quien descubre la verdad y vuelve a contarla?</p>''',
 )

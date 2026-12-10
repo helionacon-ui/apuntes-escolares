@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['Prueba el algoritmo «haciendo de robot» tú mismo.', 'Si se repite, piensa en un bucle.'],
     errores=['Saltarse pasos en un algoritmo.', 'Usar la misma contraseña para todo.', 'Rendirse al primer error del programa.'],
-    videos=[],
+    videos=[('9ImFVrOy-U4', '¿Qué es un algoritmo?', 'Smile and Learn - Español')],
     mas=r'''<p>Programa en papel un recorrido por tu colegio con flechas y pide a un compañero que lo siga. En ESO programarás con bloques y con texto, y diseñarás proyectos con placas electrónicas.</p>''',
 )

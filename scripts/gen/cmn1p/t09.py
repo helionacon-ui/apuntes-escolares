@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Gira no avanza.', 'Prueba, falla, arregla.'],
     errores=['Pensar que girar ya mueve al robot.', 'Cambiar muchas órdenes a la vez al depurar.', 'Rendirse al primer error.'],
-    videos=[],
+    videos=[('9ImFVrOy-U4', '¿Qué es un algoritmo?', 'Smile and Learn - Español')],
     mas='<p>Escribe con tu familia el «programa» para lavarse los dientes, paso a paso.</p>',
 )

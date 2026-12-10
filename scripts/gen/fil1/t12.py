@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Distingue bello, sublime y agradable.', 'Un ejemplo contemporáneo (Duchamp, arte urbano, IA) da nota.', 'Une estética con ética y política.'],
     errores=['Decir que la estética solo estudia la belleza.', 'Atribuir la mímesis negativa a Aristóteles.', 'Confundir Benjamin y Adorno.'],
-    videos=[],
+    videos=[('66pQXWML3Ag', '¿Qué es la estética filosófica?', 'En Minutos • Educación')],
     mas=r'''<p>Visita el Museo Regional de Arte Moderno (MURAM) de Cartagena o busca su colección en línea. Elige una obra y defiende si es bella, sublime o ninguna de las dos.</p>''',
 )

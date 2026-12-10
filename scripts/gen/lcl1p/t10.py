@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Con e, i: que, qui, gue, gui.', 'm antes de p y b.'],
     errores=['Escribir «kasa» o «qeso».', 'Escribir «ratón» con rr.', 'Escribir «canpo».'],
-    videos=[],
+    videos=[('RJrzzkDGQYo', 'Mayúsculas y minúsculas', 'Smile and Learn - Español')],
     mas='<p>Busca en los carteles de la calle palabras con qu, gu, rr y mb.</p>',
 )

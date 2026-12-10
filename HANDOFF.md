@@ -140,3 +140,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: vídeos en BGCA, Filosofía 1.º, HMC, GH 2.º-3.º y Tecnología II: quedan 209.
 - 2026-12-10: vídeos en Medio 5.º-6.º (reproducción), GH 1.º (arte clásico), BGCA (tejidos), Economía (costes) y Tecnología ESO (impresión 3D): quedan 200.
 - 2026-12-10: vídeos en Latín (4.ª y 5.ª declinación) y Lengua Primaria (descripción, cuento): quedan 194.
+- 2026-12-10: vídeos en Medio Primaria (algoritmos, localidad), Lengua y Mates 1.º-2.º, Inglés (gerundio), Música (Murcia, rock, cine) y Filosofía 1.º: quedan 170.

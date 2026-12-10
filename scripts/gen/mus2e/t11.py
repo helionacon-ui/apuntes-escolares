@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Auroros = amanecer + campana.', 'Cuadrilla = cuerda + percusión.', 'Parranda en tres.'],
     errores=['Pensar que el folclore es solo para mayores.', 'Confundir auroros con cuadrillas.', 'Olvidar que la tradición es oral.'],
-    videos=[],
+    videos=[('xdTySknuYvo', 'Rituales navideños en la Región de Murcia', 'Un Patrimonio de Cine')],
     mas=r'''<p>Pregunta en tu familia por canciones de Navidad o de fiestas que se cantaran en tu pueblo o barrio y grábalas con su permiso.</p>''',
 )

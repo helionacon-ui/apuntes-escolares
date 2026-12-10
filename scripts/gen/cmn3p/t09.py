@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Primero piensa los pasos en papel, luego programa.', 'Repite = bucle.'],
     errores=['Saltarse un paso del algoritmo.', 'Compartir contraseñas.', 'Usar pantallas antes de dormir.'],
-    videos=[],
+    videos=[('9ImFVrOy-U4', '¿Qué es un algoritmo?', 'Smile and Learn - Español')],
     mas=r'''<p>Inventa con tu familia un juego de «robot humano»: uno da órdenes y el otro las sigue al pie de la letra.</p>''',
 )

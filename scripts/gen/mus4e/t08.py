@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Una década, un sonido.', 'Tecnología nueva → estilo nuevo.', 'Hip hop: DJ, rap, baile y grafiti.'],
     errores=['Pensar que el rock nació en el Reino Unido.', 'Confundir rap (técnica) con hip hop (cultura).', 'Usar samples sin permiso.'],
-    videos=[],
+    videos=[('4Xm_jzEVMPc', 'Rock & roll: historia y evolución en 3 minutos', 'Fraduba')],
     mas=r'''<p>Haz una lista de reproducción con una canción por década desde los cincuenta y explica qué cambia en el sonido.</p>''',
 )

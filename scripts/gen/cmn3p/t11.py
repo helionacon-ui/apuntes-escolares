@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Natural = sin cambiar. Humanizado = cambiado.', 'Municipio → Región → España.'],
     errores=['Confundir el municipio con la comunidad autónoma.', 'Cruzar sin mirar.', 'Pensar que el Mar Menor es un lago de agua dulce.'],
-    videos=[],
+    videos=[('Xsg3ntmmlC0', 'La localidad para niños de Primaria', 'Clases Particulares en Ávila')],
     mas=r'''<p>Haz con tu familia un paseo por tu localidad y dibuja un plano con el ayuntamiento, el colegio y los parques.</p>''',
 )
