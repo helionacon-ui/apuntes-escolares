@@ -161,7 +161,7 @@ S.plato = function (root) {
 /* 5 · cadena alimentaria */
 S.cadena = function (root) {
   var EC = [
-    ['Mar Menor', ['algas y posidonia', 'caballito de mar', 'dorada', 'delfín']],
+    ['Mar Menor', ['algas', 'pequeños crustáceos', 'dorada', 'cormorán']],
     ['Sierra Espuña', ['hierba y bellotas', 'conejo', 'zorro', 'águila real']],
     ['Huerta', ['hojas de lechuga', 'pulgón', 'mariquita', 'golondrina']],
     ['Calblanque', ['matorral', 'saltamontes', 'lagartija', 'cernícalo']]

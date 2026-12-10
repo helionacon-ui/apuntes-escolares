@@ -3,7 +3,7 @@ from ._fig import flujo, tabla
 
 
 def figs():
-    f1 = flujo([('Productor', ['posidonia,', 'algas'], C6), ('Consumidor 1.º', ['caballito', 'de mar, salpa'], C2), ('Consumidor 2.º', ['dorada'], AC), ('Consumidor 3.º', ['delfín'], C4)],
+    f1 = flujo([('Productor', ['posidonia,', 'algas'], C6), ('Consumidor 1.º', ['salpa,', 'erizo de mar'], C2), ('Consumidor 2.º', ['dorada'], AC), ('Consumidor 3.º', ['delfín'], C4)],
                label='Cadena alimentaria del mar', bw=110, gap=24, h=78, size=14)
     rows = [('Mar Menor', 'laguna salada, caballito de mar, fartet', AC), ('Sierra Espuña', 'pinos, arruís, águilas', C6), ('Calblanque', 'dunas, sabinas, aves', C4), ('Huerta', 'regadío, acequias, limoneros', C2), ('Ramblas', 'adelfas, tarays, cauces secos', C5)]
     f2 = tabla(rows, x2=130, size=14, label='Ecosistemas de la Región')
