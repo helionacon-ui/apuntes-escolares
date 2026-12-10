@@ -82,6 +82,6 @@ T = dict(
     ],
     trucos=['PCR = 95 → 55 → 72, y vuelta a empezar.', 'Corta (restricción), pega (ligasa), mete (vector), elige (marcador).', 'Virus: no son células; necesitan una para multiplicarse.'],
     errores=['Decir que los virus son bacterias o que se curan con antibióticos.', 'Olvidar que el gen eucariota debe ir sin intrones para expresarse en bacterias.', 'Usar helicasa en la PCR.'],
-    videos=[],
+    videos=[('UbCiVFut9iY', 'Biotecnología: temario de 2.º de Bachillerato', 'Estudian3')],
     mas=r'''<p>El <a href="https://www.cebas.csic.es/" rel="noopener" target="_blank">CEBAS-CSIC</a>, en el campus de Espinardo (Murcia), investiga en biología vegetal, suelos y agua. En su web puedes ver en qué proyectos trabaja.</p>''',
 )

@@ -58,6 +58,6 @@ T = dict(
     ],
     trucos=['Convierte cada porcentaje en su índice y multiplica.', 'Para deshacer un aumento, divide por el índice, no restes el porcentaje.', 'Pregunta siempre: ¿porcentaje de qué?'],
     errores=['Sumar porcentajes sucesivos.', 'Quitar el IVA restando el 21 %.', 'Confundir puntos porcentuales con porcentaje.'],
-    videos=[],
+    videos=[('VNDShJ3vx3A', 'Interés compuesto', 'Pedro Diaz Romo')],
     mas=r'''<p>El Instituto Nacional de Estadística publica el IPC (índice de precios de consumo) cada mes. Busca la variación anual y calcula cuánto ha perdido de poder de compra un sueldo que no ha subido.</p>''',
 )

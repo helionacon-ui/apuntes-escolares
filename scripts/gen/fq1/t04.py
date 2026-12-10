@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Cuenta los pares totales del átomo central para la forma básica y luego quita los libres.', 'Las fuerzas intermoleculares explican estados y puntos de ebullición; el enlace, la reactividad.', 'Para formular, cruza las valencias y simplifica.'],
     errores=['Decir que un enlace polar implica molécula polar.', 'Pensar que el NaCl está formado por moléculas.', 'Confundir el puente de hidrógeno con un enlace covalente.'],
-    videos=[],
+    videos=[('dNz4n8P9gvg', 'Enlace químico: repaso', 'AntonioProfe')],
     mas=r'''<p>El simulador «Forma de la molécula» de PhET permite construir moléculas y ver cómo cambian los ángulos al añadir pares libres.</p>''',
 )

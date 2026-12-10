@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Goya en cuatro etapas: tapices, corte, guerra, pinturas negras.', 'Dibujo = Neoclasicismo; color y emoción = Romanticismo; vida real = Realismo.', 'Relaciona El 3 de mayo con el Guernica.'],
     errores=['Llamar neoclásico a todo Goya.', 'Confundir Romanticismo con «temas de amor».', 'Olvidar el papel de la fotografía.'],
-    videos=[],
+    videos=[('LRxoOGVZdYY', 'Goya para Selectividad', 'Carolina Tellez')],
     mas=r'''<p>La <a href="https://fundaciongoyaenaragon.es/" rel="noopener" target="_blank">Fundación Goya en Aragón</a> tiene un catálogo de toda su obra. Busca dos grabados de <i>Los Caprichos</i> y explica qué critican.</p>''',
 )

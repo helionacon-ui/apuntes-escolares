@@ -79,6 +79,6 @@ T = dict(
     ],
     trucos=['Simplifica primero lo que esté en serie, después los lazos.', 'Valor final = M(0): sustituye s = 0.', 'Para la estabilidad, iguala a cero el denominador de M.'],
     errores=['Calcular los polos de G en lugar de los de M.', 'Olvidar H en el denominador.', 'Confundir el sensor con el actuador.'],
-    videos=[],
+    videos=[('zJ5TP_kkT2E', 'Tipos de sistemas de control automático', 'Guillermo A. Pennesi')],
     mas=r'''<p>Lee el artículo <a href="https://es.wikipedia.org/wiki/Sistema_de_control" rel="noopener" target="_blank">Sistema de control</a> de Wikipedia y busca ejemplos en tu casa: nevera, cisterna, horno.</p>''',
 )

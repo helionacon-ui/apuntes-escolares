@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Comprueba siempre las soluciones de irracionales y logarítmicas.', 'Para el signo de un producto o cociente, haz una tabla con una fila por factor.', 'En Gauss, elige como pivote una fila con coeficiente 1.'],
     errores=['Dividir por x en una ecuación y perder la solución x = 0.', 'Incluir en la solución los ceros del denominador.', 'No cambiar el sentido de la desigualdad al multiplicar por un negativo.'],
-    videos=[],
+    videos=[('_kstAUrbwkU', 'Inecuaciones de segundo grado: casos especiales', 'Javier Valdés Gómez')],
     mas=r'''<p>Las hojas de cálculo tienen la herramienta «Buscar objetivo» o «Solver», que resuelve ecuaciones numéricamente. Prueba con \(x^3+x=10\), que no se resuelve fácil a mano, y compara con el método de bisección: partir el intervalo por la mitad una y otra vez.</p>''',
 )

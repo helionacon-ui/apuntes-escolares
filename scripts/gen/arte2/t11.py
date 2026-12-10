@@ -82,6 +82,6 @@ T = dict(
     ],
     trucos=['Impresionismo = luz + instante + pincelada suelta + sombras de color.', 'Asocia cada postimpresionista con la vanguardia que inspira.', 'Usa el modernismo cartagenero como ejemplo regional.'],
     errores=['Confundir Monet y Manet.', 'Llamar impresionista a Van Gogh.', 'Decir que el Modernismo solo existe en Barcelona.'],
-    videos=[],
+    videos=[('f55RXqGIkPM', 'El Impresionismo: características generales', 'Ignacio Sobrón')],
     mas=r'''<p>Recorre la <a href="https://turismo.cartagena.es/itinerario_modernista.asp" rel="noopener" target="_blank">ruta modernista de Cartagena</a>. Elige un edificio de Víctor Beltrí y describe tres rasgos modernistas de su fachada.</p>''',
 )

@@ -59,6 +59,6 @@ T = dict(
     ],
     trucos=['Primero localiza el grupo principal, luego la cadena más larga que lo contenga.', 'Radicales en orden alfabético, sin contar di-, tri-.', 'Comprueba que cada C tiene 4 enlaces.'],
     errores=['Numerar desde el extremo que da localizadores altos.', 'Olvidar hidrógenos al escribir la fórmula molecular.', 'Confundir aldehído (extremo) con cetona (interior).'],
-    videos=[],
+    videos=[('qGElymCjr1A', 'Química del carbono: repaso', 'AntonioProfe')],
     mas=r'''<p>Investiga qué son los polímeros de adición (polietileno, PVC) y de condensación (poliésteres, nailon), y por qué unos se reciclan mejor que otros.</p>''',
 )

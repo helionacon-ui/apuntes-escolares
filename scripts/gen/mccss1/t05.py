@@ -59,6 +59,6 @@ T = dict(
     ],
     trucos=['Usa (0, 0) como punto de prueba si no está en la recta.', 'Sombrea solo la región final para no liarte.', 'Comprueba que cada vértice cumple todas las restricciones.'],
     errores=['No cambiar el sentido al dividir por un negativo.', 'Incluir los ceros del denominador.', 'Olvidar x ≥ 0 e y ≥ 0 en problemas reales.'],
-    videos=[],
+    videos=[('_kstAUrbwkU', 'Inecuaciones de segundo grado: casos especiales', 'Javier Valdés Gómez')],
     mas=r'''<p>GeoGebra dibuja regiones escribiendo directamente las inecuaciones, por ejemplo «x + 2y ≤ 10 ∧ 3x + 2y ≤ 18». La programación lineal nació en la Segunda Guerra Mundial para organizar suministros y hoy planifica rutas de transporte y producción.</p>''',
 )

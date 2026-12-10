@@ -58,6 +58,6 @@ T = dict(
     ],
     trucos=['Simplifica antes de derivar cuando puedas.', 'En la cadena, deriva de fuera hacia dentro y multiplica.', 'Para extremos, haz siempre la tabla de signos de f′.'],
     errores=['Derivar un producto como producto de derivadas.', 'Olvidar la derivada de dentro.', "Dar el extremo sin la coordenada y."],
-    videos=[],
+    videos=[('xPtfVBnvvkk', 'Aplicación de la derivada: optimización en 7 pasos', 'Seletube')],
     mas=r'''<p>Newton llamaba «fluxiones» a las derivadas y Leibniz inventó la notación \(\frac{dy}{dx}\), que aún usamos. Prueba con el simulador a mover el punto y observa dónde la tangente es horizontal.</p>''',
 )

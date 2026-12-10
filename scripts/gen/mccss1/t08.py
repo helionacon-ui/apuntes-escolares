@@ -57,6 +57,6 @@ T = dict(
     ],
     trucos=['Deriva término a término.', 'Haz la tabla de signos de la derivada.', 'Da la respuesta con unidades y en el contexto.'],
     errores=['Olvidar que la derivada de una constante es 0.', 'Dar el x del máximo sin el valor del beneficio.', 'No comprobar el cambio de signo.'],
-    videos=[],
+    videos=[('MbM7Lsa61KY', 'El problema más típico de optimización', 'seletube')],
     mas=r'''<p>Los economistas marginalistas del siglo XIX (Jevons, Walras, Menger) usaron las derivadas para explicar precios y decisiones. En 2.º de Bachillerato aplicarás las derivadas a la optimización con más funciones.</p>''',
 )

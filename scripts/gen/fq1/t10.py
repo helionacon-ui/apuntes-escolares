@@ -56,6 +56,6 @@ T = dict(
     ],
     trucos=['En circular, eje normal hacia el centro.', 'Para g en otra altura: g = g₀(R/r)².', 'En equilibrio, toma momentos respecto al punto donde hay más fuerzas desconocidas.'],
     errores=['Usar la altura en lugar de la distancia al centro de la Tierra.', 'Añadir una fuerza centrífuga.', 'Olvidar pasar km a m.'],
-    videos=[],
+    videos=[('CbqVhtj1Tz8', 'Campo gravitatorio: introducción', 'AntonioProfe')],
     mas=r'''<p>Kepler describió las órbitas antes de Newton. Comprueba con \(v=\sqrt{GM/r}\) que \(T^2\) es proporcional a \(r^3\) (tercera ley de Kepler).</p>''',
 )

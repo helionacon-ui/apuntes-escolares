@@ -59,6 +59,6 @@ T = dict(
     ],
     trucos=['Dibuja el eje y elige el sentido positivo antes de escribir signos.', 'Si no te dan el tiempo, usa v² − v₀² = 2aΔx.', 'Pasa los km/h a m/s al principio.'],
     errores=['Mezclar km/h y m/s.', 'Pensar que en el punto más alto la aceleración es cero.', 'Usar distinto origen para cada móvil en los encuentros.'],
-    videos=[],
+    videos=[('5IPkxd1yoYU', 'Comparamos el MRU y el MRUA', 'AntonioProfe')],
     mas=r'''<p>Galileo estudió la caída con planos inclinados para «frenarla» y poder medirla. Busca cómo llegó a que la distancia crece con el cuadrado del tiempo.</p>''',
 )

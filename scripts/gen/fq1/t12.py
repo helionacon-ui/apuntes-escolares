@@ -59,6 +59,6 @@ T = dict(
     ],
     trucos=['ΔT en °C y en K es lo mismo.', 'Escribe ΔT siempre como final − inicial y la suma de calores igual a cero.', 'Separa cada tramo de la curva de calentamiento.'],
     errores=['Confundir calor con temperatura.', 'Olvidar el calor latente.', 'Mezclar criterios de signos del trabajo.'],
-    videos=[],
+    videos=[('5YLAuJf6Ag8', 'Máquina térmica, rendimiento y ciclo de Carnot', 'Enrique Jemio')],
     mas=r'''<p>El segundo principio introduce la entropía. Busca qué es el ciclo de Carnot y por qué fija el máximo rendimiento posible entre dos temperaturas.</p>''',
 )

@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Al encontrar un relativo, busca enseguida su antecedente y su verbo.', 'Relativo tras punto = demostrativo.', 'Memoriza el genitivo -ius y el dativo -i de los demostrativos.'],
     errores=['Poner el relativo en el caso del antecedente.', 'Traducir suus siempre como «su de él» sin mirar el sujeto.', 'Confundir quod relativo con quod causal o completivo.'],
-    videos=[],
+    videos=[('meoR0H6pJgM', 'El pronombre relativo qui, quae, quod', 'Alejandro Güeto')],
     mas=r'''<p>Busca en un texto de César (por ejemplo, el libro I de <i>La guerra de las Galias</i> en <a href="https://www.thelatinlibrary.com/caesar.html" rel="noopener" target="_blank">The Latin Library</a>) cinco relativos y explica su antecedente y su función.</p>''',
 )

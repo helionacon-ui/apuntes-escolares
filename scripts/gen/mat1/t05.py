@@ -76,6 +76,6 @@ T = dict(
     ],
     trucos=['Si aparecen ángulos distintos (x y 2x), pásalo todo al mismo ángulo.', 'Factoriza en lugar de dividir.', 'Dibuja la circunferencia para no olvidar la segunda solución.'],
     errores=['Dar solo la solución de la calculadora.', r'Separar \(\mathrm{sen}(a+b)\) como suma.', 'Olvidar los múltiplos de 360°.'],
-    videos=[],
+    videos=[('9SFE4brxiHI', 'Repaso: razones trigonométricas', 'Victor Filippa')],
     mas=r'''<p>Las fórmulas trigonométricas explican los batidos que se oyen al afinar dos guitarras casi iguales: la suma de dos senos de frecuencias próximas es un seno «modulado». Trabajad en pareja: uno demuestra la fórmula de \(\mathrm{sen}\,a+\mathrm{sen}\,b\) y el otro la comprueba con valores.</p>''',
 )

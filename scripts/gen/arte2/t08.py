@@ -80,6 +80,6 @@ T = dict(
     ],
     trucos=['Tres etapas: plateresco (adorno), purismo (estructura), herreriano (desnudez).', 'El Greco: alargamiento, luz irreal, dos mundos.', 'Cita la torre de la catedral de Murcia y sus diferentes estilos.'],
     errores=['Decir que El Escorial es barroco.', 'Confundir el plateresco con el gótico isabelino.', 'Atribuir a El Greco un estilo realista.'],
-    videos=[],
+    videos=[('zw3dpLGkUR4', 'El entierro del señor de Orgaz, de El Greco', 'La Galería - Arte y Cultura')],
     mas=r'''<p>Busca en el <a href="https://www.museodelprado.es/coleccion/obras-de-arte" rel="noopener" target="_blank">Museo del Prado</a> <i>El caballero de la mano en el pecho</i> y un retrato de Sofonisba Anguissola. Compara cómo representan a sus modelos.</p>''',
 )

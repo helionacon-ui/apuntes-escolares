@@ -91,6 +91,6 @@ T = dict(
     ],
     trucos=['Usa siempre el mismo orden en todas las láminas: no olvidarás nada.', 'Un rasgo formal + su explicación histórica = un punto ganado.', 'Aprende 10 términos por estilo y úsalos.'],
     errores=['Describir sin explicar.', 'Confundir alzado (fachada) y sección (corte).', 'Poner fechas exactas inventadas: mejor una aproximación correcta («hacia 1500»).'],
-    videos=[],
+    videos=[('_STjmr5_3Aw', 'Cómo hacer un comentario de historia del arte', 'Pedro Menchén')],
     mas=r'''<p>El <a href="https://www.museodelprado.es/coleccion/obras-de-arte" rel="noopener" target="_blank">buscador de obras del Museo del Prado</a> tiene fichas con imagen ampliable y comentario. Elige una pintura y escribe su catalogación y su análisis formal siguiendo los pasos del tema.</p>''',
 )

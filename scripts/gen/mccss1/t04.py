@@ -54,6 +54,6 @@ T = dict(
     ],
     trucos=['Comprueba la solución en todas las ecuaciones originales.', 'En Gauss, pon primero la ecuación con coeficiente 1 en x.', 'En problemas, define con palabras cada incógnita.'],
     errores=['No aplicar la operación al término independiente.', 'Olvidar soluciones negativas en las bicuadradas.', 'Dar soluciones sin sentido en el contexto (personas negativas).'],
-    videos=[],
+    videos=[('x8nGAwdHpKg', 'Ecuaciones bicuadradas', 'Tus Apuntes de Matemáticas')],
     mas=r'''<p>Las hojas de cálculo resuelven sistemas grandes con la función de matrices (MINVERSA y MMULT). En 2.º de Bachillerato verás las matrices y el teorema de Rouché, que clasifica los sistemas sin resolverlos.</p>''',
 )
