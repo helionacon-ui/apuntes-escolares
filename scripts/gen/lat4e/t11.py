@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Días de la semana = dioses.', 'Domus rica, insula popular.', 'Virgilio Eneida; Ovidio Metamorfosis.'],
     errores=['Llamar «gladiadores» a los actores del teatro.', 'Pensar que todos los romanos eran ciudadanos.', 'Confundir mitos griegos y romanos sin matiz.'],
-    videos=[],
+    videos=[('IPe9cgIOnFE', 'La religión y los dioses de la antigua Roma', 'Clases Particulares en Ávila')],
     mas=r'''<p>Visita el Museo del Teatro Romano y la Casa de la Fortuna en Cartagena y anota tres objetos de la vida cotidiana.</p>''',
 )

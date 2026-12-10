@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Asocia un trágico con una idea: Esquilo, dioses; Sófocles, héroe; Eurípides, pasiones.', 'Heródoto = persas; Tucídides = Peloponeso.', 'Termina cada tema con pervivencia y un ejemplo cercano.'],
     errores=['Atribuir Medea a Sófocles.', 'Confundir comedia antigua y nueva.', 'Decir que Cartagena fue una colonia griega.'],
-    videos=[],
+    videos=[('InU_Eqnd2s4', 'La tragedia: orígenes del teatro griego', 'Mr. Plans Academy')],
     mas=r'''<p>Visita el <a href="https://teatroromano.cartagena.es/" rel="noopener" target="_blank">Museo del Teatro Romano de Cartagena</a> para ver cómo Roma heredó el teatro griego.</p>''',
 )

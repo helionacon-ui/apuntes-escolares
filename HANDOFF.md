@@ -149,3 +149,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: vídeos en EF (valores del deporte), Francés (décrire) y Valores 3.º/5.º: quedan 70.
 - 2026-12-10: vídeos en EF Primaria (lanzar, saltos, deportes), Lengua 1.º-2.º (sinónimos) e Inglés 5.º-6.º (school day): quedan 56.
 - 2026-12-10: vídeos en BGCA, DT I, HMC, Valores 3.º y Literatura Universal: quedan 50.
+- 2026-12-10: vídeos en Latín (verbos, religión), Tecnología II (estructura cristalina), Griego II (tragedia) y Filosofía 1.º: quedan 43.

@@ -71,6 +71,6 @@ T = dict(
     ],
     trucos=['Busca los marcadores: -ba- imperfecto, -bi-/-bu- futuro, -era- pluscuamperfecto, -isse- pluscuamperfecto de subjuntivo.', 'Si ves una forma pasiva de un verbo que en el diccionario aparece en -or, es deponente: tradúcelo en activa.', 'Analiza siempre: persona, número, tiempo, modo, voz, verbo y conjugación.'],
     errores=['Confundir futuro de la 3.ª (reget) con presente.', 'Traducir los deponentes en pasiva.', 'Olvidar concertar el participio en la pasiva perfectiva.'],
-    videos=[],
+    videos=[('akCH9l-2xbQ', 'Enunciado y temas de los verbos latinos', 'María Jesús P.')],
     mas=r'''<p>El diccionario en línea <a href="https://www.wiktionary.org/" rel="noopener" target="_blank">Wikcionario</a> muestra la conjugación completa de los verbos latinos. Busca <i>fero</i> y anota las formas más irregulares.</p>''',
 )

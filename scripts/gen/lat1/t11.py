@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Circo, carros; anfiteatro, gladiadores; teatro, obras.', 'Los días de la semana esconden dioses: lunes (Luna), martes (Marte)…', 'Para los mitos, recuerda personaje + transformación + enseñanza.'],
     errores=['Llamar «circo» al anfiteatro.', 'Usar nombres griegos para dioses romanos.', 'Imaginar que todos los romanos eran ricos: la mayoría vivía con poco.'],
-    videos=[],
+    videos=[('IPe9cgIOnFE', 'La religión y los dioses de la antigua Roma', 'Clases Particulares en Ávila')],
     mas=r'''<p>Visita la Casa de la Fortuna en Cartagena, una domus romana con pinturas y mosaicos, y localiza el atrio y las habitaciones. Después dibuja el plano de una domus y señala cada parte con su nombre latino.</p>''',
 )

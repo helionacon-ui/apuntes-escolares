@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Desinencia al final, característica en medio, tema al principio: analiza de derecha a izquierda.', '-ba- siempre es imperfecto de indicativo.', 'En la 3.ª conjugación, una e delante de la desinencia anuncia futuro.'],
     errores=['Confundir el futuro de la 3.ª (reget) con el presente (regit).', 'Olvidar que el sujeto puede ir dentro del verbo.', 'Mirar solo la 1.ª persona del enunciado y no el infinitivo.'],
-    videos=[],
+    videos=[('akCH9l-2xbQ', 'Enunciado y temas de los verbos latinos', 'María Jesús P.')],
     mas=r'''<p>Busca expresiones latinas con imperativos que se siguen usando: <i>carpe diem</i>, <i>memento mori</i>, <i>festina lente</i>. Averigua qué verbos son y qué significan literalmente.</p>''',
 )

@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Trabaja en N y mm: la tensión sale en MPa.', 'Si piden diámetro mínimo, redondea siempre hacia arriba.', 'Relaciona propiedad y estructura: enlace metálico = conductor y dúctil.'],
     errores=['Usar el radio en lugar del diámetro en π·d²/4.', 'Olvidar dividir el límite entre el coeficiente de seguridad.', 'Confundir dureza y tenacidad.'],
-    videos=[],
+    videos=[('-0h0iSaoyZ0', 'Estructura cristalina de los metales', 'Instituto de Enseñanza Zoco (Córdoba)')],
     mas=r'''<p>La web <a href="https://www.doitpoms.ac.uk/tlplib/index.php" rel="noopener" target="_blank">DoITPoMS (Universidad de Cambridge)</a> tiene animaciones sobre redes cristalinas y propiedades de los materiales (en inglés).</p>''',
 )

@@ -52,6 +52,6 @@ T = dict(
     ],
     trucos=['Distingue hominización y humanización.', 'Usa experimentos mentales (Teseo, el rojo).', 'Relaciona cada concepción con su autor.'],
     errores=['Oponer naturaleza y cultura de forma absoluta.', 'Atribuir el dualismo a la neurociencia actual.', 'Decir que la evolución tiene una meta.'],
-    videos=[],
+    videos=[('aYR0wgRHzxM', 'Naturaleza y cultura desde la antropología', 'Alejandro Vazquez Antropología')],
     mas=r'''<p>Lee sobre el caso de Phineas Gage, cuya personalidad cambió tras una lesión cerebral. ¿Qué apoya: el dualismo o el materialismo?</p>''',
 )
