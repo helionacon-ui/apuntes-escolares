@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Igualdad = lo mismo; equidad = lo que cada uno necesita.', 'Lo público es de todos: cuídalo como tuyo.'],
     errores=['Pensar que lo justo es siempre dar lo mismo.', 'Ayudar presumiendo o humillando.', 'Romper lo público porque «no es de nadie».'],
-    videos=[],
+    videos=[('3X4qwBv53iQ', 'Derechos y deberes de los niños y niñas', 'Smile and Learn - Español')],
     mas=r'''<p>Busca con tu familia qué asociaciones de tu municipio ayudan a otras personas y cómo se puede colaborar.</p>''',
 )

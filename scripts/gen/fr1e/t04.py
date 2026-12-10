@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['BAGS: Beauty, Age, Goodness, Size → delante.', 'Ojo a los femeninos que cambian el sonido: grand / grande.', 'bon → meilleur, bien → mieux.'],
     errores=['*une voiture rouges → une voiture rouge.', '*plus bon → meilleur.', '*un nouveau ami → un nouvel ami.'],
-    videos=[],
+    videos=[('CIO1F1PNgpU', "Comment décrire le physique d'une personne (A1)", 'La prof Elisabeth')],
     mas=r'''<p>Escribe la ficha de tu personaje favorito de un libro o una serie: aspecto, carácter y una comparación con otro personaje.</p>''',
 )

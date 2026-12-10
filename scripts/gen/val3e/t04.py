@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Antes de publicar: ¿lo diría en voz alta delante de todos?', 'Quién, cuándo, dónde más, por qué.', 'Testigo activo: no reenvío, apoyo, aviso.'],
     errores=['Pensar que lo privado en internet es privado para siempre.', 'Creer que reenviar no es participar.', 'Fiarse de una captura sin fuente.'],
-    videos=[],
+    videos=[('gXvG53ccyJY', 'Decálogo por la ciberconvivencia positiva y contra la violencia digital', 'PantallasAmigas')],
     mas=r'''<p>Revisa la configuración de privacidad de una aplicación que uses con ayuda de tu familia: quién puede ver tus publicaciones, si comparte tu ubicación y qué datos guarda.</p>''',
 )

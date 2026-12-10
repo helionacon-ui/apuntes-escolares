@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Conflicto sí, violencia no.', 'Acoso = repetido + desequilibrio + intención.', 'Testigo activo: no me río, apoyo, aviso.'],
     errores=['Pensar que contar el acoso es chivarse.', 'Usar la mediación en casos de acoso.', 'Creer que el que calla no participa.'],
-    videos=[],
+    videos=[('egdTzYCrul4', 'Mediación escolar: resolver conflictos', 'educacciontv')],
     mas=r'''<p>Pregunta en tu instituto si hay un equipo de mediación o de alumnado ayudante. Si no lo hay, redacta con tu clase una propuesta para crearlo.</p>''',
 )

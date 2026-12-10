@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Antes de reaccionar: respira 4-6.', 'Pregunta siempre: ¿todos pueden participar?', 'Ante un anuncio deportivo: ¿qué me venden?'],
     errores=['Pensar que el insulto es parte del deporte.', 'Confundir competitividad con agresividad.', 'Creer que adaptar un juego lo hace aburrido.'],
-    videos=[],
+    videos=[('O4xzOIDT3fA', 'El respeto y los valores en el deporte', 'Sapos y Princesas')],
     mas=r'''<p>Busca las escuelas deportivas y actividades gratuitas de tu ayuntamiento y elige una que no hayas probado nunca. Al terminar el trimestre, cuenta a la clase tu experiencia.</p>''',
 )

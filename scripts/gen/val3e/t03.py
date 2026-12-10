@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Aristóteles = felicidad; Kant = deber; Mill = consecuencias.', 'Hetero = otro; auto = uno mismo.', 'Norma moral: el juez es tu conciencia.'],
     errores=['Confundir utilitarismo con egoísmo.', 'Pensar que la virtud es un extremo.', 'Creer que todas las normas tienen sanción legal.'],
-    videos=[],
+    videos=[('SgJG3PAOwRg', 'El utilitarismo (Historia de la Ética, 2.º-3.º ESO)', 'Santiago Sánchez-Migallón')],
     mas=r'''<p>Busca una noticia reciente con un problema ético (por ejemplo, sobre inteligencia artificial) y analízala desde dos teorías distintas. ¿Llegan a la misma conclusión?</p>''',
 )
