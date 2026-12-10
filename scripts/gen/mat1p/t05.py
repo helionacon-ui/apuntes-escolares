@@ -49,7 +49,7 @@ T = dict(
         dict(q='5 × 10 =', o=[
             ('50', True, 'Añade un 0.'),
             ('15', False, 'Eso es sumar.'),
-            ('510', False, 'No.'),
+            ('55', False, 'No.'),
             ('5', False, 'No.')]),
         dict(q='2 × 8 =', o=[
             ('16', True, 'Ocho veces dos.'),

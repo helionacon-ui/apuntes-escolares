@@ -2,9 +2,9 @@ from dib import *
 
 
 def _t1():
-    b, w = bloques(30, 40, 243, 11)
-    return lienzo(520, 230, b + T(30 + w / 2, 200, '243 = 2 centenas + 4 decenas + 3 unidades', FG, 15, 'middle', True)
-                  + etiqueta(85, 30, '100 + 100', C3) + etiqueta(300, 30, '10 + 10 + 10 + 10', C2) + etiqueta(400, 30, '1+1+1', C6, anchor='start'), 'Bloques del número 243')
+    b, w = bloques(30, 40, 43, 11)
+    return lienzo(520, 230, b + T(260, 200, '43 = 4 decenas + 3 unidades', FG, 15, 'middle', True)
+                  + etiqueta(200, 80, '4 barras: 10 + 10 + 10 + 10 = 40', C2, anchor='start') + etiqueta(200, 140, '3 cubitos: 1 + 1 + 1 = 3', C6, anchor='start'), 'Bloques del número 43')
 
 
 def _t2():
@@ -95,7 +95,7 @@ def _t12():
 
 
 D = {
-    1: ('Centenas, decenas y unidades', _t1(), 'Cada placa es 100, cada barra es 10 y cada cubito es 1. Cuéntalos y sale el número.'),
+    1: ('Decenas y unidades', _t1(), 'Cada barra es 10 y cada cubito es 1. Cuenta las barras de 10 en 10 y suma los cubitos.'),
     2: ('¿Quién tiene más?', _t2(), 'Si las decenas son distintas, gana quien tiene más decenas: 5 decenas es más que 4.'),
     3: ('Sumar es juntar', _t3(), 'Juntamos los dos grupos y contamos todo.'),
     4: ('Restar es quitar', _t4(), 'Tachamos lo que se va y contamos lo que queda.'),

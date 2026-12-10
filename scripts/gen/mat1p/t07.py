@@ -44,7 +44,7 @@ T = dict(
             ('100 céntimos', True, 'Siempre.'),
             ('10 céntimos', False, 'No.'),
             ('50 céntimos', False, 'Es medio euro.'),
-            ('1000 céntimos', False, 'No.')]),
+            ('1 céntimo', False, 'No.')]),
         dict(q='Dos monedas de 2 € y una de 1 € son…', o=[
             ('5 €', True, '2 + 2 + 1.'),
             ('3 €', False, 'No.'),

@@ -12,7 +12,7 @@ def figs():
 
 T = dict(
     n=4, id='resta', titulo='La resta', bloque='Números', saberes=['A2', 'F1'],
-    objetivo='Restar quitando o comparando cantidades, hacer restas mentales sencillas y restar en columna números de hasta tres cifras, también con llevadas, comprobando el resultado.',
+    objetivo='Restar quitando o comparando cantidades, hacer restas mentales sencillas y restar en columna números de dos cifras, también con llevadas, comprobando el resultado.',
     flash=[
         'Restar es quitar.',
         'Minuendo − sustraendo = diferencia.',
@@ -34,8 +34,8 @@ T = dict(
     ejemplos=[
         dict(t='Mental', enun='¿Cuánto es 70 − 30?',
              sol='<p>7 − 3 = 4 decenas.</p><p class="sol-ok">40</p>'),
-        dict(t='Columna', enun='Resta: 352 − 127.',
-             sol='<p>2 − 7 no se puede: pido una decena, 12 − 7 = 5. 4 − 2 = 2. 3 − 1 = 2.</p><p class="sol-ok">225</p>'),
+        dict(t='Columna', enun='Resta: 52 − 27.',
+             sol='<p>2 − 7 no se puede: pido una decena, 12 − 7 = 5. Quedan 4 decenas: 4 − 2 = 2.</p><p class="sol-ok">25</p>'),
         dict(t='Problema', enun='Había 45 globos y se escapan 12. ¿Cuántos quedan?',
              sol='<p>Quitar: restar.</p><p class="sol-ok">45 − 12 = 33 globos.</p>'),
     ],

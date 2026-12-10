@@ -4,14 +4,13 @@
 function R(id, n, tema, title, scenes, stop) { return { id: id, tema: tema, title: title, link: 'tema-' + (n < 10 ? '0' : '') + n + '.html#fondo', scenes: scenes, stops: [stop] }; }
 function E(items) { return { t: 'end', items: items, d: 7 }; }
 window.REELS = [
-R('m1p-t1-numeros', 1, 'Números', 'Hasta 999', [
-  { t: 'title', kick: 'TEMA 1', text: 'Los números', sub: 'hasta el 999', d: 6, say: 'Tema uno. Los números hasta el novecientos noventa y nueve.' },
-  { t: 'table', head: '243', rows: [['2', 'centenas'],
-['4', 'decenas', 'c2'],
+R('m1p-t1-numeros', 1, 'Números', 'Hasta 99', [
+  { t: 'title', kick: 'TEMA 1', text: 'Los números', sub: 'hasta el 99', d: 6, say: 'Tema uno. Los números hasta el noventa y nueve.' },
+  { t: 'table', head: '43', rows: [['4', 'decenas', 'c2'],
 ['3', 'unidades', 'c4']], d: 10 },
-  { t: 'text', head: 'Contar', body: '10 unidades = 1 decena. 10 decenas = 1 centena.', d: 9, try: 1, tryq: '¿Cuánto vale el 5 en 158?' },
-  E(['Centenas', 'Decenas', 'Unidades']) ],
-  { after: 2, q: '«Trescientos seis» es…', o: ['306', '36', '360', '3006'], a: 0, why: '3 centenas y 6 unidades.' }),
+  { t: 'text', head: 'Contar', body: '10 unidades = 1 decena. Después del 99 viene el 100.', d: 9, try: 1, tryq: '¿Cuánto vale el 5 en 58?' },
+  E(['Decenas', 'Unidades', 'Hasta el 99']) ],
+  { after: 2, q: '«Treinta y seis» es…', o: ['36', '63', '306', '30'], a: 0, why: '3 decenas y 6 unidades.' }),
 R('m1p-t2-comparar', 2, 'Comparar', 'Mayor y menor', [
   { t: 'title', kick: 'TEMA 2', text: 'Comparar', sub: 'mayor, menor, igual', d: 6, say: 'Tema dos. Comparar y ordenar números.' },
   { t: 'table', head: 'Signos', rows: [['>', 'mayor que'],

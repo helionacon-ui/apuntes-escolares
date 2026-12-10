@@ -62,35 +62,35 @@ var CEN = ['', 'ciento', 'doscientos', 'trescientos', 'cuatrocientos', 'quinient
 function dos(n) { if (n < 30) return UNI[n]; var d = Math.floor(n / 10), u = n % 10; return DEC[d] + (u ? ' y ' + UNI[u] : ''); }
 function palabras(n) { if (n === 100) return 'cien'; if (n < 100) return dos(n); var c = Math.floor(n / 100), r = n % 100; return CEN[c] + (r ? ' ' + dos(r) : ''); }
 
-/* 1 · número hasta 999 con bloques */
+/* 1 · número hasta 99 con bloques */
 S.numeros = function (root) {
-  root.innerHTML += '<div class="ctl">' + slider('n', 'número', 1, 999, 1, 243) + '</div><div data-svg></div><div class="out" data-out></div>';
+  root.innerHTML += '<div class="ctl">' + slider('n', 'número', 1, 99, 1, 43) + '</div><div data-svg></div><div class="out" data-out></div>';
   wire(root, function () { var n = V(root, 'n'), c = Math.floor(n / 100), d = Math.floor(n / 10) % 10, u = n % 10, s = '', x = 10; O(root, 'n', n);
     for (var i = 0; i < c; i++) { s += '<rect x="' + x + '" y="10" width="50" height="50" fill="' + CSS.c4 + '" fill-opacity=".35" stroke="' + CSS.c4 + '"/>'; x += 56; }
     for (i = 0; i < d; i++) { s += '<rect x="' + x + '" y="10" width="10" height="50" fill="' + CSS.ac + '" fill-opacity=".45" stroke="' + CSS.ac + '"/>'; x += 14; }
     for (i = 0; i < u; i++) { s += '<rect x="' + x + '" y="50" width="10" height="10" fill="' + CSS.c6 + '" fill-opacity=".6" stroke="' + CSS.c6 + '"/>'; x += 14; }
     $(root, '[data-svg]').innerHTML = svgw(Math.max(200, x + 10), 70, s);
-    $(root, '[data-out]').innerHTML = 'Se lee: <b style="font-size:1.2em">' + palabras(n) + '</b><br>' + c + ' centenas (cuadrados) + ' + d + ' decenas (barras) + ' + u + ' unidades (cubitos)<br>' + n + ' = ' + (c * 100) + ' + ' + (d * 10) + ' + ' + u +
+    $(root, '[data-out]').innerHTML = 'Se lee: <b style="font-size:1.2em">' + palabras(n) + '</b><br>' + d + ' decenas (barras) + ' + u + ' unidades (cubitos)<br>' + n + ' = ' + (d * 10) + ' + ' + u +
       '<br><span class="muted">Anterior: ' + (n - 1) + ' · posterior: ' + (n + 1) + ' · es ' + (n % 2 ? 'impar' : 'par') + '</span>'; });
 };
 
 /* 2 · comparar */
 S.compara = function (root) {
-  root.innerHTML += '<div class="ctl">' + slider('a', 'número A', 0, 999, 1, 352) + slider('b', 'número B', 0, 999, 1, 325) + '</div><div class="out" data-out></div>';
+  root.innerHTML += '<div class="ctl">' + slider('a', 'número A', 0, 99, 1, 52) + slider('b', 'número B', 0, 99, 1, 25) + '</div><div class="out" data-out></div>';
   wire(root, function () { var a = V(root, 'a'), b = V(root, 'b'), r = a > b ? '>' : a < b ? '<' : '='; O(root, 'a', a); O(root, 'b', b);
     var why;
     if (a === b) why = 'Son iguales.';
     else if (Math.floor(a / 100) !== Math.floor(b / 100)) why = 'Miro las centenas: ' + Math.floor(a / 100) + ' y ' + Math.floor(b / 100) + '.';
-    else if (Math.floor(a / 10) % 10 !== Math.floor(b / 10) % 10) why = 'Las centenas son iguales; miro las decenas: ' + (Math.floor(a / 10) % 10) + ' y ' + (Math.floor(b / 10) % 10) + '.';
-    else why = 'Centenas y decenas iguales; miro las unidades: ' + (a % 10) + ' y ' + (b % 10) + '.';
+    else if (Math.floor(a / 10) % 10 !== Math.floor(b / 10) % 10) why = 'Miro las decenas: ' + (Math.floor(a / 10) % 10) + ' y ' + (Math.floor(b / 10) % 10) + '.';
+    else why = 'Las decenas son iguales; miro las unidades: ' + (a % 10) + ' y ' + (b % 10) + '.';
     $(root, '[data-out]').innerHTML = '<span style="font-size:1.6em"><b>' + a + ' ' + r + ' ' + b + '</b></span><br>' + why + '<br><span class="muted">El pico de &lt; o &gt; apunta siempre al número menor.</span>'; });
 };
 
-/* 3 y 4 · suma y resta en columna (hasta 999) */
+/* 3 y 4 · suma y resta en columna (hasta 99) */
 function columnaSim(root, op0) {
-  root.innerHTML += '<div class="ctl">' + sel('o', 'Operación', ['suma (+)', 'resta (−)'], op0) + inp('a', 'Primer número', op0 ? 352 : 247) + inp('b', 'Segundo número', op0 ? 127 : 138) + '</div><div data-svg></div><div class="out" data-out></div>';
+  root.innerHTML += '<div class="ctl">' + sel('o', 'Operación', ['suma (+)', 'resta (−)'], op0) + inp('a', 'Primer número', op0 ? 52 : 27) + inp('b', 'Segundo número', op0 ? 27 : 38) + '</div><div data-svg></div><div class="out" data-out></div>';
   wire(root, function () { var op = SV(root, 'o') ? '−' : '+', a = Math.round(Math.abs(num(root, 'a'))), b = Math.round(Math.abs(num(root, 'b')));
-    if (a > 999 || b > 999) { $(root, '[data-svg]').innerHTML = ''; $(root, '[data-out]').innerHTML = 'Usa números de hasta 3 cifras (hasta 999).'; return; }
+    if (a > 99 || b > 99 || (op === '+' && a + b > 99)) { $(root, '[data-svg]').innerHTML = ''; $(root, '[data-out]').innerHTML = 'Usa números de hasta 2 cifras: el resultado no puede pasar de 99.'; return; }
     if (op === '−' && b > a) { $(root, '[data-svg]').innerHTML = ''; $(root, '[data-out]').innerHTML = 'En la resta, el primer número tiene que ser mayor que el segundo.'; return; }
     $(root, '[data-svg]').innerHTML = columna(a, b, op === '+' ? '+' : '-').replace('>-<', '>−<');
     var r = op === '+' ? a + b : a - b;

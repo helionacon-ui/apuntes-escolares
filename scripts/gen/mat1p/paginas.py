@@ -3,7 +3,7 @@ from paginas_comunes import paginas
 from . import curriculo
 
 CHULETA = [
-    ('Números', '01', ['10 unidades = 1 decena', '10 decenas = 1 centena']),
+    ('Números', '01', ['10 unidades = 1 decena', 'Después del 99, el 100']),
     ('Comparar', '02', ['> mayor · < menor · = igual', 'Pares: 0, 2, 4, 6, 8']),
     ('Suma', '03', ['Amigos del 10', 'Si pasa de 9, me llevo una']),
     ('Resta', '04', ['Grande arriba', 'Prueba: diferencia + sustraendo']),
@@ -18,5 +18,5 @@ CHULETA = [
 ]
 
 PAGINAS = paginas(dict(cur=curriculo, pau=None, chuleta=CHULETA,
-                       para='Para las Matemáticas de 1.º de Primaria: números hasta el 999, suma, resta, primeras tablas, repartir, dinero, medida, reloj, figuras y datos, explicado con lectura fácil para leer también en familia.',
+                       para='Para las Matemáticas de 1.º de Primaria: números hasta el 99, suma, resta, primeras tablas, repartir, dinero, medida, reloj, figuras y datos, explicado con lectura fácil para leer también en familia.',
                        pills=['▶ 12 reels', '🎛 12 simuladores', '✎ 36 ejemplos resueltos', '✔ Test en cada tema']))

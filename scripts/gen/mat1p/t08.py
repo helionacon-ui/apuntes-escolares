@@ -49,7 +49,7 @@ T = dict(
         dict(q='1 metro son…', o=[
             ('100 centímetros', True, 'Siempre.'),
             ('10 centímetros', False, 'No.'),
-            ('1000 centímetros', False, 'No.'),
+            ('1 centímetro', False, 'No.'),
             ('50 centímetros', False, 'Es medio metro.')]),
         dict(q='La leche se mide en…', o=[
             ('litros', True, 'Capacidad.'),

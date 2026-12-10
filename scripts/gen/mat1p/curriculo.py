@@ -10,7 +10,7 @@ SENTIDOS = [
 ]
 
 SABERES = {
-    'A1': 'Números naturales hasta el 999: contar, leer, escribir, centenas, decenas y unidades, comparar, ordenar, pares e impares y números ordinales.',
+    'A1': 'Números naturales hasta el 99: contar, leer, escribir, decenas y unidades, comparar, ordenar, pares e impares y números ordinales.',
     'A2': 'Suma y resta: significado, cálculo mental, sumas y restas en columna con y sin llevadas, y comprobación.',
     'A3': 'Iniciación a la multiplicación como suma repetida (tablas del 2, 3, 4, 5 y 10), doble, mitad y reparto en partes iguales.',
     'A5': 'Educación financiera: monedas y billetes de euro, precios sencillos, pagar y recibir el cambio.',

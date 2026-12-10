@@ -13,10 +13,10 @@ def figs():
 
 T = dict(
     n=2, id='comparar', titulo='Comparar, ordenar y series', bloque='Números', saberes=['A1', 'D1'],
-    objetivo='Comparar y ordenar números hasta el 999 con los signos >, < e =, distinguir pares e impares y continuar series.',
+    objetivo='Comparar y ordenar números hasta el 99 con los signos >, < e =, distinguir pares e impares y continuar series.',
     flash=[
         '> mayor que · < menor que · = igual.',
-        'Compara primero las centenas.',
+        'Compara primero las decenas.',
         'Pares: acaban en 0, 2, 4, 6, 8.',
         'Impares: acaban en 1, 3, 5, 7, 9.',
         'Serie: sigue la regla.',
@@ -27,16 +27,16 @@ T = dict(
         '2, 4, 6, 8… es una serie de 2 en 2.',
     ],
     fondo=[
-        ('Comparar', '<p>Para comparar dos números, mira primero las <b>centenas</b>. Si son iguales, mira las <b>decenas</b>, y si también son iguales, las <b>unidades</b>. 352 &gt; 325 porque tiene más decenas.</p>'),
+        ('Comparar', '<p>Para comparar dos números, mira primero las <b>decenas</b>. Si son iguales, mira las <b>unidades</b>. 52 &gt; 25 porque tiene más decenas, y 47 &gt; 43 porque tiene más unidades.</p>'),
         ('Ordenar', '<p>Podemos ordenar de <b>menor a mayor</b> (12, 25, 31) o de <b>mayor a menor</b> (31, 25, 12). El número <b>anterior</b> a 40 es 39 y el <b>posterior</b> es 41.</p>'),
         ('Pares, impares y series', '<p>Los <b>pares</b> se pueden repartir en parejas sin que sobre nada. Una <b>serie</b> sigue una regla: 5, 10, 15, 20… (de 5 en 5).</p>\n<div class="box tip"><b>Truco</b> El signo &gt; es como una boca de cocodrilo: siempre se come el número más grande.</div>'),
     ],
     reel='m1p-t2-comparar', sim=('compara', '¿Mayor o menor?', 'Mueve los dos números y mira qué signo va entre ellos y por qué.'),
     ejemplos=[
-        dict(t='Comparar', enun='Pon el signo: 405 __ 450.',
-             sol='<p>Centenas iguales; decenas: 0 y 5.</p><p class="sol-ok">405 < 450</p>'),
-        dict(t='Ordenar', enun='Ordena de menor a mayor: 87, 78, 108.',
-             sol='<p>Mira cuántas cifras tienen.</p><p class="sol-ok">78, 87, 108</p>'),
+        dict(t='Comparar', enun='Pon el signo: 45 __ 54.',
+             sol='<p>Decenas: 4 y 5.</p><p class="sol-ok">45 < 54</p>'),
+        dict(t='Ordenar', enun='Ordena de menor a mayor: 87, 78, 9.',
+             sol='<p>Mira cuántas cifras tienen.</p><p class="sol-ok">9, 78, 87</p>'),
         dict(t='Serie', enun='Continúa: 10, 20, 30, __, __.',
              sol='<p>De 10 en 10.</p><p class="sol-ok">40, 50</p>'),
     ],
@@ -51,11 +51,11 @@ T = dict(
             ('37', False, 'Acaba en 7.'),
             ('51', False, 'Acaba en 1.'),
             ('99', False, 'Acaba en 9.')]),
-        dict(q='El número posterior a 199 es…', o=[
-            ('200', True, '199 + 1.'),
-            ('198', False, 'Es el anterior.'),
-            ('190', False, 'No.'),
-            ('100', False, 'No.')]),
+        dict(q='El número posterior a 39 es…', o=[
+            ('40', True, '39 + 1.'),
+            ('38', False, 'Es el anterior.'),
+            ('30', False, 'No.'),
+            ('49', False, 'No.')]),
         dict(q='Sigue la serie: 5, 10, 15, …', o=[
             ('20', True, 'De 5 en 5.'),
             ('16', False, 'No.'),
