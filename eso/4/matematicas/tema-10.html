@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Operar con vectores en el plano, calcular distancias y puntos medios, escribir la ecuación de una recta en sus distintas formas y estudiar la posición relativa de dos rectas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(\vec{AB}=B-A\); \(|\vec{AB}|\) es la distancia entre A y B.</li><li>Pendiente con dos puntos: \(m=\frac{y_2-y_1}{x_2-x_1}\).</li><li>Rectas paralelas: misma pendiente. Perpendiculares: m · m' = −1.</li><li>Vector director de \(y=mx+n\): \((1,m)\).</li><li>Dos rectas se cortan, son paralelas o coinciden.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Con coordenadas, cada punto del plano es una pareja de números.</p><p>Un vector es una flecha: dice cuánto y hacia dónde moverse.</p><p>Así, las figuras se describen con ecuaciones y se estudian con álgebra.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Geometría analítica</div><ul class="mp-r"><li><a class="mp-h" href="#f10-1"><i>1</i>Vectores</a><span class="mp-ks"><span class="mp-k">módulo</span><span class="mp-k">punto medio</span></span></li><li><a class="mp-h" href="#f10-2"><i>2</i>Ecuaciones de la recta</a><span class="mp-ks"><span class="mp-k">vectorial/paramétrica</span><span class="mp-k">punto-pendiente</span><span class="mp-k">explícita</span></span></li><li><a class="mp-h" href="#f10-3"><i>3</i>Posiciones relativas</a><span class="mp-ks"><span class="mp-k">cortan</span><span class="mp-k">paralelas</span><span class="mp-k">coincidentes</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f10-1"><span class="hn">1</span>Vectores</h4><p>El vector de \(A(x_1,y_1)\) a \(B(x_2,y_2)\) es \(\vec{AB}=(x_2-x_1,\ y_2-y_1)\). Se suman componente a componente y se multiplican por un número multiplicando cada componente. El <b>módulo</b> \(|\vec v|=\sqrt{v_1^2+v_2^2}\) es su longitud (Pitágoras). La distancia entre A(1, 1) y B(5, 4) es \(\sqrt{16+9}=5\). El <b>punto medio</b> es la media de las coordenadas: \((3;\ 2,5)\).</p>
 <h4 id="f10-2"><span class="hn">2</span>Ecuaciones de la recta</h4><p>Una recta queda determinada por un punto y una dirección. Formas: <b>vectorial/paramétrica</b> \((x,y)=(x_0,y_0)+t(v_1,v_2)\); <b>punto-pendiente</b> \(y-y_0=m(x-x_0)\); <b>explícita</b> \(y=mx+n\); <b>general</b> \(Ax+By+C=0\). La recta que pasa por (1, 1) y (5, 4) tiene \(m=\frac34\): \(y-1=\frac34(x-1)\), o sea \(3x-4y+1=0\).</p>
 <h4 id="f10-3"><span class="hn">3</span>Posiciones relativas</h4><p>Dos rectas con distinta pendiente se <b>cortan</b> (el punto se obtiene resolviendo el sistema). Con la misma pendiente son <b>paralelas</b> o <b>coincidentes</b> (si además tienen un punto común). Son <b>perpendiculares</b> si \(m\cdot m'=-1\): la perpendicular a \(y=2x\) tiene pendiente \(-\frac12\).</p>

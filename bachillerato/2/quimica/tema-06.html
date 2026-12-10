@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#0891b2">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Definir y calcular la velocidad de reacción, obtener órdenes y constante de velocidad a partir de datos experimentales, y explicar con la teoría de colisiones el efecto de la temperatura, la concentración y los catalizadores.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Velocidad: \(v=-\frac1a\frac{d[A]}{dt}=\frac1c\frac{d[C]}{dt}\) (mol·L⁻¹·s⁻¹).</li><li>Ecuación de velocidad: \(v=k[A]^\alpha[B]^\beta\); los órdenes se obtienen de experimentos, no de los coeficientes.</li><li>Unidades de k: orden 1 s⁻¹; orden 2 L·mol⁻¹·s⁻¹.</li><li>Arrhenius: \(k=Ae^{-E_a/RT}\); \(\ln\frac{k_2}{k_1}=\frac{E_a}R\left(\frac1{T_1}-\frac1{T_2}\right)\).</li><li>Catalizador: baja \(E_a\), acelera en los dos sentidos, no cambia ΔH ni el equilibrio.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Algunas reacciones son instantáneas (una explosión) y otras tardan años (el óxido en una barandilla de La Manga). La cinética estudia lo rápido que ocurren y de qué depende.</p><p>Para reaccionar, las moléculas tienen que chocar con la orientación adecuada y con energía suficiente para superar una barrera, la energía de activación. Más concentración significa más choques; más temperatura, choques más energéticos.</p><p>Los catalizadores, como las enzimas de nuestro cuerpo o el catalizador del tubo de escape, abren un atajo con una barrera más baja.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Cinética química</div><ul class="mp-r"><li><a class="mp-h" href="#f6-1"><i>1</i>Velocidad y ecuación de velocidad</a></li><li><a class="mp-h" href="#f6-2"><i>2</i>Teoría de colisiones y Arrhenius</a></li><li><a class="mp-h" href="#f6-3"><i>3</i>Primer orden y semivida</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f6-1"><span class="hn">1</span>Velocidad y ecuación de velocidad</h4><div class="eqd">\[aA+bB\to cC\qquad v=-\frac1a\frac{d[A]}{dt}=k[A]^\alpha[B]^\beta\]</div><p>Para obtener el orden respecto de A, compara dos experimentos en los que solo cambie [A]: si al duplicar [A] la velocidad se multiplica por 4, el orden es 2.</p>
 <div class="box trap"><b>Cuidado</b> Los órdenes no coinciden en general con los coeficientes estequiométricos (solo en reacciones elementales).</div>
 <h4 id="f6-2"><span class="hn">2</span>Teoría de colisiones y Arrhenius</h4><div class="eqd">\[k=A\,e^{-E_a/RT}\qquad\ln\frac{k_2}{k_1}=\frac{E_a}{R}\left(\frac1{T_1}-\frac1{T_2}\right)\]</div><p>Factores: naturaleza de los reactivos, concentración, temperatura, superficie de contacto (polvo frente a trozo) y catalizadores.</p>

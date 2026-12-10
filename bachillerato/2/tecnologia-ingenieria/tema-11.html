@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Distinguir sistemas de control en lazo abierto y cerrado, identificar sus elementos, obtener la función de transferencia de diagramas de bloques, analizar la estabilidad de sistemas sencillos y calcular el error en régimen permanente.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Lazo abierto: la salida no influye en la acción (tostadora). Lazo cerrado: se mide la salida y se corrige (termostato).</li><li>Función de transferencia: G(s) = Salida(s)/Entrada(s), con condiciones iniciales nulas.</li><li>Realimentación negativa: M(s) = G(s)/(1 + G(s)·H(s)).</li><li>Estable si todos los polos (raíces del denominador de M) tienen parte real negativa.</li><li>Ganancia estática: M(0). Error a escalón unitario con H = 1: e = 1 − M(0).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un sistema de control hace que algo (temperatura, velocidad, nivel) alcance el valor que queremos.</p><p>Si mide lo que pasa y corrige, es de lazo cerrado; si no, de lazo abierto.</p><p>Los bloques se combinan como piezas: en serie se multiplican; con realimentación, una fórmula.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Sistemas de control</div><ul class="mp-r"><li><a class="mp-h" href="#f11-1"><i>1</i>Elementos de un sistema de control</a><span class="mp-ks"><span class="mp-k">Consigna</span><span class="mp-k">comparador</span><span class="mp-k">controlador</span></span></li><li><a class="mp-h" href="#f11-2"><i>2</i>Función de transferencia y bloques</a><span class="mp-ks"><span class="mp-k">función de transferencia</span><span class="mp-k">serie</span><span class="mp-k">paralelo</span></span></li><li><a class="mp-h" href="#f11-3"><i>3</i>Estabilidad</a><span class="mp-ks"><span class="mp-k">estable</span><span class="mp-k">polos</span><span class="mp-k">parte real negativa</span></span></li><li><a class="mp-h" href="#f11-4"><i>4</i>Respuesta y controladores</a><span class="mp-ks"><span class="mp-k">valor final</span><span class="mp-k">error estacionario</span><span class="mp-k">PI</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f11-1"><span class="hn">1</span>Elementos de un sistema de control</h4><p><b>Consigna</b> o referencia r(t) (lo que queremos), <b>comparador</b> (calcula el error e = r − b), <b>controlador</b> (decide la acción), <b>actuador</b> (motor, válvula, resistencia), <b>planta</b> o proceso (lo que se controla), <b>sensor o transductor</b> (mide la salida y la convierte en señal) y <b>perturbaciones</b>. En <b>lazo abierto</b> no hay sensor ni comparación: es sencillo y barato, pero no corrige perturbaciones (lavadora por tiempo, semáforo programado). En <b>lazo cerrado</b> la salida se realimenta: más preciso y robusto (climatización, control de crucero, riego por humedad del suelo en los invernaderos del Campo de Cartagena).</p>
 <h4 id="f11-2"><span class="hn">2</span>Función de transferencia y bloques</h4><p>Con la transformada de Laplace, las ecuaciones diferenciales del sistema se convierten en algebraicas y cada bloque se describe con su <b>función de transferencia</b> G(s) = C(s)/R(s). Reglas: bloques en <b>serie</b> se multiplican; en <b>paralelo</b> se suman (o restan); un lazo de <b>realimentación negativa</b> con G en la cadena directa y H en la de realimentación equivale a M = G/(1 + G·H) (con realimentación positiva, G/(1 − G·H)). Para simplificar diagramas complejos se trasladan puntos de suma y de bifurcación y se aplican estas reglas hasta tener un único bloque.</p>
 <h4 id="f11-3"><span class="hn">3</span>Estabilidad</h4><p>Un sistema es <b>estable</b> si ante una entrada acotada la salida queda acotada. Basta mirar los <b>polos</b> de la función de transferencia en lazo cerrado (raíces de la ecuación característica 1 + G·H = 0): si todos tienen <b>parte real negativa</b>, es estable; si alguno es positivo, inestable; si hay polos imaginarios puros, oscila (críticamente estable). La realimentación puede estabilizar un proceso inestable eligiendo bien la ganancia K, o desestabilizar uno estable si la ganancia es excesiva.</p>

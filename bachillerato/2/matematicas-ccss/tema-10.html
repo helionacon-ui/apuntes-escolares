@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -63,7 +63,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Construir e interpretar intervalos de confianza para la media (con σ conocida) y para la proporción, y calcular el tamaño de muestra necesario para un error dado.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Media: \(\bar x\pm z_{\alpha/2}\frac{\sigma}{\sqrt n}\). Proporción: \(\hat p\pm z_{\alpha/2}\sqrt{\frac{\hat p(1-\hat p)}{n}}\).</li><li>Valores críticos: 90 % → 1,645; 95 % → 1,96; 99 % → 2,575.</li><li>Error máximo \(E=z_{\alpha/2}\frac{\sigma}{\sqrt n}\); tamaño \(n\ge\left(\frac{z_{\alpha/2}\sigma}{E}\right)^2\) (redondea hacia arriba).</li><li>Más confianza → intervalo más ancho; más muestra → más estrecho.</li><li>El centro del intervalo es \(\bar x\) y la mitad de su amplitud es el error.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Con una muestra no podemos conocer la media exacta de la población, pero sí dar un intervalo en el que probablemente esté. «El gasto medio está entre 95,1 y 104,9 € con un 95 % de confianza» es un intervalo de confianza.</p><p>La confianza dice lo fiable que es el método: si lo repitiéramos con muchas muestras, el 95 % de los intervalos acertaría. A cambio de más confianza, el intervalo se ensancha; a cambio de una muestra mayor, se estrecha.</p><p>Las encuestas de los periódicos dan un «margen de error de ±3 puntos»: es exactamente la mitad de la amplitud de un intervalo de confianza para una proporción.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Intervalos de confianza</div><ul class="mp-r"><li><a class="mp-h" href="#f10-1"><i>1</i>Valor crítico</a></li><li><a class="mp-h" href="#f10-2"><i>2</i>Intervalo para la media</a></li><li><a class="mp-h" href="#f10-3"><i>3</i>Intervalo para la proporción</a></li><li><a class="mp-h" href="#f10-4"><i>4</i>Error y tamaño de la muestra</a><span class="mp-ks"><span class="mp-k">siempre hacia arriba</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f10-1"><span class="hn">1</span>Valor crítico</h4><p>Para una confianza \(1-\alpha\), \(z_{\alpha/2}\) deja un área \(1-\alpha\) en el centro, es decir, \(P(Z\le z_{\alpha/2})=1-\frac\alpha2\).</p>
 <p>95 %: \(1-\alpha/2=0{,}975\Rightarrow z=1{,}96\). 99 %: \(0{,}995\Rightarrow z\approx2{,}575\). 98 %: \(0{,}99\Rightarrow z\approx2{,}33\). 90 %: \(0{,}95\Rightarrow z=1{,}645\).</p>
 <h4 id="f10-2"><span class="hn">2</span>Intervalo para la media</h4><div class="eqd">\[\left(\bar x-z_{\alpha/2}\frac{\sigma}{\sqrt n},\ \bar x+z_{\alpha/2}\frac{\sigma}{\sqrt n}\right)\]</div><p>Requiere población normal o \(n\ge30\), y \(\sigma\) conocida (si no, con \(n\) grande se usa la desviación de la muestra).</p>

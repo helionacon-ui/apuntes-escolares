@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular reactancias, impedancia, intensidad, desfase y potencias activa, reactiva y aparente en circuitos RL, RC y RLC serie, la frecuencia de resonancia y la corrección del factor de potencia.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>v(t) = V₀·sen(ωt); valor eficaz V = V₀/√2; ω = 2πf (en España f = 50 Hz, V = 230 V).</li><li>X_L = ω·L; X_C = 1/(ω·C). Serie: Z = √(R² + (X_L − X_C)²); I = V/Z.</li><li>Desfase: tg φ = (X_L − X_C)/R; inductivo (φ > 0, I retrasada) o capacitivo (φ < 0).</li><li>P = V·I·cos φ (W); Q = V·I·sen φ (var); S = V·I (VA); S² = P² + Q².</li><li>Resonancia: X_L = X_C → f₀ = 1/(2π√(LC)); Z = R mínima, I máxima.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La corriente de los enchufes cambia de sentido 100 veces por segundo (50 ciclos).</p><p>Bobinas y condensadores se oponen a la alterna de forma distinta según la frecuencia.</p><p>Esa oposición total se llama impedancia y se calcula como un triángulo rectángulo.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Circuitos de corriente alterna</div><ul class="mp-r"><li><a class="mp-h" href="#f9-1"><i>1</i>Magnitudes de la alterna</a><span class="mp-ks"><span class="mp-k">valor máximo</span><span class="mp-k">frecuencia</span><span class="mp-k">periodo</span></span></li><li><a class="mp-h" href="#f9-2"><i>2</i>Receptores R, L y C</a><span class="mp-ks"><span class="mp-k">Resistencia</span><span class="mp-k">Bobina</span><span class="mp-k">Condensador</span></span></li><li><a class="mp-h" href="#f9-3"><i>3</i>Circuito RLC serie</a><span class="mp-ks"><span class="mp-k">inductivo</span><span class="mp-k">capacitivo</span><span class="mp-k">Resonancia</span></span></li><li><a class="mp-h" href="#f9-4"><i>4</i>Potencias y factor de potencia</a><span class="mp-ks"><span class="mp-k">Activa</span><span class="mp-k">Reactiva</span><span class="mp-k">Aparente</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f9-1"><span class="hn">1</span>Magnitudes de la alterna</h4><p>La tensión alterna senoidal es v(t) = V₀·sen(ωt + φ), con <b>valor máximo</b> V₀, <b>frecuencia</b> f (Hz), <b>periodo</b> T = 1/f y <b>pulsación</b> ω = 2πf. Los aparatos de medida dan el <b>valor eficaz</b> V = V₀/√2 (230 V en la red española, con V₀ ≈ 325 V). Las magnitudes se representan como <b>fasores</b> (vectores que giran) o como números complejos: Z = R + jX.</p>
 <h4 id="f9-2"><span class="hn">2</span>Receptores R, L y C</h4><p><b>Resistencia</b>: la intensidad está en fase con la tensión; consume potencia activa. <b>Bobina</b>: reactancia inductiva X_L = ωL (Ω); la intensidad se retrasa 90°; crece con la frecuencia. <b>Condensador</b>: reactancia capacitiva X_C = 1/(ωC); la intensidad se adelanta 90°; disminuye con la frecuencia. Ni la bobina ni el condensador ideales consumen energía: la almacenan y la devuelven (potencia reactiva).</p>
 <h4 id="f9-3"><span class="hn">3</span>Circuito RLC serie</h4><p>Impedancia Z = √(R² + (X_L − X_C)²), intensidad I = V/Z y desfase φ = arctg[(X_L − X_C)/R]. Si X_L > X_C el circuito es <b>inductivo</b> (la intensidad va retrasada); si X_C > X_L, <b>capacitivo</b>. Las tensiones en cada elemento son V_R = I·R, V_L = I·X_L y V_C = I·X_C, y se suman como vectores, no aritméticamente. <b>Resonancia</b>: cuando X_L = X_C, la impedancia es mínima (Z = R), la intensidad es máxima y el circuito se comporta como resistivo: f₀ = 1/(2π√(LC)). Es la base de la sintonía de radios.</p>

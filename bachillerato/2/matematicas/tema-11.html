@@ -11,21 +11,21 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular probabilidades en experimentos compuestos con diagramas de árbol y tablas de contingencia, usar la probabilidad condicionada y la independencia, y aplicar los teoremas de la probabilidad total y de Bayes.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Laplace: \(P(A)=\frac{\text{casos favorables}}{\text{casos posibles}}\) si todos son equiprobables.</li><li>\(P(A\cup B)=P(A)+P(B)-P(A\cap B)\); \(P(\bar A)=1-P(A)\).</li><li>\(P(A|B)=\frac{P(A\cap B)}{P(B)}\). Independientes \(\iff P(A\cap B)=P(A)P(B)\).</li><li>Probabilidad total: \(P(B)=\sum P(A_i)P(B|A_i)\).</li><li>Bayes: \(P(A_i|B)=\frac{P(A_i)P(B|A_i)}{P(B)}\): «vuelta atrás» en el árbol.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La probabilidad es un número entre 0 y 1 que mide lo esperable que es algo. Cuando todos los resultados son igual de probables, es tan sencillo como contar: casos favorables entre casos posibles.</p><p>La idea más importante del tema es que la información cambia las probabilidades. No es lo mismo la probabilidad de que llueva en Cartagena un día cualquiera que la de que llueva sabiendo que el cielo está completamente cubierto. Eso es la probabilidad condicionada.</p><p>El teorema de Bayes da la vuelta a la pregunta: si una muestra de agua del Mar Menor tiene exceso de nitratos, ¿de qué zona es más probable que venga? Es la forma matemática de razonar como un detective, de los efectos a las causas.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Probabilidad: condicionada, total y Bayes</div><ul class="mp-r"><li><a class="mp-h" href="#f11-1"><i>1</i>Sucesos y reglas básicas</a></li><li><a class="mp-h" href="#f11-2"><i>2</i>Probabilidad condicionada e independencia</a><span class="mp-ks"><span class="mp-k">independientes</span></span></li><li><a class="mp-h" href="#f11-3"><i>3</i>Diagramas de árbol y tablas de contingencia</a><span class="mp-ks"><span class="mp-k">producto</span><span class="mp-k">suma</span><span class="mp-k">Con o sin reemplazamiento</span></span></li><li><a class="mp-h" href="#f11-4"><i>4</i>Probabilidad total y teorema de Bayes</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f11-1"><span class="hn">1</span>Sucesos y reglas básicas</h4><p>\(A\cup B\) (ocurre alguno), \(A\cap B\) (ocurren los dos), \(\bar A\) (contrario). Leyes de De Morgan: \(\overline{A\cup B}=\bar A\cap\bar B\), \(\overline{A\cap B}=\bar A\cup\bar B\).</p>
 <div class="eqd">\[P(A\cup B)=P(A)+P(B)-P(A\cap B)\qquad P(\bar A)=1-P(A)\]</div>
 <p>Incompatibles: \(A\cap B=\varnothing\). No confundir con independientes.</p>

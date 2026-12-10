@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#57534e">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Distinguir los tipos de axonometría, calcular coeficientes y escalas axonométricas y dibujar piezas en isométrica y en caballera a partir de sus vistas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Axonometría ortogonal: proyección perpendicular sobre un plano oblicuo a los tres ejes; triángulo de trazas.</li><li>Isométrica: ángulos de 120° entre ejes; coeficiente de reducción 0,816 (√(2/3)) en los tres.</li><li>Dibujo isométrico: medidas sin reducir; la figura sale 1,22 veces mayor que la perspectiva.</li><li>Caballera: cara frontal en verdadera magnitud; eje y oblicuo (por ejemplo, a 135°) con coeficiente de reducción (0,5 es habitual).</li><li>Circunferencias: en isométrica se ven como elipses (se trazan con óvalos o por puntos).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una axonometría es un dibujo en «3D» que se puede medir: las tres direcciones del espacio se dibujan con ángulos y reducciones fijas.</p><p>La isométrica reparte igual las tres direcciones; la caballera deja la cara de delante sin deformar, como en los dibujos de muebles.</p><p>En la PAU suelen darte las vistas de una pieza y pedir su perspectiva.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Sistema axonométrico: isométrica, caballera y militar</div><ul class="mp-r"><li><a class="mp-h" href="#f10-1"><i>1</i>Fundamentos</a><span class="mp-ks"><span class="mp-k">axonometría ortogonal</span><span class="mp-k">triángulo de trazas</span><span class="mp-k">coeficiente de reducción</span></span></li><li><a class="mp-h" href="#f10-2"><i>2</i>Isométrica práctica</a><span class="mp-ks"><span class="mp-k">perspectiva isométrica</span><span class="mp-k">escala isométrica</span><span class="mp-k">dibujo isométrico</span></span></li><li><a class="mp-h" href="#f10-3"><i>3</i>Axonometrías oblicuas</a><span class="mp-ks"><span class="mp-k">perspectiva caballera</span><span class="mp-k">verdadera magnitud</span><span class="mp-k">coeficiente de reducción</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f10-1"><span class="hn">1</span>Fundamentos</h4><p>En la <b>axonometría ortogonal</b> se proyecta el triedro de referencia (ejes X, Y, Z) ortogonalmente sobre un plano que corta a los tres ejes; sus intersecciones forman el <b>triángulo de trazas</b>, cuyo ortocentro es la proyección del origen. Como los ejes están inclinados, las medidas se reducen: el <b>coeficiente de reducción</b> de cada eje es el coseno del ángulo que forma con el plano de cuadro. Cumplen u² + v² + w² = 2. Si los tres son iguales, <b>isométrica</b> (ejes a 120°, triángulo de trazas equilátero, coeficiente √(2/3) ≈ 0,816); si dos son iguales, <b>dimétrica</b>; si los tres distintos, <b>trimétrica</b>. Los coeficientes se obtienen gráficamente abatiendo los triángulos formados por dos ejes y el lado correspondiente del triángulo de trazas.</p>
 <h4 id="f10-2"><span class="hn">2</span>Isométrica práctica</h4><p>Se distingue la <b>perspectiva isométrica</b> (medidas multiplicadas por 0,816, con la <b>escala isométrica</b>) del <b>dibujo isométrico</b> (medidas en verdadera magnitud sobre los ejes, mucho más rápido; la pieza queda un 22 % mayor). Las líneas paralelas a los ejes se miden directamente; las no paralelas se trazan uniendo puntos obtenidos por coordenadas (método del <b>encajado</b>: primero el prisma envolvente, después se recorta). Las circunferencias situadas en planos paralelos a los coordenados se ven como <b>elipses</b>; en dibujo isométrico se aproximan con un <b>óvalo</b> de cuatro centros inscrito en el rombo que representa al cuadrado circunscrito.</p>
 <h4 id="f10-3"><span class="hn">3</span>Axonometrías oblicuas</h4><p>En la <b>perspectiva caballera</b>, el plano de cuadro es paralelo a un plano coordenado (XZ): las figuras frontales se ven en <b>verdadera magnitud</b> y el eje Y (de profundidad) se dibuja oblicuo, con un ángulo (habitualmente 135° respecto a X) y un <b>coeficiente de reducción</b> (0,5; 2/3; 3/4). Las circunferencias frontales son circunferencias. En la <b>perspectiva militar</b> (o planimétrica) el plano horizontal está en verdadera magnitud: se gira la planta y se levantan las alturas; es muy usada en arquitectura y urbanismo.</p>

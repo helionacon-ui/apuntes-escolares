@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Describir experimentos aleatorios y sucesos, calcular probabilidades con la regla de Laplace, tablas de contingencia y diagramas de árbol, y aplicar la probabilidad condicionada, el teorema de la probabilidad total y el de Bayes.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Laplace: \(P(A)=\frac{\text{favorables}}{\text{posibles}}\) (casos equiprobables).</li><li>\(P(A\cup B)=P(A)+P(B)-P(A\cap B)\); \(P(\bar A)=1-P(A)\).</li><li>\(P(A|B)=\frac{P(A\cap B)}{P(B)}\).</li><li>Independientes: \(P(A\cap B)=P(A)P(B)\).</li><li>Probabilidad total: suma de las ramas. Bayes: rama buscada / total.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un experimento es aleatorio si no se puede predecir su resultado: lanzar un dado, sacar una carta.</p><p>La probabilidad es un número entre 0 (imposible) y 1 (seguro).</p><p>Un diagrama de árbol organiza experimentos en varias etapas.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Probabilidad</div><ul class="mp-r"><li><a class="mp-h" href="#f11-1"><i>1</i>Sucesos y Laplace</a><span class="mp-ks"><span class="mp-k">espacio muestral</span><span class="mp-k">suceso</span><span class="mp-k">regla de Laplace</span></span></li><li><a class="mp-h" href="#f11-2"><i>2</i>Tablas de contingencia</a></li><li><a class="mp-h" href="#f11-3"><i>3</i>Probabilidad condicionada e independencia</a><span class="mp-ks"><span class="mp-k">independientes</span><span class="mp-k">con</span><span class="mp-k">sin</span></span></li><li><a class="mp-h" href="#f11-4"><i>4</i>Probabilidad total y Bayes</a><span class="mp-ks"><span class="mp-k">teorema de Bayes</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f11-1"><span class="hn">1</span>Sucesos y Laplace</h4><p>El <b>espacio muestral</b> \(E\) es el conjunto de resultados posibles; un <b>suceso</b> es un subconjunto. Operaciones: unión \(A\cup B\) (ocurre A o B), intersección \(A\cap B\) (ocurren los dos), contrario \(\bar A\). Si todos los resultados son igual de probables, <b>regla de Laplace</b>. En una urna con 3 bolas rojas y 5 azules, \(P(\text{roja})=\frac38\).</p>
 <h4 id="f11-2"><span class="hn">2</span>Tablas de contingencia</h4><p>Cuando se clasifica una población según dos características, una tabla de doble entrada da todas las probabilidades. Si de 200 alumnos de un instituto de Cartagena, 120 practican deporte y de ellos 70 son chicas, y hay 100 chicas en total, \(P(\text{deporte}|\text{chica})=\frac{70}{100}=0{,}7\) y \(P(\text{chica}|\text{deporte})=\frac{70}{120}\approx0{,}58\): no es lo mismo.</p>
 <h4 id="f11-3"><span class="hn">3</span>Probabilidad condicionada e independencia</h4><p>\(P(A|B)\) es la probabilidad de \(A\) sabiendo que ha ocurrido \(B\). Despejando: \(P(A\cap B)=P(B)\,P(A|B)\), que es lo que se hace al multiplicar a lo largo de una rama del árbol. Dos sucesos son <b>independientes</b> si saber uno no cambia la probabilidad del otro: \(P(A|B)=P(A)\). Sacar dos cartas <b>con</b> devolución da sucesos independientes; <b>sin</b> devolución, dependientes.</p>

@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Usar las razones trigonométricas de cualquier ángulo, reducir al primer cuadrante y resolver triángulos cualesquiera con los teoremas del seno y del coseno, también en problemas de medida reales.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(\mathrm{sen}\,\alpha=\frac{\text{opuesto}}{\text{hipotenusa}}\), \(\cos\alpha=\frac{\text{contiguo}}{\text{hipotenusa}}\), \(\tan\alpha=\frac{\mathrm{sen}\,\alpha}{\cos\alpha}\).</li><li>Fundamental: \(\mathrm{sen}^2\alpha+\cos^2\alpha=1\).</li><li>Radianes: \(180^\circ=\pi\) rad.</li><li>Seno: \(\frac{a}{\mathrm{sen}\,\alpha}=\frac{b}{\mathrm{sen}\,\beta}=\frac{c}{\mathrm{sen}\,\gamma}\). Coseno: \(a^2=b^2+c^2-2bc\cos\alpha\).</li><li>Área: \(S=\frac12 bc\,\mathrm{sen}\,\alpha\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La trigonometría relaciona los ángulos de un triángulo con la longitud de sus lados.</p><p>En un triángulo rectángulo basta con seno, coseno y tangente; en uno cualquiera, con los teoremas del seno y del coseno.</p><p>Con ella se miden distancias a las que no se puede llegar: la altura de un monte o la anchura de un puerto.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Trigonometría y resolución de triángulos</div><ul class="mp-r"><li><a class="mp-h" href="#f4-1"><i>1</i>Razones de cualquier ángulo</a><span class="mp-ks"><span class="mp-k">circunferencia goniométrica</span><span class="mp-k">radianes</span></span></li><li><a class="mp-h" href="#f4-2"><i>2</i>Reducción al primer cuadrante</a><span class="mp-ks"><span class="mp-k">suplementarios</span><span class="mp-k">opuestos</span></span></li><li><a class="mp-h" href="#f4-3"><i>3</i>Teoremas del seno y del coseno</a><span class="mp-ks"><span class="mp-k">Seno</span><span class="mp-k">Coseno</span></span></li><li><a class="mp-h" href="#f4-4"><i>4</i>Problemas de medida</a><span class="mp-ks"><span class="mp-k">método de la doble observación</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f4-1"><span class="hn">1</span>Razones de cualquier ángulo</h4><p>En la <b>circunferencia goniométrica</b> (radio 1), un ángulo \(\alpha\) determina un punto \((\cos\alpha,\mathrm{sen}\,\alpha)\). Así se definen las razones de cualquier ángulo y sus signos: en el 2.º cuadrante el seno es positivo y el coseno negativo; en el 3.º, los dos negativos; en el 4.º, coseno positivo. Ángulos notables: \(\mathrm{sen}\,30^\circ=\frac12\), \(\cos30^\circ=\frac{\sqrt3}{2}\), \(\mathrm{sen}\,45^\circ=\cos45^\circ=\frac{\sqrt2}{2}\). Los <b>radianes</b> miden el ángulo por el arco: \(180^\circ=\pi\), \(90^\circ=\frac\pi2\).</p>
 <h4 id="f4-2"><span class="hn">2</span>Reducción al primer cuadrante</h4><p>Las razones de cualquier ángulo se expresan con las de uno agudo: <b>suplementarios</b> \(\mathrm{sen}(180^\circ-\alpha)=\mathrm{sen}\,\alpha\), \(\cos(180^\circ-\alpha)=-\cos\alpha\); que difieren en 180°: \(\mathrm{sen}(180^\circ+\alpha)=-\mathrm{sen}\,\alpha\), \(\cos(180^\circ+\alpha)=-\cos\alpha\); <b>opuestos</b>: \(\mathrm{sen}(-\alpha)=-\mathrm{sen}\,\alpha\), \(\cos(-\alpha)=\cos\alpha\). Ejemplo: \(\cos 210^\circ=-\cos30^\circ=-\frac{\sqrt3}2\).</p>
 <h4 id="f4-3"><span class="hn">3</span>Teoremas del seno y del coseno</h4><p><b>Seno</b>: en todo triángulo, los lados son proporcionales a los senos de los ángulos opuestos. Se usa con dos ángulos y un lado, o con dos lados y el ángulo opuesto a uno de ellos (caso ambiguo: como \(\mathrm{sen}\,\beta=\mathrm{sen}(180^\circ-\beta)\), puede haber dos triángulos). <b>Coseno</b>: \(a^2=b^2+c^2-2bc\cos\alpha\), un Pitágoras generalizado; se usa con dos lados y el ángulo que forman, o con los tres lados. Recuerda que los tres ángulos suman 180°.</p>

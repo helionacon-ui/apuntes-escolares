@@ -11,21 +11,21 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Interpretar la integral definida como un área, calcularla con la regla de Barrow, usar el teorema fundamental del cálculo y hallar áreas de recintos limitados por una o dos curvas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(\int_a^bf(x)\,dx\): área con signo bajo la curva (lo de debajo del eje cuenta negativo).</li><li>Barrow: \(\int_a^bf=F(b)-F(a)\), con \(F\) cualquier primitiva.</li><li>TFC: si \(G(x)=\int_a^xf(t)\,dt\), entonces \(G'(x)=f(x)\).</li><li>Área con el eje: corta en los ceros de \(f\) y suma valores absolutos.</li><li>Área entre curvas: \(\int|f-g|\) entre los puntos de corte.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Calcular el área de un rectángulo es fácil. Pero ¿y el área de una playa con forma curva, como la de la Cala Cortina vista desde arriba? La idea de Arquímedes, perfeccionada siglos después, es partirla en rectángulos muy finos, sumar sus áreas y ver a qué número se acerca esa suma cuando los rectángulos son cada vez más estrechos.</p><p>Ese número es la integral definida. Lo sorprendente es que no hace falta sumar infinitos rectángulos: basta con una primitiva de la función, evaluada en los dos extremos y restada. Eso dice la regla de Barrow, y es lo que une las dos mitades del Análisis: derivar e integrar son operaciones inversas.</p><p>Con esa herramienta, calcular áreas se convierte en una receta: buscar dónde se cortan las curvas, decidir cuál va por encima y restar.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Integral definida y cálculo de áreas</div><ul class="mp-r"><li><a class="mp-h" href="#f10-1"><i>1</i>Definición y propiedades</a></li><li><a class="mp-h" href="#f10-2"><i>2</i>Teorema fundamental y regla de Barrow</a></li><li><a class="mp-h" href="#f10-3"><i>3</i>Área entre una curva y el eje OX</a></li><li><a class="mp-h" href="#f10-4"><i>4</i>Área entre dos curvas</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f10-1"><span class="hn">1</span>Definición y propiedades</h4><p>\(\int_a^bf(x)\,dx\) es el límite de las sumas de Riemann \(\sum f(x_i)\Delta x\) al hacer los rectángulos infinitamente finos. Toda función continua en \([a,b]\) es integrable.</p>
 <ul><li>\(\int_a^af=0\); \(\int_b^af=-\int_a^bf\).</li><li>\(\int_a^bf=\int_a^cf+\int_c^bf\).</li><li>Lineal: \(\int(\alpha f+\beta g)=\alpha\int f+\beta\int g\).</li></ul>
 <h4 id="f10-2"><span class="hn">2</span>Teorema fundamental y regla de Barrow</h4><p>Si \(f\) es continua, la función «área acumulada» \(G(x)=\int_a^xf(t)\,dt\) es derivable y \(G'(x)=f(x)\). Consecuencia:</p>

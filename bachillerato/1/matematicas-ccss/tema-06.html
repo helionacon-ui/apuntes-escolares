@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Reconocer, representar e interpretar funciones lineales, cuadráticas, de proporcionalidad inversa, exponenciales, logarítmicas y a trozos en contextos sociales, y estimar valores con interpolación lineal.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Dominio: valores de x permitidos; recorrido: valores de y que se obtienen.</li><li>Parábola \(y=ax^2+bx+c\): vértice en \(x_v=-\frac b{2a}\).</li><li>Exponencial \(y=C_0(1+r)^t\): crecimiento porcentual constante.</li><li>Interpolación lineal entre \((x_1,y_1)\) y \((x_2,y_2)\): \(y=y_1+\frac{y_2-y_1}{x_2-x_1}(x-x_1)\).</li><li>Funciones a trozos: tarifas, impuestos por tramos, precios por volumen.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una función relaciona dos magnitudes: a cada valor de una le corresponde uno de la otra.</p><p>Su gráfica permite ver de un vistazo si crece, si tiene máximos o si se estabiliza.</p><p>Interpolar es estimar un valor intermedio entre dos datos conocidos.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Funciones elementales e interpolación</div><ul class="mp-r"><li><a class="mp-h" href="#f6-1"><i>1</i>Conceptos básicos</a><span class="mp-ks"><span class="mp-k">dominio</span></span></li><li><a class="mp-h" href="#f6-2"><i>2</i>Familias de funciones</a><span class="mp-ks"><span class="mp-k">Lineales</span><span class="mp-k">Cuadráticas</span><span class="mp-k">Proporcionalidad inversa</span></span></li><li><a class="mp-h" href="#f6-3"><i>3</i>Funciones a trozos</a></li><li><a class="mp-h" href="#f6-4"><i>4</i>Interpolación lineal</a><span class="mp-ks"><span class="mp-k">extrapolar</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f6-1"><span class="hn">1</span>Conceptos básicos</h4><p>Una función asigna a cada \(x\) del <b>dominio</b> un único valor \(y=f(x)\). Se describen sus cortes con los ejes, intervalos de crecimiento y decrecimiento, máximos y mínimos, simetrías y tendencias. En contextos sociales el dominio suele estar limitado: no hay cantidades negativas de producto ni más horas que las del día.</p>
 <h4 id="f6-2"><span class="hn">2</span>Familias de funciones</h4><p><b>Lineales</b> \(y=mx+n\): coste de un taxi (bajada de bandera más precio por km). <b>Cuadráticas</b>: ingresos \(I(x)=x(50-x)\) con máximo en el vértice \(x=25\). <b>Proporcionalidad inversa</b> \(y=\frac kx\): tiempo para hacer un trabajo según el número de personas. <b>Exponenciales</b> \(y=C_0(1+r)^t\): poblaciones, capitales, contagios. <b>Logarítmicas</b>: escalas que crecen despacio (decibelios, escala de Richter).</p>
 <h4 id="f6-3"><span class="hn">3</span>Funciones a trozos</h4><p>Se definen con fórmulas distintas en cada intervalo. Ejemplo de tarifa de agua (inventada): cuota fija de 8 € más 1,20 €/m³ hasta 5 m³, 2,50 €/m³ de 5 a 10 y 4 €/m³ a partir de 10. El tramo más caro penaliza el consumo excesivo. El IRPF también funciona por tramos: cada parte del sueldo paga su porcentaje.</p>

@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -63,7 +63,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Plantear problemas de optimización con restricciones lineales, dibujar la región factible, hallar sus vértices y encontrar el máximo o el mínimo de la función objetivo.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Incógnitas \(x, y\); función objetivo \(F=ax+by\) (máx. o mín.); restricciones: inecuaciones lineales.</li><li>Cada inecuación es un semiplano: dibuja la recta y prueba un punto (el \((0,0)\) si no está en ella).</li><li>Región factible = intersección de todos los semiplanos.</li><li>El óptimo está en un vértice: evalúa \(F\) en todos.</li><li>Si dos vértices empatan, todo el lado entre ellos es solución (infinitas soluciones).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una cooperativa de Torre-Pacheco quiere decidir cuántas hectáreas plantar de lechuga y de alcachofa. No puede plantar lo que quiera: tiene un límite de tierra, de jornadas de trabajo y de lo que acepta el mercado. Dentro de esos límites, busca ganar lo máximo posible.</p><p>Eso es programación lineal: elegir la mejor opción entre todas las que cumplen unas condiciones. Las condiciones dibujan una zona del plano (la región factible) y la ganancia es una función que queremos hacer lo más grande (o el coste, lo más pequeño).</p><p>El gran descubrimiento es que la mejor opción siempre está en una esquina de esa zona. Así, en lugar de probar infinitos puntos, basta con probar unos pocos vértices.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Programación lineal</div><ul class="mp-r"><li><a class="mp-h" href="#f3-1"><i>1</i>Plantear el problema</a></li><li><a class="mp-h" href="#f3-2"><i>2</i>Región factible</a><span class="mp-ks"><span class="mp-k">acotada</span><span class="mp-k">no acotada</span></span></li><li><a class="mp-h" href="#f3-3"><i>3</i>Vértices</a></li><li><a class="mp-h" href="#f3-4"><i>4</i>Teorema fundamental y casos especiales</a><span class="mp-ks"><span class="mp-k">Infinitas soluciones</span><span class="mp-k">Región no acotada</span><span class="mp-k">Soluciones enteras</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f3-1"><span class="hn">1</span>Plantear el problema</h4><ol class="pasos"><li>Incógnitas con unidades: «\(x\) = n.º de …».</li><li>Función objetivo: lo que se gana o se gasta, \(F(x,y)=ax+by\). Di si es máximo o mínimo.</li><li>Restricciones: «como máximo» \(\le\), «al menos» \(\ge\), «no más que el doble» \(x\le2y\). No olvides \(x\ge0\), \(y\ge0\).</li></ol>
 <div class="box trap"><b>Cuidado</b> «Al menos el doble de \(x\) que de \(y\)» es \(x\ge2y\), no \(2x\ge y\). Comprueba con un ejemplo numérico.</div>
 <h4 id="f3-2"><span class="hn">2</span>Región factible</h4><p>Para cada restricción dibuja la recta (dos puntos, por ejemplo los cortes con los ejes) y decide el lado probando un punto. La región factible es lo que cumple todo; puede ser <b>acotada</b> (un polígono) o <b>no acotada</b>.</p>

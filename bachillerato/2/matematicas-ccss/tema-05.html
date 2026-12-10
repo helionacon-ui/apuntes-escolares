@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -63,7 +63,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular derivadas, interpretarlas como tasa de variación (coste o beneficio marginal) y usarlas para estudiar el crecimiento, los extremos, la recta tangente y problemas de optimización.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(f'(a)\) = pendiente de la tangente en \(a\) = rapidez de cambio.</li><li>\((x^n)'=nx^{n-1}\), \((e^{u})'=u'e^u\), \((\ln u)'=\frac{u'}{u}\); producto \(f'g+fg'\); cociente \(\frac{f'g-fg'}{g^2}\).</li><li>Crece si \(f'>0\), decrece si \(f'<0\). Extremos: \(f'=0\) y cambio de signo (o \(f''\neq0\)).</li><li>Tangente: \(y-f(a)=f'(a)(x-a)\).</li><li>Optimizar: función de una variable, derivar, igualar a 0, comprobar que es máx./mín. y responder con el contexto.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La derivada mide lo deprisa que cambia algo. Si \(B(x)\) es el beneficio de vender \(x\) unidades, \(B'(x)\) dice cuánto más se gana (o se pierde) al vender una unidad más: los economistas lo llaman beneficio marginal.</p><p>Cuando la derivada es positiva, la función sube; cuando es negativa, baja. Justo en la cima o en el fondo, la derivada vale cero: por eso igualar la derivada a cero sirve para encontrar máximos y mínimos.</p><p>Con esa idea se responden preguntas muy prácticas: cuántas unidades producir para ganar lo máximo, a qué hora hay más público en un concierto o qué precio maximiza los ingresos.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Derivadas y sus aplicaciones</div><ul class="mp-r"><li><a class="mp-h" href="#f5-1"><i>1</i>Reglas de derivación</a></li><li><a class="mp-h" href="#f5-2"><i>2</i>Monotonía y extremos</a></li><li><a class="mp-h" href="#f5-3"><i>3</i>Recta tangente y tasa de variación</a></li><li><a class="mp-h" href="#f5-4"><i>4</i>Optimización</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f5-1"><span class="hn">1</span>Reglas de derivación</h4><div class="eqd">\[(k)'=0\quad (x^n)'=nx^{n-1}\quad (e^x)'=e^x\quad (\ln x)'=\tfrac1x\quad (\sqrt x)'=\tfrac{1}{2\sqrt x}\]</div>
 <div class="eqd">\[(f\pm g)'=f'\pm g'\quad (fg)'=f'g+fg'\quad \left(\tfrac fg\right)'=\tfrac{f'g-fg'}{g^2}\quad (f(g(x)))'=f'(g(x))\,g'(x)\]</div>
 <h4 id="f5-2"><span class="hn">2</span>Monotonía y extremos</h4><ol class="pasos"><li>Dominio.</li><li>Calcula \(f'\) y resuelve \(f'(x)=0\) (y dónde no existe).</li><li>Haz una tabla de signos de \(f'\) en los intervalos.</li><li>Cambio de + a −: máximo; de − a +: mínimo. Calcula la \(y\) sustituyendo en \(f\) (no en \(f'\)).</li></ol>

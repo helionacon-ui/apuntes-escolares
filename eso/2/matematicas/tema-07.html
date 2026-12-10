@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Resolver sistemas lineales de dos ecuaciones por sustitución, igualación, reducción y gráficamente; clasificarlos y resolver sistemas no lineales sencillos y problemas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Sustitución: despejar una incógnita y sustituirla en la otra ecuación.</li><li>Igualación: despejar la misma incógnita en las dos e igualar.</li><li>Reducción: multiplicar para que una incógnita se cancele al sumar.</li><li>Gráficamente: cada ecuación lineal es una recta; la solución es el corte.</li><li>Sistemas no lineales: sustitución, y comprobar cada pareja.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un sistema son varias ecuaciones que se cumplen a la vez.</p><p>Con dos incógnitas necesitamos, en general, dos ecuaciones.</p><p>La solución es una pareja de valores (x, y) que cumple las dos.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Sistemas de ecuaciones</div><ul class="mp-r"><li><a class="mp-h" href="#f7-1"><i>1</i>Métodos</a><span class="mp-ks"><span class="mp-k">reducción</span><span class="mp-k">sustitución</span></span></li><li><a class="mp-h" href="#f7-2"><i>2</i>Clasificación</a><span class="mp-ks"><span class="mp-k">compatible determinado</span><span class="mp-k">compatible indeterminado</span><span class="mp-k">incompatible</span></span></li><li><a class="mp-h" href="#f7-3"><i>3</i>No lineales</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f7-1"><span class="hn">1</span>Métodos</h4><p>Para \(\begin{cases}x+y=6\\2x-y=3\end{cases}\): por <b>reducción</b>, sumando, \(3x=9\Rightarrow x=3\) e \(y=3\). Por <b>sustitución</b>, \(y=6-x\) y \(2x-(6-x)=3\Rightarrow x=3\). Elige el método según el sistema: si una incógnita ya está despejada o tiene coeficiente 1, sustitución; si los coeficientes son opuestos o fáciles de igualar, reducción.</p>
 <h4 id="f7-2"><span class="hn">2</span>Clasificación</h4><p>Un sistema lineal 2×2 puede ser <b>compatible determinado</b> (una solución, rectas secantes), <b>compatible indeterminado</b> (infinitas, la misma recta) o <b>incompatible</b> (ninguna, rectas paralelas). Se reconoce al resolver: si se llega a \(0=0\), indeterminado; a \(0=5\), incompatible.</p>
 <h4 id="f7-3"><span class="hn">3</span>No lineales</h4><p>Si aparecen \(x^2\), \(xy\)…, se suele despejar en la ecuación lineal y sustituir. \(\begin{cases}x+y=7\\xy=12\end{cases}\): \(y=7-x\), \(x(7-x)=12\Rightarrow x^2-7x+12=0\Rightarrow x=3\) o \(x=4\). Soluciones: \((3,4)\) y \((4,3)\).</p>

@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -63,7 +63,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Distinguir población y muestra, elegir una técnica de muestreo adecuada y usar la distribución de la media muestral y de la proporción muestral para calcular probabilidades.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Población: todos; muestra: los que se estudian. Debe ser representativa y elegida al azar.</li><li>Tipos: aleatorio simple, sistemático, estratificado (proporcional), por conglomerados.</li><li>Media muestral: \(\bar X\sim N\left(\mu,\frac{\sigma}{\sqrt n}\right)\) (si \(X\) es normal o \(n\ge30\)).</li><li>Proporción muestral: \(\hat p\sim N\left(p,\sqrt{\frac{p(1-p)}{n}}\right)\) si \(n\) es grande.</li><li>Teorema central del límite: con \(n\) grande, la media muestral es casi normal sea cual sea la población.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Para saber qué opinan los 1000 estudiantes de un instituto no hace falta preguntar a todos: basta con una muestra bien elegida. La estadística inferencial estudia cómo sacar conclusiones de la población a partir de la muestra, y con qué fiabilidad.</p><p>La muestra tiene que parecerse a la población. Si solo preguntas a los de Bachillerato, la opinión de los de 1º de ESO no estará representada: eso es un sesgo. Por eso se usan técnicas de muestreo, como repartir la muestra por cursos.</p><p>Si tomamos muchas muestras distintas, cada una tendrá una media algo diferente. Esas medias no son caóticas: se agrupan alrededor de la media real con una campana más estrecha. Esa regularidad es la que permite hacer estimaciones fiables.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Muestreo y distribuciones muestrales</div><ul class="mp-r"><li><a class="mp-h" href="#f9-1"><i>1</i>Población, muestra y sesgos</a><span class="mp-ks"><span class="mp-k">parámetro</span><span class="mp-k">estadístico</span></span></li><li><a class="mp-h" href="#f9-2"><i>2</i>Técnicas de muestreo</a><span class="mp-ks"><span class="mp-k">Aleatorio simple</span><span class="mp-k">Sistemático</span><span class="mp-k">Estratificado</span></span></li><li><a class="mp-h" href="#f9-3"><i>3</i>Distribución de la media muestral</a></li><li><a class="mp-h" href="#f9-4"><i>4</i>Distribución de la proporción muestral</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f9-1"><span class="hn">1</span>Población, muestra y sesgos</h4><p>Un <b>parámetro</b> describe la población (\(\mu\), \(\sigma\), \(p\)); un <b>estadístico</b> describe la muestra (\(\bar x\), \(\hat p\)). Una muestra está sesgada si algunos grupos tienen más probabilidad de salir que otros (encuestas solo por internet, voluntarios…).</p>
 <h4 id="f9-2"><span class="hn">2</span>Técnicas de muestreo</h4><ul><li><b>Aleatorio simple</b>: todos tienen la misma probabilidad (sorteo).</li><li><b>Sistemático</b>: se elige uno al azar y luego cada \(k=N/n\).</li><li><b>Estratificado</b>: se divide en grupos homogéneos (estratos) y se reparte la muestra, normalmente en proporción a su tamaño: \(n_i=n\cdot\frac{N_i}{N}\).</li><li><b>Por conglomerados</b>: se eligen al azar grupos enteros (aulas, barrios).</li></ul>
 <h4 id="f9-3"><span class="hn">3</span>Distribución de la media muestral</h4><div class="eqd">\[\bar X\sim N\left(\mu,\ \frac{\sigma}{\sqrt n}\right)\qquad Z=\frac{\bar X-\mu}{\sigma/\sqrt n}\]</div>

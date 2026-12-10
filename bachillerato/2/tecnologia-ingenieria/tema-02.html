@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Interpretar el diagrama tensión-deformación y calcular el módulo de Young, el límite elástico, la carga de rotura y el alargamiento; calcular durezas Brinell y Vickers y la resiliencia con el péndulo de Charpy.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Tracción: σ = F/S₀, ε = ΔL/L₀, E = σ/ε en la zona elástica (ley de Hooke).</li><li>Puntos del diagrama: límite de proporcionalidad, límite elástico, carga máxima (σR), rotura.</li><li>Brinell: HB = 2F / [πD(D − √(D² − d²))], F en kp, D y d en mm.</li><li>Vickers: HV = 1,854·F/d², d = media de las diagonales en mm.</li><li>Charpy: resiliencia ρ = m·g·(h − h′)/S, en J/cm² (o J/m²).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Para conocer un material se le hacen pruebas: se estira, se raya, se golpea.</p><p>El ensayo de tracción estira una probeta hasta romperla y registra la fuerza y el alargamiento.</p><p>El resultado es una gráfica: primero una recta (elástica) y después una curva (plástica).</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Ensayos de materiales</div><ul class="mp-r"><li><a class="mp-h" href="#f2-1"><i>1</i>El ensayo de tracción</a><span class="mp-ks"><span class="mp-k">probeta</span><span class="mp-k">elástica</span><span class="mp-k">plástica</span></span></li><li><a class="mp-h" href="#f2-2"><i>2</i>Ensayos de dureza</a><span class="mp-ks"><span class="mp-k">Brinell</span><span class="mp-k">Vickers</span><span class="mp-k">Rockwell</span></span></li><li><a class="mp-h" href="#f2-3"><i>3</i>Resiliencia y fatiga</a><span class="mp-ks"><span class="mp-k">péndulo de Charpy</span><span class="mp-k">resiliencia</span><span class="mp-k">fatiga</span></span></li><li><a class="mp-h" href="#f2-4"><i>4</i>Ensayos no destructivos</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f2-1"><span class="hn">1</span>El ensayo de tracción</h4><p>Una <b>probeta</b> normalizada de sección S₀ y longitud L₀ se estira en una máquina universal mientras se miden la fuerza F y el alargamiento ΔL. Se representa la tensión σ = F/S₀ frente a la deformación ε = ΔL/L₀. Zonas: <b>elástica</b> (recta: σ = E·ε; al quitar la carga la probeta recupera su longitud), <b>plástica</b> (deformación permanente; en algunos aceros aparece un escalón de fluencia), carga máxima o <b>resistencia a la tracción</b> σR y, tras la <b>estricción</b> (la sección se reduce en una zona), la <b>rotura</b>. El <b>alargamiento</b> A % = (Lf − L₀)/L₀ · 100 mide la ductilidad.</p>
 <h4 id="f2-2"><span class="hn">2</span>Ensayos de dureza</h4><p><b>Brinell</b>: una bola de acero templado de diámetro D se presiona con una fuerza F y se mide el diámetro d de la huella; la dureza es la fuerza entre el área del casquete: HB = 2F / [πD(D − √(D² − d²))] (F en kp, longitudes en mm). Se usa en materiales blandos o medios. <b>Vickers</b>: un penetrador de diamante en forma de pirámide cuadrada (136°); se miden las diagonales de la huella y HV = 1,854·F/d². Sirve para materiales muy duros y piezas finas. <b>Rockwell</b>: mide la profundidad de la huella y da la dureza en lectura directa (HRC con cono de diamante; HRB con bola). La forma de escribir el resultado indica las condiciones: «250 HB 10/3000» significa bola de 10 mm y 3000 kp.</p>
 <h4 id="f2-3"><span class="hn">3</span>Resiliencia y fatiga</h4><p>El <b>péndulo de Charpy</b> rompe de un golpe una probeta entallada. La energía absorbida es la diferencia de energía potencial del péndulo: E = m·g·(h − h′), y la <b>resiliencia</b>, esa energía dividida entre la sección de la entalla: ρ = E/S. Un material tenaz absorbe mucha energía; uno frágil, poca. Muchos aceros se vuelven frágiles a baja temperatura (transición dúctil-frágil), algo esencial en barcos. La <b>fatiga</b> es la rotura por cargas repetidas aunque sean menores que el límite elástico: ejes, alas de avión, bicicletas.</p>

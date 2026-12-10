@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#0284c7">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular el campo, el potencial y la energía potencial de sistemas de cargas puntuales, el trabajo para mover cargas y la velocidad que adquieren al acelerarse; comparar el campo eléctrico con el gravitatorio.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Coulomb: \(F=k\frac{|q_1q_2|}{r^2}\), \(k=9\cdot10^9\ \mathrm{N\,m^2/C^2}\). Iguales se repelen.</li><li>Campo: \(\vec E=k\frac{q}{r^2}\vec u_r\) (sale de las positivas y entra en las negativas).</li><li>Potencial: \(V=k\frac qr\) (escalar, con signo); se suman los de cada carga.</li><li>Trabajo del campo: \(W_{A\to B}=q(V_A-V_B)\); acelerar: \(|q|\Delta V=\frac12mv^2\).</li><li>Ley de Gauss: \(\Phi_E=\frac{Q_{int}}{\varepsilon_0}\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Frota un globo en el pelo y se queda pegado a la pared: has separado cargas. Las cargas del mismo signo se repelen y las de signo contrario se atraen, con una ley que se parece mucho a la de la gravedad.</p><p>Igual que en gravitación, cada carga crea un campo eléctrico a su alrededor. La diferencia es que aquí hay dos signos, así que las fuerzas pueden ser de atracción o de repulsión y los campos pueden anularse con más facilidad.</p><p>El potencial eléctrico es la «altura eléctrica»: una carga positiva cae de potenciales altos a bajos, como una pelota cuesta abajo. Las pilas y enchufes se miden en voltios, que son unidades de potencial.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Campo eléctrico</div><ul class="mp-r"><li><a class="mp-h" href="#f3-1"><i>1</i>Ley de Coulomb y campo eléctrico</a></li><li><a class="mp-h" href="#f3-2"><i>2</i>Potencial, energía y trabajo</a></li><li><a class="mp-h" href="#f3-3"><i>3</i>Ley de Gauss y comparación con la gravedad</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f3-1"><span class="hn">1</span>Ley de Coulomb y campo eléctrico</h4><div class="eqd">\[\vec F=k\frac{q_1q_2}{r^2}\vec u_r\qquad\vec E=\frac{\vec F}{q}=k\frac{Q}{r^2}\vec u_r\qquad k=\frac1{4\pi\varepsilon_0}\]</div><p>Con varias cargas, \(\vec E=\sum\vec E_i\) por componentes. Las líneas de campo salen de las positivas, llegan a las negativas y nunca se cortan.</p>
 <h4 id="f3-2"><span class="hn">2</span>Potencial, energía y trabajo</h4><div class="eqd">\[E_p=k\frac{qQ}{r}\qquad V=k\frac Qr\qquad W_{A\to B}=-\Delta E_p=q(V_A-V_B)\]</div>
 <p>Una carga positiva libre se mueve hacia potenciales menores; una negativa, hacia potenciales mayores. En ambos casos su energía potencial disminuye.</p>

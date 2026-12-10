@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Operar con números enteros respetando la regla de los signos y la jerarquía, aplicar los criterios de divisibilidad, descomponer en factores primos y calcular el m.c.m. y el m.c.d. para resolver problemas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Regla de los signos: \((+)(+)=+\), \((-)(-)=+\), \((+)(-)=-\).</li><li>Jerarquía: paréntesis, potencias, multiplicaciones y divisiones, sumas y restas.</li><li>Criterios: entre 2 (par), entre 3 (suma de cifras), entre 5 (0 o 5), entre 10 (0).</li><li>m.c.m.: factores comunes y no comunes al mayor exponente.</li><li>m.c.d.: solo factores comunes al menor exponente.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Los negativos aparecen en temperaturas bajo cero, deudas o plantas de un garaje.</p><p>Un número primo solo se puede dividir de forma exacta entre 1 y entre él mismo.</p><p>¿Cuándo vuelven a coincidir dos autobuses? Eso es un m.c.m.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Números enteros y divisibilidad</div><ul class="mp-r"><li><a class="mp-h" href="#f1-1"><i>1</i>Números enteros</a><span class="mp-ks"><span class="mp-k">sumar</span><span class="mp-k">Restar</span><span class="mp-k">multiplicar o dividir</span></span></li><li><a class="mp-h" href="#f1-2"><i>2</i>Divisibilidad</a><span class="mp-ks"><span class="mp-k">múltiplo</span><span class="mp-k">divisor</span><span class="mp-k">primo</span></span></li><li><a class="mp-h" href="#f1-3"><i>3</i>m.c.m. y m.c.d.</a><span class="mp-ks"><span class="mp-k">m.c.m</span><span class="mp-k">repite y coincide</span><span class="mp-k">m.c.d</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f1-1"><span class="hn">1</span>Números enteros</h4><p>Los enteros \(\mathbb Z\) son los naturales, sus opuestos y el cero: \(\dots,-2,-1,0,1,2,\dots\). Para <b>sumar</b> dos de igual signo, se suman y se deja el signo; de distinto signo, se restan y se pone el signo del de mayor valor absoluto. <b>Restar</b> es sumar el opuesto: \(4-(-3)=4+3=7\). Al <b>multiplicar o dividir</b> se aplica la regla de los signos. Ejemplo con jerarquía: \(-2\cdot(3-5)^2+8:(-4)=-2\cdot4-2=-10\).</p>
 <h4 id="f1-2"><span class="hn">2</span>Divisibilidad</h4><p>\(a\) es <b>múltiplo</b> de \(b\) si \(a=b\cdot k\); entonces \(b\) es <b>divisor</b> de \(a\). Un número es <b>primo</b> si solo tiene dos divisores (el 1 no es primo) y <b>compuesto</b> si tiene más. Todo número compuesto se descompone de forma única en factores primos: \(360=2^3\cdot3^2\cdot5\). Para hacerlo, divide entre 2, 3, 5, 7… mientras se pueda.</p>
 <h4 id="f1-3"><span class="hn">3</span>m.c.m. y m.c.d.</h4><p>Con \(12=2^2\cdot3\) y \(18=2\cdot3^2\): \(\text{m.c.m.}=2^2\cdot3^2=36\) y \(\text{m.c.d.}=2\cdot3=6\). Se cumple \(\text{m.c.m.}\cdot\text{m.c.d.}=12\cdot18\). Usa el <b>m.c.m.</b> cuando algo se <b>repite y coincide</b> (autobuses, faros, turnos) y el <b>m.c.d.</b> cuando hay que <b>repartir en partes iguales lo más grandes posible</b> (cortar cintas, hacer lotes).</p>

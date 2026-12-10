@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular intereses simples y compuestos, comparar productos con la TAE, entender la inflación y calcular cuotas de préstamos y planes de ahorro.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Simple: \(C_f=C_0(1+i\,t)\). Compuesto: \(C_f=C_0(1+i)^t\).</li><li>Con \(n\) periodos al año: \(C_f=C_0\left(1+\frac in\right)^{nt}\).</li><li>TAE \(=\left(1+\frac in\right)^n-1\): permite comparar ofertas.</li><li>Cuota de un préstamo (sistema francés): \(a=\frac{C\cdot i}{1-(1+i)^{-n}}\).</li><li>Inflación: el dinero pierde poder adquisitivo; valor real = valor nominal / índice de precios.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">El interés es lo que te paga el banco por guardar tu dinero, o lo que pagas tú si te presta.</p><p>En el interés compuesto, los intereses se suman al capital y producen nuevos intereses.</p><p>Un préstamo se devuelve en cuotas iguales que incluyen una parte de intereses y otra de capital.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Matemática financiera</div><ul class="mp-r"><li><a class="mp-h" href="#f2-1"><i>1</i>Interés simple y compuesto</a><span class="mp-ks"><span class="mp-k">interés simple</span><span class="mp-k">compuesto</span></span></li><li><a class="mp-h" href="#f2-2"><i>2</i>Tipos nominales y TAE</a><span class="mp-ks"><span class="mp-k">TAE</span></span></li><li><a class="mp-h" href="#f2-3"><i>3</i>Préstamos y ahorro</a><span class="mp-ks"><span class="mp-k">plan de ahorro</span></span></li><li><a class="mp-h" href="#f2-4"><i>4</i>Inflación y valor real</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f2-1"><span class="hn">1</span>Interés simple y compuesto</h4><p>En el <b>interés simple</b>, los intereses se calculan siempre sobre el capital inicial: 3000 € al 4 % anual durante 2 años generan \(3000\cdot0{,}04\cdot2=240\) €. En el <b>compuesto</b>, se acumulan: 5000 € al 3 % durante 4 años dan \(5000\cdot1{,}03^4=5627{,}54\) €. Para despejar el tiempo se usan logaritmos: ¿cuándo se duplica un capital al 5 %? \(1{,}05^t=2\Rightarrow t=\frac{\ln2}{\ln1{,}05}\approx14{,}2\) años.</p>
 <h4 id="f2-2"><span class="hn">2</span>Tipos nominales y TAE</h4><p>Los bancos anuncian un tipo nominal anual (TIN) pero pueden liquidar intereses cada mes. Al 3 % nominal con capitalización mensual, cada mes se aplica el 0,25 % y al cabo del año el capital crece \((1{,}0025)^{12}-1=3{,}04\,\%\): esa es la <b>TAE</b> (tasa anual equivalente), que incluye también comisiones y es la que debe compararse entre ofertas.</p>
 <h4 id="f2-3"><span class="hn">3</span>Préstamos y ahorro</h4><p>En un préstamo con cuotas constantes (sistema francés), la cuota es \(a=\frac{C\,i}{1-(1+i)^{-n}}\), con \(i\) el tipo por periodo y \(n\) el número de cuotas. Una hipoteca de 120 000 € a 25 años al 3 % anual (0,25 % mensual, 300 cuotas) da una cuota de 569,05 €; en total se pagan unos 50 716 € de intereses. Al principio las cuotas son casi todo intereses; al final, casi todo capital. Para un <b>plan de ahorro</b> con aportaciones \(a\) al final de cada periodo, el capital final es \(a\frac{(1+i)^n-1}{i}\).</p>

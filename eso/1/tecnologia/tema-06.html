@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#475569">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Identificar los componentes electrónicos básicos y su función, leer el código de colores de las resistencias, calcular la resistencia de protección de un LED y montar circuitos con sensores.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Resistencia: limita la corriente. Código de colores: 2 cifras + ceros + tolerancia.</li><li>LED y diodo: solo conducen en un sentido (ánodo +, cátodo −).</li><li>Resistencia del LED: R = (V fuente − V LED) / I.</li><li>Sensores: LDR (luz), termistor (temperatura), pulsador, ultrasonidos.</li><li>Transistor: con poca corriente en la base controla una mayor.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La electrónica controla la electricidad con componentes pequeños.</p><p>Está en el móvil, en los semáforos y en la lavadora.</p><p>Con unos pocos componentes puedes hacer una luz que se enciende sola de noche.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Electrónica: componentes y sensores</div><ul class="mp-r"><li><a class="mp-h" href="#f6-1"><i>1</i>Componentes pasivos</a><span class="mp-ks"><span class="mp-k">resistencia</span><span class="mp-k">código de colores</span><span class="mp-k">condensador</span></span></li><li><a class="mp-h" href="#f6-2"><i>2</i>Diodos, LED y transistores</a><span class="mp-ks"><span class="mp-k">diodo</span><span class="mp-k">LED</span><span class="mp-k">resistencia de protección</span></span></li><li><a class="mp-h" href="#f6-3"><i>3</i>Sensores</a><span class="mp-ks"><span class="mp-k">LDR</span><span class="mp-k">termistor NTC</span><span class="mp-k">ultrasonidos</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f6-1"><span class="hn">1</span>Componentes pasivos</h4><p>La <b>resistencia</b> limita la corriente; su valor se lee con el <b>código de colores</b>: las dos primeras bandas son cifras, la tercera el número de ceros y la cuarta la tolerancia (oro ±5 %). Una resistencia marrón-negro-rojo vale 10 y dos ceros: 1000 Ω = 1 kΩ. El <b>condensador</b> almacena carga durante un tiempo; sirve para temporizar.</p>
 <h4 id="f6-2"><span class="hn">2</span>Diodos, LED y transistores</h4><p>El <b>diodo</b> solo deja pasar la corriente en un sentido. El <b>LED</b> es un diodo que emite luz; la pata larga es el ánodo (+). Siempre necesita una <b>resistencia de protección</b>: R = (V fuente − V LED) / I. El <b>transistor</b> funciona como un interruptor controlado: una pequeña corriente en la base permite el paso de otra mucho mayor entre colector y emisor; así, un sensor débil puede encender un motor.</p>
 <h4 id="f6-3"><span class="hn">3</span>Sensores</h4><p>Convierten una magnitud física en señal eléctrica: la <b>LDR</b> baja su resistencia con la luz; el <b>termistor NTC</b> la baja con el calor; el sensor de <b>ultrasonidos</b> mide distancias; el <b>pulsador</b> y el final de carrera detectan contacto. Unidos a un transistor o a una placa programable, permiten sistemas automáticos como una farola que se enciende al anochecer.</p>

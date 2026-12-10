@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#0284c7">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular fuerzas y campos gravitatorios de una o varias masas usando vectores, aplicar las leyes de Kepler y explicar por qué el momento angular de un planeta se conserva.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Newton: \(F=G\dfrac{Mm}{r^2}\), siempre atractiva, \(G=6{,}67\cdot10^{-11}\ \mathrm{N\,m^2/kg^2}\).</li><li>Campo: \(\vec g=-G\dfrac{M}{r^2}\vec u_r\); \(\vec F=m\vec g\).</li><li>Varias masas: suma <b>vectorial</b> de los campos (principio de superposición).</li><li>Kepler: órbitas elípticas, áreas iguales en tiempos iguales, \(T^2\propto r^3\).</li><li>Fuerza central ⇒ \(\vec L=\vec r\times m\vec v\) constante ⇒ \(r_Pv_P=r_Av_A\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Todo lo que tiene masa atrae a todo lo demás. La fuerza es diminuta entre dos personas, pero enorme entre la Tierra y la Luna, porque depende del producto de las masas.</p><p>En lugar de pensar en fuerzas entre parejas, la física usa el campo: la Tierra «modifica» el espacio a su alrededor y cualquier masa que llegue allí siente una fuerza. El campo \(g\) es la fuerza por cada kilogramo.</p><p>Kepler descubrió, mirando datos de Marte, tres reglas de los planetas. Newton demostró que salen de su ley de gravitación. Con ellas se calcula el año de cualquier planeta sabiendo su distancia al Sol.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Gravitación universal y campo gravitatorio</div><ul class="mp-r"><li><a class="mp-h" href="#f1-1"><i>1</i>Ley de gravitación universal</a></li><li><a class="mp-h" href="#f1-2"><i>2</i>Intensidad del campo gravitatorio</a></li><li><a class="mp-h" href="#f1-3"><i>3</i>Leyes de Kepler y momento angular</a><span class="mp-ks"><span class="mp-k">central</span><span class="mp-k">centro</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f1-1"><span class="hn">1</span>Ley de gravitación universal</h4><div class="eqd">\[\vec F_{12}=-G\frac{m_1m_2}{r^2}\vec u_r\]</div><p>\(\vec u_r\) va de la masa que atrae a la atraída; el signo menos indica atracción. Las fuerzas entre dos cuerpos son iguales y opuestas (acción y reacción).</p>
 <h4 id="f1-2"><span class="hn">2</span>Intensidad del campo gravitatorio</h4><div class="eqd">\[\vec g=\frac{\vec F}{m}=-G\frac{M}{r^2}\vec u_r\qquad g_0=G\frac{M_T}{R_T^2}\approx9{,}8\ \mathrm{m/s^2}\]</div>
 <p>A una altura \(h\): \(g=g_0\left(\frac{R_T}{R_T+h}\right)^2\). Con varias masas se dibuja cada vector y se suman por componentes.</p>

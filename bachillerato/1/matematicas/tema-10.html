@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular límites en un punto y en el infinito resolviendo indeterminaciones, hallar asíntotas y estudiar la continuidad de una función, también a trozos.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(\lim_{x\to a}f(x)=L\) si los límites laterales existen y valen \(L\).</li><li>Continua en \(a\): existe \(f(a)\), existe el límite y coinciden.</li><li>Asíntota vertical \(x=a\) si \(\lim_{x\to a}f=\pm\infty\); horizontal \(y=L\) si \(\lim_{x\to\pm\infty}f=L\).</li><li>Cociente de polinomios en \(\infty\): grado mayor arriba → \(\infty\); igual → cociente de coeficientes; mayor abajo → 0.</li><li>\(\lim_{x\to\infty}\left(1+\frac1x\right)^x=e\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">El límite dice a qué valor se acerca una función cuando x se acerca a un número, aunque la función no esté definida justo ahí.</p><p>Una función es continua si su gráfica se dibuja sin levantar el lápiz.</p><p>Las asíntotas son rectas a las que la gráfica se pega sin llegar a tocarlas.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Límites y continuidad</div><ul class="mp-r"><li><a class="mp-h" href="#f10-1"><i>1</i>Límite en un punto</a><span class="mp-ks"><span class="mp-k">límites laterales</span></span></li><li><a class="mp-h" href="#f10-2"><i>2</i>Indeterminaciones</a></li><li><a class="mp-h" href="#f10-3"><i>3</i>Asíntotas</a><span class="mp-ks"><span class="mp-k">Verticales</span><span class="mp-k">Horizontales</span><span class="mp-k">Oblicuas</span></span></li><li><a class="mp-h" href="#f10-4"><i>4</i>Continuidad</a><span class="mp-ks"><span class="mp-k">evitable</span><span class="mp-k">de salto</span><span class="mp-k">de salto infinito</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f10-1"><span class="hn">1</span>Límite en un punto</h4><p>\(\lim_{x\to a}f(x)=L\) significa que \(f(x)\) se acerca a \(L\) tanto como queramos al tomar \(x\) suficientemente cerca de \(a\). Los <b>límites laterales</b> se toman por la izquierda (\(a^-\)) y por la derecha (\(a^+\)); el límite existe si coinciden. En funciones elementales basta sustituir si el resultado tiene sentido: \(\lim_{x\to1}(x^2+3)=4\). Si sale \(\frac k0\), el límite es infinito y hay que mirar el signo a cada lado.</p>
 <h4 id="f10-2"><span class="hn">2</span>Indeterminaciones</h4><p>\(\frac00\): se factoriza y simplifica, \(\lim_{x\to2}\frac{x^2-4}{x-2}=\lim_{x\to2}(x+2)=4\); con raíces, se multiplica por el conjugado. \(\frac\infty\infty\) en cocientes de polinomios: se comparan grados, \(\lim_{x\to\infty}\frac{3x^2+1}{2x^2-x}=\frac32\). \(\infty-\infty\): se opera; con raíces, conjugado: \(\lim_{x\to\infty}(\sqrt{x^2+x}-x)=\lim\frac{x}{\sqrt{x^2+x}+x}=\frac12\). \(1^\infty\): \(\lim f^g=e^{\lim g\,(f-1)}\).</p>
 <h4 id="f10-3"><span class="hn">3</span>Asíntotas</h4><p><b>Verticales</b>: en los puntos que anulan el denominador y no el numerador. <b>Horizontales</b>: \(y=L\) si \(\lim_{x\to\pm\infty}f(x)=L\). <b>Oblicuas</b> \(y=mx+n\): en cocientes donde el grado de arriba supera en uno al de abajo; \(m=\lim\frac{f(x)}x\), \(n=\lim(f(x)-mx)\). Una función no puede tener horizontal y oblicua por el mismo lado.</p>

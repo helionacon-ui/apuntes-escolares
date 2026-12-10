@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -67,7 +67,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Relacionar la estructura interna de los materiales con sus propiedades, interpretar los ensayos de tracción, dureza y resiliencia, calcular tensiones y alargamientos sencillos y elegir el material adecuado para una pieza con criterios técnicos, económicos y ambientales.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Tensión σ = F / S (en MPa = N/mm²). Deformación unitaria ε = ΔL / L₀.</li><li>Zona elástica: ley de Hooke σ = E · ε (E es el módulo de Young).</li><li>Límite elástico: a partir de él la deformación es permanente. Resistencia a la tracción: tensión máxima.</li><li>Dureza: resistencia a ser rayado o penetrado (Brinell, Vickers, Rockwell). Tenacidad: energía antes de romper (Charpy).</li><li>Elegir material = propiedades necesarias + fabricación posible + coste + reciclado.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Cada material se comporta distinto: el acero aguanta cargas enormes, el vidrio se rompe de un golpe, el plástico se dobla.</p><p>Esas diferencias vienen de cómo están unidos sus átomos.</p><p>Para comparar materiales se hacen ensayos normalizados: estirar, rayar o golpear una probeta.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Materiales: propiedades, ensayos y selección</div><ul class="mp-r"><li><a class="mp-h" href="#f3-1"><i>1</i>Estructura y propiedades</a><span class="mp-ks"><span class="mp-k">metales</span><span class="mp-k">dúctiles</span><span class="mp-k">maleables</span></span></li><li><a class="mp-h" href="#f3-2"><i>2</i>Propiedades que importan</a><span class="mp-ks"><span class="mp-k">Mecánicas</span><span class="mp-k">Térmicas</span><span class="mp-k">Eléctricas</span></span></li><li><a class="mp-h" href="#f3-3"><i>3</i>El ensayo de tracción</a><span class="mp-ks"><span class="mp-k">tensión-deformación</span><span class="mp-k">elástica</span><span class="mp-k">módulo de Young</span></span></li><li><a class="mp-h" href="#f3-4"><i>4</i>Dureza, resiliencia y selección</a><span class="mp-ks"><span class="mp-k">dureza</span><span class="mp-k">Brinell</span><span class="mp-k">Vickers</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f3-1"><span class="hn">1</span>Estructura y propiedades</h4><p>Los <b>metales</b> tienen enlace metálico (una «nube» de electrones compartidos): conducen la electricidad y el calor y se deforman sin romperse (son <b>dúctiles</b> y <b>maleables</b>). Sus átomos se ordenan en redes cristalinas, y las <b>aleaciones</b> (acero = hierro + carbono; latón = cobre + cinc) mejoran sus propiedades. Los <b>cerámicos</b> y vidrios, con enlaces iónicos o covalentes, son duros, aislantes y aguantan altas temperaturas, pero son <b>frágiles</b>. Los <b>polímeros</b> son cadenas largas de carbono: termoplásticos (se ablandan con el calor y se reciclan fundiéndolos), termoestables (no se funden) y elastómeros (elásticos como la goma). Los <b>materiales compuestos</b> combinan una matriz y un refuerzo.</p>
 <h4 id="f3-2"><span class="hn">2</span>Propiedades que importan</h4><p><b>Mecánicas</b>: resistencia, elasticidad, plasticidad, dureza, tenacidad (lo contrario de fragilidad), fatiga (rotura por cargas repetidas). <b>Térmicas</b>: conductividad, dilatación, temperatura de fusión. <b>Eléctricas</b>: conductores, semiconductores y aislantes. <b>Químicas</b>: resistencia a la corrosión y a la oxidación (clave junto al mar: en el puerto de Cartagena el acero se pinta o se galvaniza, y en los barcos se usan aceros y aleaciones resistentes al agua salada). <b>Ecológicas</b>: si es reciclable, renovable, tóxico, y cuánta energía costó producirlo.</p>
 <h4 id="f3-3"><span class="hn">3</span>El ensayo de tracción</h4><p>Se estira una probeta normalizada hasta romperla y se registra la fuerza y el alargamiento. Con ellos se dibuja la curva <b>tensión-deformación</b>: σ = F / S₀ y ε = ΔL / L₀. Primero hay una zona <b>elástica</b> recta, donde σ = E · ε (ley de Hooke) y la probeta recupera su longitud al descargar; la pendiente es el <b>módulo de Young</b> E (unos 210 GPa en el acero, unos 70 GPa en el aluminio). Al superar el <b>límite elástico</b> empieza la zona <b>plástica</b>: la deformación ya es permanente. La tensión máxima es la <b>resistencia a la tracción</b>; después la probeta se estrecha (estricción) y rompe. En el diseño se trabaja con una <b>tensión admisible</b> = límite elástico / coeficiente de seguridad.</p>

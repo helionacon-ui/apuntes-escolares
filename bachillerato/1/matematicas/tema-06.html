@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Operar con vectores en coordenadas, expresar un vector como combinación lineal de una base y usar el producto escalar para calcular módulos, ángulos, proyecciones y perpendicularidad.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(\vec{AB}=B-A\). Punto medio de \(AB\): \(\left(\frac{a_1+b_1}2,\frac{a_2+b_2}2\right)\).</li><li>\(|\vec u|=\sqrt{u_1^2+u_2^2}\).</li><li>\(\vec u\cdot\vec v=u_1v_1+u_2v_2=|\vec u||\vec v|\cos\alpha\).</li><li>\(\vec u\perp\vec v\iff\vec u\cdot\vec v=0\). Un perpendicular a \((a,b)\) es \((-b,a)\).</li><li>Paralelos: coordenadas proporcionales, \(\frac{u_1}{v_1}=\frac{u_2}{v_2}\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un vector es una flecha: tiene longitud (módulo), dirección y sentido.</p><p>En coordenadas, un vector se escribe como (x, y): cuánto avanza a la derecha y cuánto sube.</p><p>El producto escalar de dos vectores da un número que dice si son perpendiculares y qué ángulo forman.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Vectores en el plano</div><ul class="mp-r"><li><a class="mp-h" href="#f6-1"><i>1</i>Vectores y operaciones</a></li><li><a class="mp-h" href="#f6-2"><i>2</i>Bases y combinación lineal</a><span class="mp-ks"><span class="mp-k">base</span><span class="mp-k">ortonormal</span></span></li><li><a class="mp-h" href="#f6-3"><i>3</i>Producto escalar</a><span class="mp-ks"><span class="mp-k">ángulo</span><span class="mp-k">módulo</span><span class="mp-k">proyección</span></span></li><li><a class="mp-h" href="#f6-4"><i>4</i>Aplicaciones geométricas</a><span class="mp-ks"><span class="mp-k">número</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f6-1"><span class="hn">1</span>Vectores y operaciones</h4><p>El vector \(\vec{AB}\) va de \(A\) a \(B\) y sus coordenadas son \(B-A\). Con \(A(1,2)\) y \(B(4,6)\), \(\vec{AB}=(3,4)\) y \(|\vec{AB}|=5\). La suma se hace coordenada a coordenada (regla del paralelogramo) y el producto por un número \(k\) estira el vector (\(|k|>1\)), lo encoge (\(|k|<1\)) o le cambia el sentido (\(k<0\)).</p>
 <h4 id="f6-2"><span class="hn">2</span>Bases y combinación lineal</h4><p>Dos vectores no paralelos forman una <b>base</b> del plano: cualquier vector se escribe como \(\vec w=a\vec u+b\vec v\) de una sola manera. Para hallar \(a\) y \(b\) se plantea un sistema. La base canónica es \(\vec i=(1,0)\), \(\vec j=(0,1)\): \((3,-2)=3\vec i-2\vec j\). Una base es <b>ortonormal</b> si sus vectores son perpendiculares y de módulo 1.</p>
 <h4 id="f6-3"><span class="hn">3</span>Producto escalar</h4><p>\(\vec u\cdot\vec v=|\vec u||\vec v|\cos\alpha\), y en base ortonormal \(\vec u\cdot\vec v=u_1v_1+u_2v_2\). Es positivo si el ángulo es agudo, cero si son perpendiculares y negativo si es obtuso. Sirve para: el <b>ángulo</b> \(\cos\alpha=\frac{\vec u\cdot\vec v}{|\vec u||\vec v|}\); el <b>módulo</b> \(|\vec u|=\sqrt{\vec u\cdot\vec u}\); la <b>proyección</b> de \(\vec u\) sobre \(\vec v\), \(\frac{\vec u\cdot\vec v}{|\vec v|}\). En Física, el trabajo de una fuerza es \(W=\vec F\cdot\vec d\).</p>

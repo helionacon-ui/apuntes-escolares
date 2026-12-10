@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#047857">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular e interpretar la elasticidad precio de la demanda, la elasticidad renta y la cruzada, relacionarlas con el ingreso de las empresas y la recaudación de impuestos, y aplicarlas a decisiones reales.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Elasticidad precio: E = (ΔQ / Q) / (Δp / p) = % de cambio en la cantidad / % de cambio en el precio.</li><li>|E| > 1 elástica; |E| < 1 inelástica; |E| = 1 unitaria.</li><li>Demanda inelástica: si sube el precio, el ingreso total sube. Elástica: baja.</li><li>Elasticidad renta > 0 bien normal; < 0 bien inferior. Cruzada > 0 sustitutivos; < 0 complementarios.</li><li>Los impuestos recaudan más (y distorsionan menos) en bienes inelásticos.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">No todos los productos reaccionan igual a una subida de precio.</p><p>Si sube el pan, seguimos comprando casi lo mismo; si sube una marca de zapatillas, muchos cambian de marca.</p><p>La elasticidad mide esa sensibilidad con un número.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">La elasticidad y sus aplicaciones</div><ul class="mp-r"><li><a class="mp-h" href="#f5-1"><i>1</i>Elasticidad precio de la demanda</a><span class="mp-ks"><span class="mp-k">E = (% ΔQ) / (% Δp)</span><span class="mp-k">elástica</span><span class="mp-k">inelástica</span></span></li><li><a class="mp-h" href="#f5-2"><i>2</i>De qué depende</a><span class="mp-ks"><span class="mp-k">sustitutivos</span><span class="mp-k">prescindible</span><span class="mp-k">tiempo</span></span></li><li><a class="mp-h" href="#f5-3"><i>3</i>Elasticidad e ingresos</a><span class="mp-ks"><span class="mp-k">inelástica</span><span class="mp-k">ingreso sube</span><span class="mp-k">elástica</span></span></li><li><a class="mp-h" href="#f5-4"><i>4</i>Otras elasticidades</a><span class="mp-ks"><span class="mp-k">elasticidad renta</span><span class="mp-k">normales</span><span class="mp-k">inferiores</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f5-1"><span class="hn">1</span>Elasticidad precio de la demanda</h4><p>Mide cuánto cambia la cantidad demandada, en porcentaje, cuando el precio cambia un 1 %: <b>E = (% ΔQ) / (% Δp)</b>. Suele ser negativa (precio y cantidad van en sentidos opuestos), por eso se habla de su valor absoluto. Si |E| &gt; 1 la demanda es <b>elástica</b>; si |E| &lt; 1, <b>inelástica</b>; los casos extremos son la perfectamente inelástica (E = 0, curva vertical: un medicamento vital) y la perfectamente elástica (curva horizontal). Se calcula con variaciones porcentuales; para evitar que el resultado dependa del sentido del cambio puede usarse el punto medio como base.</p>
 <h4 id="f5-2"><span class="hn">2</span>De qué depende</h4><p>Una demanda es más elástica cuando hay <b>sustitutivos</b> cercanos (una marca concreta de refresco), cuando el bien es <b>prescindible</b> o de lujo, cuando pesa mucho en el presupuesto y cuando hay <b>tiempo</b> para adaptarse: si sube la gasolina, a corto plazo casi nadie deja de conducir, pero a largo plazo la gente cambia de coche, se muda o usa el transporte público. Es más inelástica en bienes de primera necesidad, sin sustitutos o que crean hábito.</p>
 <h4 id="f5-3"><span class="hn">3</span>Elasticidad e ingresos</h4><p>El ingreso total de los vendedores es IT = p · q. Si la demanda es <b>inelástica</b>, al subir el precio la cantidad baja poco y el <b>ingreso sube</b>; si es <b>elástica</b>, la cantidad baja mucho y el ingreso cae. Por eso las compañías aéreas cobran caro a quien viaja por trabajo con poca antelación (inelástico) y hacen ofertas a quien viaja por ocio (elástico). Por eso también los gobiernos gravan con impuestos especiales bienes inelásticos como el tabaco o los carburantes: la recaudación es alta y estable. Paradoja agraria: una cosecha excepcional puede reducir los ingresos de los agricultores, porque la demanda de alimentos es inelástica y el precio se hunde.</p>

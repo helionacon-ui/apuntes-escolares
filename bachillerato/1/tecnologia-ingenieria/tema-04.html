@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -67,7 +67,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Describir las principales técnicas de fabricación (conformación, mecanizado, unión y fabricación aditiva), elegir la más adecuada para una pieza, calcular material y coste de una impresión 3D y aplicar las normas de seguridad del taller y criterios de ciclo de vida.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Conformar: dar forma sin quitar material (moldear, forjar, laminar, extruir).</li><li>Mecanizar: quitar material con herramientas (tornear, fresar, taladrar).</li><li>Uniones fijas (soldadura, remache, adhesivo) y desmontables (tornillo, chaveta).</li><li>Fabricación aditiva: capa a capa a partir de un modelo 3D; ideal para prototipos y piezas únicas.</li><li>Ciclo de vida: materia prima → fabricación → uso → fin de vida. Regla de las 3 R: reducir, reutilizar, reciclar.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una pieza puede fabricarse de muchas formas: fundiendo metal en un molde, cortando un bloque o imprimiéndola.</p><p>Cada técnica tiene ventajas: unas son baratas para miles de piezas, otras perfectas para una sola.</p><p>Fabricar consume energía y genera residuos: hay que pensarlo desde el diseño.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Técnicas de fabricación y sostenibilidad</div><ul class="mp-r"><li><a class="mp-h" href="#f4-1"><i>1</i>Conformación</a><span class="mp-ks"><span class="mp-k">moldeo</span><span class="mp-k">deformación</span><span class="mp-k">forja</span></span></li><li><a class="mp-h" href="#f4-2"><i>2</i>Mecanizado y unión</a><span class="mp-ks"><span class="mp-k">mecanizado</span><span class="mp-k">torno</span><span class="mp-k">fresadora</span></span></li><li><a class="mp-h" href="#f4-3"><i>3</i>Fabricación aditiva</a><span class="mp-ks"><span class="mp-k">capa a capa</span><span class="mp-k">FDM</span><span class="mp-k">altura de capa</span></span></li><li><a class="mp-h" href="#f4-4"><i>4</i>Seguridad y sostenibilidad</a><span class="mp-ks"><span class="mp-k">análisis de ciclo de vida</span><span class="mp-k">ecodiseño</span><span class="mp-k">economía circular</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f4-1"><span class="hn">1</span>Conformación</h4><p>En la <b>conformación</b> el material cambia de forma sin perder masa. Por <b>moldeo</b>, el material fundido o líquido se vierte o se inyecta en un molde: fundición en arena (piezas grandes de metal), moldeo por inyección (la mayoría de los objetos de plástico; el molde es caro, pero cada pieza cuesta muy poco). Por <b>deformación</b>: <b>forja</b> (golpes o prensa, en caliente), <b>laminación</b> (pasar entre rodillos para hacer chapas y perfiles), <b>extrusión</b> (empujar a través de una boquilla: perfiles de aluminio de ventana, tubos) y <b>estampación</b> o embutición de chapa (carrocerías, latas).</p>
 <h4 id="f4-2"><span class="hn">2</span>Mecanizado y unión</h4><p>El <b>mecanizado</b> arranca viruta con una herramienta más dura que la pieza: en el <b>torno</b> gira la pieza (piezas de revolución: ejes, tornillos); en la <b>fresadora</b> gira la herramienta (planos, ranuras, cajeras); el <b>taladro</b> hace agujeros. Las máquinas de <b>control numérico</b> (CNC) siguen un programa generado desde el CAD. También hay corte por láser, plasma o chorro de agua. Las <b>uniones fijas</b> no se pueden deshacer sin romper: <b>soldadura</b> (funde los bordes; es la base de la construcción naval, como en los astilleros de Cartagena), remaches y adhesivos. Las <b>desmontables</b> (tornillo y tuerca, pasadores, chavetas) permiten reparar y reciclar.</p>
 <h4 id="f4-3"><span class="hn">3</span>Fabricación aditiva</h4><p>La impresora 3D construye la pieza <b>capa a capa</b> a partir de un modelo 3D que un programa «laminador» corta en capas y convierte en instrucciones (G-code). En la técnica más común (<b>FDM</b>) un cabezal funde un filamento de plástico (PLA, PETG) y lo deposita. Parámetros clave: <b>altura de capa</b> (más fina = mejor acabado y más tiempo), <b>relleno</b> (porcentaje del interior que se rellena: 15-20 % basta para muchas piezas), número de <b>perímetros</b> y <b>soportes</b> para voladizos. Ventajas: formas complejas, piezas únicas, sin molde. Inconvenientes: lenta para series grandes y piezas con resistencia distinta según la dirección de las capas.</p>

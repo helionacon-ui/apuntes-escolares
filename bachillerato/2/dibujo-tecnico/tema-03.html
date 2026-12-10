@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#57534e">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Definir la inversión, hallar inversos de puntos, rectas y circunferencias, y aplicarla para simplificar problemas de tangencias.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Inversión de centro O y potencia k: a cada P le corresponde P′ en la recta OP con OP · OP′ = k.</li><li>Si k > 0, P y P′ están del mismo lado de O; si k < 0, a lados opuestos.</li><li>Circunferencia de puntos dobles (k > 0): radio √k; sus puntos son inversos de sí mismos.</li><li>Recta por O → ella misma. Recta que no pasa por O ↔ circunferencia que pasa por O.</li><li>Circunferencia que no pasa por O → otra circunferencia. Se conservan ángulos y tangencias.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La inversión es como un espejo circular: lo que está cerca del centro se va lejos y lo lejano se acerca.</p><p>Tiene una propiedad mágica: convierte algunas circunferencias en rectas, y las rectas son mucho más fáciles de manejar.</p><p>Por eso se usa para resolver tangencias difíciles: se invierte, se resuelve el problema fácil y se deshace la inversión.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Inversión: definición, propiedades y aplicaciones</div><ul class="mp-r"><li><a class="mp-h" href="#f3-1"><i>1</i>Definición y construcción</a><span class="mp-ks"><span class="mp-k">inversión</span><span class="mp-k">OP · OP′ = k</span><span class="mp-k">involutiva</span></span></li><li><a class="mp-h" href="#f3-2"><i>2</i>Figuras inversas</a><span class="mp-ks"><span class="mp-k">recta que pasa por O</span><span class="mp-k">recta que no pasa por O</span><span class="mp-k">circunferencia que pasa por O</span></span></li><li><a class="mp-h" href="#f3-3"><i>3</i>Aplicación a tangencias</a><span class="mp-ks"><span class="mp-k">rectas</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f3-1"><span class="hn">1</span>Definición y construcción</h4><p>La <b>inversión</b> de centro <b>O</b> y potencia <b>k</b> (k ≠ 0) es la transformación que asocia a cada punto P ≠ O el punto P′ de la recta OP tal que <b>OP · OP′ = k</b>. Es <b>involutiva</b>: el inverso de P′ es P. Si k &gt; 0 (inversión positiva) existe la <b>circunferencia de puntos dobles</b>, de centro O y radio √k. Construcción del inverso de un punto exterior P: se trazan las tangentes desde P a la circunferencia de puntos dobles; la cuerda que une los puntos de tangencia corta a OP en P′ (por el triángulo rectángulo, OT² = OP·OP′). Si P es interior, se traza la perpendicular a OP por P, y las tangentes en sus cortes con la circunferencia se encuentran en P′. Dos pares de puntos inversos P, P′, Q, Q′ (no alineados con O) son <b>concíclicos</b>: esta propiedad permite hallar inversos con una circunferencia auxiliar.</p>
 <h4 id="f3-2"><span class="hn">2</span>Figuras inversas</h4><p>Una <b>recta que pasa por O</b> es doble (se transforma en sí misma, aunque sus puntos se mueven). Una <b>recta que no pasa por O</b> se transforma en una <b>circunferencia que pasa por O</b>, cuyo centro está en la perpendicular desde O a la recta: basta invertir el pie A de esa perpendicular, y OA′ es el diámetro. Recíprocamente, una circunferencia que pasa por O se transforma en una recta perpendicular a su diámetro por O. Una <b>circunferencia que no pasa por O</b> se transforma en otra circunferencia; ojo: el centro de la imagen <b>no</b> es el inverso del centro. Las circunferencias ortogonales a la de puntos dobles son <b>dobles</b>. La inversión es <b>conforme</b>: conserva los ángulos entre curvas y, por tanto, las tangencias.</p>
 <h4 id="f3-3"><span class="hn">3</span>Aplicación a tangencias</h4><p>Para trazar las circunferencias que pasan por un punto P y son tangentes a dos circunferencias (PCC), se toma una inversión de centro P y potencia la de P respecto a una de ellas (que queda doble). La otra circunferencia se invierte. Las soluciones, que pasan por P, se convierten en <b>rectas</b> tangentes a las dos circunferencias transformadas: tangentes comunes, fáciles de trazar. Después se invierten esas rectas para obtener las circunferencias buscadas. Así se evitan tanteos y se obtienen todas las soluciones.</p>

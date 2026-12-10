@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#0891b2">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Aplicar el primer principio, calcular entalpías de reacción con entalpías de formación, con la ley de Hess y con energías de enlace, y hacer cálculos de calor con estequiometría.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Primer principio: \(\Delta U=Q+W\). A presión constante, el calor es \(\Delta H\).</li><li>\(\Delta H&lt;0\): exotérmica; \(\Delta H&gt;0\): endotérmica.</li><li>\(\Delta H^\circ_r=\sum n\,\Delta H^\circ_f(\text{prod})-\sum n\,\Delta H^\circ_f(\text{reac})\); elementos: \(\Delta H_f=0\).</li><li>Hess: si sumas reacciones, sumas sus ΔH (invertir cambia el signo; multiplicar multiplica ΔH).</li><li>Enlaces: \(\Delta H\approx\sum E(\text{rotos})-\sum E(\text{formados})\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Las reacciones químicas intercambian energía con el entorno. Una bombona de butano calienta la cocina porque su combustión desprende calor; una bolsa de frío instantáneo se enfría porque su reacción lo absorbe.</p><p>La entalpía mide ese calor a presión constante, que es como ocurren casi todas las reacciones a nuestro alrededor. Solo importa el estado inicial y el final, no el camino: por eso se pueden combinar reacciones como piezas de un puzle.</p><p>Con una tabla de entalpías de formación se puede calcular el calor de casi cualquier reacción sin hacer el experimento.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Termoquímica: entalpía y ley de Hess</div><ul class="mp-r"><li><a class="mp-h" href="#f4-1"><i>1</i>Primer principio y entalpía</a></li><li><a class="mp-h" href="#f4-2"><i>2</i>Entalpías de formación</a></li><li><a class="mp-h" href="#f4-3"><i>3</i>Ley de Hess y energías de enlace</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f4-1"><span class="hn">1</span>Primer principio y entalpía</h4><div class="eqd">\[\Delta U=Q+W\qquad Q_p=\Delta H\qquad Q_v=\Delta U\qquad\Delta H=\Delta U+\Delta n_{gas}RT\]</div><p>Criterio de signos IUPAC: el calor y el trabajo que recibe el sistema son positivos.</p>
 <h4 id="f4-2"><span class="hn">2</span>Entalpías de formación</h4><p>\(\Delta H^\circ_f\) es el calor de formar un mol de compuesto a partir de sus elementos en estado estándar (25 °C, 1 bar). Para los elementos en su forma estable, vale cero.</p>
 <div class="eqd">\[\Delta H^\circ_r=\sum n_p\Delta H^\circ_f(\mathrm{productos})-\sum n_r\Delta H^\circ_f(\mathrm{reactivos})\]</div>

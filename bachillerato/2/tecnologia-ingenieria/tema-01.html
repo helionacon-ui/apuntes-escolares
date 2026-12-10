@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Relacionar la estructura interna de los materiales con sus propiedades, clasificar metales, polímeros, cerámicos y compuestos, y calcular tensiones, deformaciones y masas a partir de sus datos.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Enlace metálico → conductividad y ductilidad; iónico y covalente → cerámicos duros y frágiles; cadenas → polímeros.</li><li>Redes: BCC (2 átomos/celda, 0,68), FCC (4, 0,74), HC (6, 0,74).</li><li>Tensión σ = F/S (Pa = N/m²; 1 MPa = 1 N/mm²). Deformación unitaria ε = ΔL/L₀ (sin unidades).</li><li>Aleaciones férreas: acero (C < 2,11 %) y fundición (C > 2,11 %).</li><li>Tenaz = absorbe energía antes de romperse; frágil = rompe sin deformarse; dúctil = se estira en hilos.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Todo objeto está hecho de un material elegido por sus propiedades: el acero de un barco, el plástico de una botella.</p><p>Las propiedades dependen de cómo se unen los átomos por dentro.</p><p>En la PAU se calcula sobre todo con tensiones (fuerza entre superficie).</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Materiales: estructura y propiedades</div><ul class="mp-r"><li><a class="mp-h" href="#f1-1"><i>1</i>Estructura de los materiales</a><span class="mp-ks"><span class="mp-k">metales</span><span class="mp-k">redes cristalinas</span><span class="mp-k">factor de empaquetamiento</span></span></li><li><a class="mp-h" href="#f1-2"><i>2</i>Propiedades</a><span class="mp-ks"><span class="mp-k">Mecánicas</span><span class="mp-k">Térmicas</span><span class="mp-k">Eléctricas</span></span></li><li><a class="mp-h" href="#f1-3"><i>3</i>Tensión y deformación</a><span class="mp-ks"><span class="mp-k">tensión</span><span class="mp-k">MPa = N/mm²</span><span class="mp-k">deformación unitaria</span></span></li><li><a class="mp-h" href="#f1-4"><i>4</i>Aleaciones y materiales en la industria</a><span class="mp-ks"><span class="mp-k">aceros</span><span class="mp-k">fundiciones</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f1-1"><span class="hn">1</span>Estructura de los materiales</h4><p>Los <b>metales</b> tienen enlace metálico: los electrones se mueven libremente, de ahí que conduzcan bien la electricidad y el calor y se deformen sin romperse. Sus átomos se ordenan en <b>redes cristalinas</b>: cúbica centrada en el cuerpo (BCC: Fe α, cromo, wolframio), cúbica centrada en las caras (FCC: Fe γ, aluminio, cobre, níquel) y hexagonal compacta (HC: magnesio, cinc, titanio). El <b>factor de empaquetamiento</b> es la fracción del volumen de la celda ocupada por átomos (0,68 en BCC; 0,74 en FCC y HC). Algunos metales cambian de red con la temperatura (<b>alotropía</b>): el hierro es BCC por debajo de 912 °C y FCC por encima, lo que permite los tratamientos térmicos del acero. Los <b>cerámicos</b> (enlaces iónicos y covalentes) son duros, refractarios y frágiles; los <b>polímeros</b> son cadenas largas de carbono (termoplásticos, termoestables y elastómeros); los <b>compuestos</b> combinan una matriz y un refuerzo (fibra de carbono, hormigón armado).</p>
 <h4 id="f1-2"><span class="hn">2</span>Propiedades</h4><p><b>Mecánicas</b>: resistencia (tensión que soporta), dureza (resistencia a ser rayado o penetrado), tenacidad (energía absorbida antes de romper), fragilidad (lo contrario), elasticidad (recupera la forma), plasticidad (deformación permanente), ductilidad (estirarse en hilos) y maleabilidad (en láminas). <b>Térmicas</b>: conductividad, dilatación (ΔL = α·L₀·ΔT), calor específico. <b>Eléctricas</b>: resistividad. <b>Químicas</b>: corrosión. <b>Ecológicas</b>: reciclabilidad, energía incorporada, toxicidad. En los astilleros de Cartagena se construyen barcos y submarinos de acero de alta resistencia, soldable y tenaz a baja temperatura: un ejemplo de selección de materiales por varias propiedades a la vez.</p>
 <h4 id="f1-3"><span class="hn">3</span>Tensión y deformación</h4><p>Si una fuerza F actúa sobre una sección S, la <b>tensión</b> es σ = F/S, en pascales (N/m²) o, más cómodo, en <b>MPa = N/mm²</b>. La <b>deformación unitaria</b> es ε = ΔL/L₀ (adimensional o en %). En la zona elástica se cumple la <b>ley de Hooke</b>: σ = E·ε, donde E es el módulo de elasticidad o de Young (acero ≈ 210 GPa; aluminio ≈ 70 GPa). El <b>coeficiente de seguridad</b> n relaciona la tensión límite del material con la tensión de trabajo admisible: σ<sub>adm</sub> = σ<sub>límite</sub>/n.</p>

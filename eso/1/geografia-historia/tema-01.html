@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#a16207">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -63,7 +63,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Localizar lugares con coordenadas geográficas, calcular distancias reales con la escala, distinguir tipos de mapas y proyecciones y usar herramientas digitales de información geográfica.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Paralelos: círculos paralelos al Ecuador → latitud (N/S).</li><li>Meridianos: de polo a polo; Greenwich = 0° → longitud (E/O).</li><li>Escala 1:100 000 → 1 cm = 1 km.</li><li>Mapas físicos, políticos y temáticos.</li><li>Husos horarios: 24 zonas de 15° cada una.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un mapa es una representación reducida y simplificada de la Tierra.</p><p>Para encontrar un lugar hacen falta dos números.</p><p>El GPS del móvil usa estas mismas coordenadas.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">La Tierra y su representación</div><ul class="mp-r"><li><a class="mp-h" href="#f1-1"><i>1</i>Coordenadas geográficas</a><span class="mp-ks"><span class="mp-k">paralelos</span><span class="mp-k">Ecuador</span><span class="mp-k">latitud</span></span></li><li><a class="mp-h" href="#f1-2"><i>2</i>Mapas y escalas</a><span class="mp-ks"><span class="mp-k">mapa</span><span class="mp-k">proyección</span><span class="mp-k">escala</span></span></li><li><a class="mp-h" href="#f1-3"><i>3</i>Husos horarios y SIG</a><span class="mp-ks"><span class="mp-k">husos horarios</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f1-1"><span class="hn">1</span>Coordenadas geográficas</h4><p>La Tierra se divide con líneas imaginarias. Los <b>paralelos</b> son círculos paralelos al <b>Ecuador</b>; miden la <b>latitud</b>, de 0° a 90° norte o sur. Destacan los trópicos de Cáncer y Capricornio y los círculos polares. Los <b>meridianos</b> van de polo a polo; el de <b>Greenwich</b> es el 0° y miden la <b>longitud</b>, de 0° a 180° este u oeste. Murcia está aproximadamente a 38° N y 1° O.</p>
 <h4 id="f1-2"><span class="hn">2</span>Mapas y escalas</h4><p>Un <b>mapa</b> representa la superficie terrestre en un plano. Como la Tierra es casi esférica, toda <b>proyección</b> deforma algo (en la de Mercator, Groenlandia parece tan grande como África). La <b>escala</b> indica la reducción: en 1:50 000, 1 cm del mapa equivale a 50 000 cm = 500 m. Puede ser numérica o gráfica. Tipos: <b>físicos</b>, <b>políticos</b> y <b>temáticos</b> (clima, población…).</p>
 <h4 id="f1-3"><span class="hn">3</span>Husos horarios y SIG</h4><p>La Tierra gira 360° en 24 h: 15° por hora. Por eso hay 24 <b>husos horarios</b>. España peninsular usa la hora de Europa central, aunque por longitud le correspondería la de Greenwich. Los <b>Sistemas de Información Geográfica</b> (SIG) combinan mapas y datos; visores públicos como el del Instituto Geográfico Nacional se pueden usar sin cuenta.</p>

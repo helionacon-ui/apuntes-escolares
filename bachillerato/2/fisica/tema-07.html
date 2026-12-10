@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#0284c7">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Interpretar y escribir la ecuación de una onda armónica, distinguir velocidad de propagación y de vibración, calcular intensidades y niveles sonoros, y explicar los fenómenos ondulatorios.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(y(x,t)=A\sin(\omega t-kx+\varphi_0)\); \(k=\frac{2\pi}\lambda\), \(\omega=2\pi f\).</li><li>Propagación: \(v=\lambda f=\frac\omega k\). Vibración máxima: \(A\omega\).</li><li>Intensidad: \(I=\frac{P}{4\pi r^2}\); nivel \(\beta=10\log\frac{I}{I_0}\) dB, \(I_0=10^{-12}\ \mathrm{W/m^2}\).</li><li>Desfase entre dos puntos: \(\Delta\varphi=k\Delta x=2\pi\frac{\Delta x}{\lambda}\).</li><li>Fenómenos: reflexión, refracción, difracción, interferencias, ondas estacionarias, Doppler.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una ola en el puerto de Cartagena levanta las barcas, pero no se las lleva: las barcas suben y bajan y la ola pasa. Una onda transporta energía sin transportar materia.</p><p>El sonido es una onda de presión en el aire. Su tono depende de la frecuencia y su volumen de la intensidad. Como el oído percibe en escala logarítmica, el volumen se mide en decibelios.</p><p>Las ondas se reflejan (eco), se doblan al cambiar de medio, rodean obstáculos (difracción) y se suman entre sí (interferencias). En una guitarra, la cuerda vibra con ondas estacionarias.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Ondas mecánicas y sonido</div><ul class="mp-r"><li><a class="mp-h" href="#f7-1"><i>1</i>Ecuación de la onda armónica</a></li><li><a class="mp-h" href="#f7-2"><i>2</i>Energía, intensidad y sonido</a></li><li><a class="mp-h" href="#f7-3"><i>3</i>Fenómenos ondulatorios</a><span class="mp-ks"><span class="mp-k">Interferencias</span><span class="mp-k">Ondas estacionarias</span><span class="mp-k">Difracción</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f7-1"><span class="hn">1</span>Ecuación de la onda armónica</h4><div class="eqd">\[y(x,t)=A\sin(\omega t-kx+\varphi_0)\qquad k=\frac{2\pi}{\lambda}\qquad\omega=\frac{2\pi}{T}\qquad v=\frac\lambda T=\frac\omega k\]</div><p>El signo menos entre \(\omega t\) y \(kx\) indica que la onda avanza hacia \(+x\). La velocidad de vibración de un punto es \(\frac{\partial y}{\partial t}=A\omega\cos(\omega t-kx)\).</p>
 <div class="box trap"><b>Cuidado</b> La velocidad de propagación depende del medio; la de vibración de cada punto cambia con el tiempo y su máximo es \(A\omega\).</div>
 <h4 id="f7-2"><span class="hn">2</span>Energía, intensidad y sonido</h4><p>Una fuente puntual reparte su potencia en esferas: \(I=\frac{P}{4\pi r^2}\) (W/m²). Al duplicar la distancia, la intensidad baja a la cuarta parte.</p>

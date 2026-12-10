@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Operar con sistemas de numeración, aplicar el álgebra de Boole y las leyes de De Morgan, obtener la función lógica de un problema a partir de su tabla de verdad, simplificarla con mapas de Karnaugh e implementarla con puertas, incluidas solo NAND o solo NOR.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Binario: base 2; hexadecimal: base 16 (A = 10 … F = 15). 1101₂ = 13.</li><li>Boole: a + 1 = 1; a·0 = 0; a + ā = 1; a·ā = 0; a + a·b = a.</li><li>De Morgan: (a·b)‾ = ā + b̄; (a + b)‾ = ā·b̄.</li><li>Forma canónica de minterms (suma de productos): un término por cada 1 de la tabla.</li><li>Karnaugh: agrupa unos adyacentes en bloques de 1, 2, 4, 8 (lo más grandes posible); las variables que cambian desaparecen.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Lo digital trabaja con dos estados: 0 (apagado) y 1 (encendido).</p><p>Las puertas lógicas combinan entradas para dar una salida, como un razonamiento con «y», «o», «no».</p><p>Un problema real (una alarma, un ascensor) se traduce a una tabla de verdad y de ahí a un circuito.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Electrónica digital combinacional</div><ul class="mp-r"><li><a class="mp-h" href="#f10-1"><i>1</i>Sistemas de numeración</a><span class="mp-ks"><span class="mp-k">binario</span><span class="mp-k">hexadecimal</span></span></li><li><a class="mp-h" href="#f10-2"><i>2</i>Álgebra de Boole y puertas</a><span class="mp-ks"><span class="mp-k">Leyes de De Morgan</span></span></li><li><a class="mp-h" href="#f10-3"><i>3</i>De la tabla a la función</a><span class="mp-ks"><span class="mp-k">tabla de verdad</span><span class="mp-k">forma canónica</span><span class="mp-k">Simplifica</span></span></li><li><a class="mp-h" href="#f10-4"><i>4</i>Circuitos combinacionales</a><span class="mp-ks"><span class="mp-k">codificador</span><span class="mp-k">decodificador</span><span class="mp-k">multiplexor</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f10-1"><span class="hn">1</span>Sistemas de numeración</h4><p>En <b>binario</b> cada cifra (bit) vale una potencia de 2: 1101₂ = 8 + 4 + 0 + 1 = 13. Para pasar de decimal a binario se divide sucesivamente entre 2 y se leen los restos al revés. El <b>hexadecimal</b> agrupa los bits de cuatro en cuatro: 1101 0110₂ = D6₁₆ = 214. Con n bits se representan 2ⁿ valores (8 bits = 256). Códigos como BCD (cada cifra decimal en 4 bits) o ASCII asignan significados a combinaciones binarias.</p>
 <h4 id="f10-2"><span class="hn">2</span>Álgebra de Boole y puertas</h4><p>Variables de valor 0 o 1 y tres operaciones: suma lógica (OR, +), producto lógico (AND, ·) y negación (NOT, barra). Propiedades: conmutativa, asociativa, distributiva (también a + b·c = (a + b)·(a + c)), elemento neutro (a + 0 = a; a·1 = a), absorción (a + a·b = a) e idempotencia (a + a = a). <b>Leyes de De Morgan</b>: (a·b)‾ = ā + b̄ y (a + b)‾ = ā·b̄; permiten implementar cualquier función solo con NAND o solo con NOR (puertas universales). Puertas: NOT, AND, OR, NAND, NOR, XOR y XNOR, cada una con su tabla de verdad y su símbolo.</p>
 <h4 id="f10-3"><span class="hn">3</span>De la tabla a la función</h4><p>1) Identifica entradas y salidas y asigna 0/1 a cada estado. 2) Escribe la <b>tabla de verdad</b> con todas las combinaciones (2ⁿ filas). 3) Escribe la <b>forma canónica</b>: como suma de minterms (un producto por cada fila con salida 1, con la variable negada si vale 0) o como producto de maxterms (un factor por cada 0). 4) <b>Simplifica</b> con álgebra o con un <b>mapa de Karnaugh</b>: las casillas siguen el código Gray (00, 01, 11, 10), de modo que las adyacentes difieren en una sola variable, y los bordes opuestos también son adyacentes. Se agrupan los unos en rectángulos de 1, 2, 4 u 8 casillas, lo más grandes posible y con el menor número de grupos; en cada grupo desaparecen las variables que cambian. Las combinaciones imposibles (X) pueden usarse como 1 si ayudan.</p>

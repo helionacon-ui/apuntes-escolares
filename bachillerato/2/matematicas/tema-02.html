@@ -11,21 +11,21 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular determinantes de orden 2 y 3, usar sus propiedades, hallar la inversa por adjuntos, estudiar el rango con parámetros y resolver ecuaciones matriciales.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc\). En 3 × 3, Sarrus o desarrollo por una fila.</li><li>\(A\) tiene inversa \(\iff |A|\neq0\). Entonces \(A^{-1}=\frac{1}{|A|}(\operatorname{Adj}A)^t\).</li><li>\(|AB|=|A||B|\), \(|A^t|=|A|\), \(|kA|=k^n|A|\) (orden \(n\)), \(|A^{-1}|=1/|A|\).</li><li>Rango = mayor orden de un menor no nulo = número de filas independientes.</li><li>Ecuación matricial: despeja \(X\) multiplicando por la inversa <b>por el lado correcto</b>.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un determinante es un número que se asocia a cada matriz cuadrada y que resume algo muy concreto: si las filas de la matriz son «independientes» o si alguna se puede obtener a partir de las demás. Si el determinante es cero, alguna fila sobra; si no lo es, todas aportan información.</p><p>Para entenderlo con un dibujo, piensa en dos vectores del plano. Si los pones como filas de una matriz 2 × 2, el determinante es (con signo) el área del paralelogramo que forman. Cuando los vectores apuntan en la misma dirección el paralelogramo se aplasta y el área es cero. En el espacio, con tres vectores, el determinante es el volumen del paralelepípedo.</p><p>De ahí salen sus usos: saber si una matriz tiene inversa, calcularla, medir el rango de una matriz y, en el tema siguiente, decidir cuántas soluciones tiene un sistema. Todo con la misma idea: ¿se aplasta o no se aplasta?</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Determinantes, inversa y rango</div><ul class="mp-r"><li><a class="mp-h" href="#f2-1"><i>1</i>Cálculo de determinantes</a><span class="mp-ks"><span class="mp-k">desarrollo por adjuntos</span></span></li><li><a class="mp-h" href="#f2-2"><i>2</i>Propiedades que ahorran cuentas</a><span class="mp-ks"><span class="mp-k">no cambia</span><span class="mp-k">una</span></span></li><li><a class="mp-h" href="#f2-3"><i>3</i>Matriz inversa</a><span class="mp-ks"><span class="mp-k">regular</span><span class="mp-k">comprueba</span></span></li><li><a class="mp-h" href="#f2-4"><i>4</i>Rango de una matriz</a><span class="mp-ks"><span class="mp-k">rango</span><span class="mp-k">orlalo</span></span></li><li><a class="mp-h" href="#f2-5"><i>5</i>Ecuaciones matriciales</a><span class="mp-ks"><span class="mp-k">por el mismo lado</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f2-1"><span class="hn">1</span>Cálculo de determinantes</h4><div class="eqd">\[\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc\qquad \begin{vmatrix}a&b&c\\d&e&f\\g&h&i\end{vmatrix}=aei+bfg+cdh-ceg-afh-bdi\]</div>
 <p>Para órdenes mayores (o para 3 × 3 con muchos ceros) se usa el <b>desarrollo por adjuntos</b> de una fila o columna: \(|A|=\sum_j a_{ij}A_{ij}\), donde el adjunto \(A_{ij}=(-1)^{i+j}\,\alpha_{ij}\) y \(\alpha_{ij}\) es el menor que queda al tachar la fila \(i\) y la columna \(j\).</p>
 <div class="box key"><b>Idea clave</b> Elige siempre la fila o columna con más ceros: cada cero es un adjunto que no hay que calcular.</div>

@@ -11,21 +11,21 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Reconocer y usar variables aleatorias discretas y continuas, calcular probabilidades, media y desviación típica con la binomial y la normal, y aproximar una binomial por una normal.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Binomial \(B(n,p)\): \(n\) pruebas independientes, éxito con prob. \(p\). \(P(X=k)=\binom nk p^k(1-p)^{n-k}\).</li><li>Binomial: \(\mu=np\), \(\sigma=\sqrt{np(1-p)}\).</li><li>Normal \(N(\mu,\sigma)\): tipifica \(Z=\frac{X-\mu}{\sigma}\) y usa la tabla de \(N(0,1)\).</li><li>\(P(Z\le-a)=1-P(Z\le a)\); \(P(a\le Z\le b)=P(Z\le b)-P(Z\le a)\).</li><li>Aproximación: si \(np\ge5\) y \(n(1-p)\ge5\), \(B(n,p)\approx N(np,\sqrt{np(1-p)})\) con corrección ±0,5.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una variable aleatoria asigna un número a cada resultado de un experimento: cuántas piezas defectuosas hay en un lote, cuánto mide una persona elegida al azar. Si solo puede tomar valores sueltos (0, 1, 2…) es discreta; si puede tomar cualquier valor de un intervalo, continua.</p><p>Hay dos modelos que aparecen una y otra vez. La binomial cuenta éxitos al repetir lo mismo muchas veces: cuántos de 10 pasajeros de un barco a Tabarca se marean, sabiendo la probabilidad de que se maree uno. La normal, la famosa campana, describe medidas que se agrupan alrededor de un valor central: estaturas, errores de medida, notas.</p><p>La clave práctica de la normal es tipificar: pasar cualquier normal a la estándar \(N(0,1)\), cuya tabla está en el examen. Y cuando una binomial tiene muchas pruebas, se parece tanto a una normal que podemos usarla para calcular más rápido.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Distribuciones binomial y normal</div><ul class="mp-r"><li><a class="mp-h" href="#f12-1"><i>1</i>Variables aleatorias</a></li><li><a class="mp-h" href="#f12-2"><i>2</i>Distribución binomial</a></li><li><a class="mp-h" href="#f12-3"><i>3</i>Distribución normal y tipificación</a></li><li><a class="mp-h" href="#f12-4"><i>4</i>Aproximación de la binomial por la normal</a><span class="mp-ks"><span class="mp-k">corrección por continuidad</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f12-1"><span class="hn">1</span>Variables aleatorias</h4><p>Una variable discreta se describe con su función de probabilidad \(P(X=x_i)=p_i\), con \(\sum p_i=1\). Su media y desviación:</p>
 <div class="eqd">\[\mu=\sum x_ip_i\qquad\sigma^2=\sum x_i^2p_i-\mu^2\]</div>
 <p>Una continua se describe con su función de densidad \(f(x)\ge0\), de área total 1, y \(P(a\le X\le b)=\int_a^bf(x)\,dx\). Por eso, en una continua, \(P(X=a)=0\).</p>

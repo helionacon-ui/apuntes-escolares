@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Explicar el ciclo de compresión de vapor, calcular la eficiencia (COP) de máquinas frigoríficas y bombas de calor reales e ideales, y resolver balances de calor, trabajo, potencia y energía consumida.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Máquina frigorífica: extrae Q₂ del foco frío consumiendo W; cede Q₁ = Q₂ + W al foco caliente.</li><li>COP frigorífico = Q₂/W; ideal (Carnot) = T₂/(T₁ − T₂).</li><li>Bomba de calor: COP = Q₁/W; ideal = T₁/(T₁ − T₂). COP bomba = COP frigorífico + 1.</li><li>Elementos: compresor, condensador, válvula de expansión, evaporador.</li><li>Cuanto menor sea la diferencia de temperaturas, mayor el COP.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un frigorífico no «fabrica frío»: saca calor de dentro y lo echa fuera, por eso la rejilla de atrás está caliente.</p><p>Para eso necesita energía eléctrica, que usa el compresor.</p><p>Una bomba de calor hace lo mismo pero para calentar una casa.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Máquinas frigoríficas y bombas de calor</div><ul class="mp-r"><li><a class="mp-h" href="#f7-1"><i>1</i>El ciclo de compresión de vapor</a><span class="mp-ks"><span class="mp-k">refrigerante</span><span class="mp-k">evaporador</span><span class="mp-k">compresor</span></span></li><li><a class="mp-h" href="#f7-2"><i>2</i>COP de frigoríficos y bombas de calor</a><span class="mp-ks"><span class="mp-k">coeficiente de operación</span></span></li><li><a class="mp-h" href="#f7-3"><i>3</i>Potencia y energía</a></li><li><a class="mp-h" href="#f7-4"><i>4</i>Refrigerantes y medio ambiente</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f7-1"><span class="hn">1</span>El ciclo de compresión de vapor</h4><p>Un fluido <b>refrigerante</b> recorre un circuito cerrado. En el <b>evaporador</b> (dentro de la nevera o de la cámara) se evapora a baja presión y baja temperatura, absorbiendo el calor Q₂. El <b>compresor</b> aspira ese vapor y lo comprime, con lo que se calienta (consume el trabajo W). En el <b>condensador</b> (fuera) el vapor caliente cede el calor Q₁ y se condensa. La <b>válvula de expansión</b> baja la presión del líquido, que se enfría y vuelve al evaporador. Balance: <b>Q₁ = Q₂ + W</b>.</p>
 <h4 id="f7-2"><span class="hn">2</span>COP de frigoríficos y bombas de calor</h4><p>La eficiencia se mide con el <b>coeficiente de operación</b> (COP). Frigorífico: COP = Q₂/W (calor extraído por unidad de trabajo). Bomba de calor: COP = Q₁/W (calor entregado). Límites ideales de Carnot, con T en kelvin: COP<sub>f</sub> = T₂/(T₁ − T₂) y COP<sub>bc</sub> = T₁/(T₁ − T₂). Un COP de 4 significa que por cada kWh eléctrico se mueven 4 kWh de calor: no viola la conservación de la energía porque el calor no se crea, se transporta. Por eso las bombas de calor (aerotermia) son mucho más eficientes que las resistencias eléctricas para calentar agua o viviendas.</p>
 <h4 id="f7-3"><span class="hn">3</span>Potencia y energía</h4><p>Con potencias en lugar de energías: COP = P<sub>frigorífica</sub>/P<sub>eléctrica</sub>. La energía consumida en un tiempo t es E = P·t (en kWh si P en kW y t en h) y su coste, E · precio. En la Región de Murcia la industria agroalimentaria (cámaras frigoríficas para frutas y hortalizas del Campo de Cartagena, conserveras) depende del frío industrial, por lo que el COP de las instalaciones tiene un gran impacto en el consumo y en la factura.</p>

@@ -11,21 +11,21 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Plantear sistemas a partir de un enunciado, discutirlos con el teorema de Rouché-Frobenius (también con parámetros) y resolverlos por Gauss o por Cramer.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Matriz de coeficientes \(A\) y ampliada \(A^*\) (con la columna de términos independientes).</li><li>Rouché: compatible \(\iff \operatorname{rg}A=\operatorname{rg}A^*\). Determinado si además ese rango = n.º de incógnitas.</li><li>Gauss: hacer ceros por debajo de la diagonal con operaciones de fila y resolver «de abajo arriba».</li><li>Cramer (solo si \(|A|\neq0\)): \(x_i=|A_i|/|A|\), cambiando la columna \(i\) por los términos independientes.</li><li>Con parámetro: \(|A|=0\) da los valores «especiales»; para el resto, SCD.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un sistema de ecuaciones es un conjunto de condiciones que tienen que cumplirse a la vez. Por ejemplo: tres amigos de Cartagena pagan juntos una cena, sabemos lo que suman sus partes y alguna relación entre ellas, y queremos averiguar lo que puso cada uno.</p><p>Puede pasar que haya una única respuesta, que haya infinitas (porque una condición repite lo que ya decían las otras) o que no haya ninguna (porque dos condiciones se contradicen). Discutir un sistema es averiguar en cuál de los tres casos estamos antes de ponernos a resolver.</p><p>La herramienta para discutir es el rango que vimos en el tema anterior: cuenta cuántas ecuaciones aportan información de verdad. Y para resolver, el método de Gauss convierte el sistema en una escalera que se baja peldaño a peldaño.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Sistemas de ecuaciones lineales</div><ul class="mp-r"><li><a class="mp-h" href="#f3-1"><i>1</i>Forma matricial</a><span class="mp-ks"><span class="mp-k">matriz ampliada</span><span class="mp-k">homogéneo</span></span></li><li><a class="mp-h" href="#f3-2"><i>2</i>Teorema de Rouché-Frobenius</a><span class="mp-ks"><span class="mp-k">compatible determinado</span><span class="mp-k">compatible indeterminado</span><span class="mp-k">incompatible</span></span></li><li><a class="mp-h" href="#f3-3"><i>3</i>Discusión con un parámetro (receta PAU)</a></li><li><a class="mp-h" href="#f3-4"><i>4</i>Método de Gauss</a></li><li><a class="mp-h" href="#f3-5"><i>5</i>Regla de Cramer y sistemas con infinitas soluciones</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f3-1"><span class="hn">1</span>Forma matricial</h4><p>Un sistema de \(m\) ecuaciones y \(n\) incógnitas se escribe \(AX=B\), con \(A\) la matriz de coeficientes (\(m\times n\)), \(X\) la columna de incógnitas y \(B\) la de términos independientes. La <b>matriz ampliada</b> es \(A^*=(A\,|\,B)\).</p>
 <p>Si \(B=0\) el sistema es <b>homogéneo</b>: siempre tiene al menos la solución \(x=y=z=0\).</p>
 <h4 id="f3-2"><span class="hn">2</span>Teorema de Rouché-Frobenius</h4><div class="eqd">\[\text{compatible}\iff\operatorname{rg}A=\operatorname{rg}A^*\]</div>

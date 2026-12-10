@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Entender por qué se amplían los reales con la unidad imaginaria, operar con complejos en forma binómica y polar, representarlos y calcular potencias y raíces sencillas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(i=\sqrt{-1}\), \(i^2=-1\), \(i^3=-i\), \(i^4=1\): las potencias de \(i\) se repiten cada 4.</li><li>\(z=a+bi\): parte real \(a\), parte imaginaria \(b\); conjugado \(\bar z=a-bi\).</li><li>Módulo \(|z|=\sqrt{a^2+b^2}\); argumento \(\alpha\) con \(\tan\alpha=b/a\) (mirando el cuadrante).</li><li>Producto en polar: se multiplican módulos y se suman argumentos.</li><li>Raíces \(n\)-ésimas: \(n\) soluciones con módulo \(\sqrt[n]r\) y argumentos \(\frac{\alpha+360^\circ k}{n}\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La ecuación x² + 1 = 0 no tiene solución real: ningún número al cuadrado da negativo.</p><p>Se inventa un número nuevo, i, con i² = −1, y con él todas las ecuaciones de segundo grado tienen solución.</p><p>Un complejo es como un punto del plano: dos coordenadas, la parte real y la imaginaria.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Números complejos</div><ul class="mp-r"><li><a class="mp-h" href="#f2-1"><i>1</i>Forma binómica</a><span class="mp-ks"><span class="mp-k">dividir</span></span></li><li><a class="mp-h" href="#f2-2"><i>2</i>Forma polar</a><span class="mp-ks"><span class="mp-k">módulo</span><span class="mp-k">argumento</span></span></li><li><a class="mp-h" href="#f2-3"><i>3</i>Producto, potencias y raíces</a><span class="mp-ks"><span class="mp-k">girar 90°</span><span class="mp-k">raíces</span></span></li><li><a class="mp-h" href="#f2-4"><i>4</i>Para qué sirven</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f2-1"><span class="hn">1</span>Forma binómica</h4><p>Un complejo es \(z=a+bi\) con \(a,b\in\mathbb R\). Si \(b=0\) es real; si \(a=0\) es imaginario puro. Se opera como con polinomios recordando que \(i^2=-1\): \((2+3i)(1-i)=2-2i+3i-3i^2=5+i\). Para <b>dividir</b> se multiplica arriba y abajo por el conjugado del denominador: \(\frac{1+2i}{3-i}=\frac{(1+2i)(3+i)}{9+1}=\frac{1+7i}{10}\). Además \(z\cdot\bar z=a^2+b^2\), siempre real. Las ecuaciones de segundo grado con discriminante negativo tienen dos soluciones complejas conjugadas: \(x^2-4x+13=0\Rightarrow x=\frac{4\pm\sqrt{-36}}{2}=2\pm3i\).</p>
 <h4 id="f2-2"><span class="hn">2</span>Forma polar</h4><p>El complejo \(a+bi\) es el punto \((a,b)\) del plano. Su <b>módulo</b> \(r=\sqrt{a^2+b^2}\) es la distancia al origen y su <b>argumento</b> \(\alpha\) es el ángulo con el semieje real positivo. Se escribe \(r_\alpha\) o \(r(\cos\alpha+i\,\mathrm{sen}\,\alpha)\). Para pasar de polar a binómica: \(a=r\cos\alpha\), \(b=r\,\mathrm{sen}\,\alpha\). Cuidado con el cuadrante: \(-1-i\) tiene \(\tan\alpha=1\), pero \(\alpha=225^\circ\), no \(45^\circ\).</p>
 <h4 id="f2-3"><span class="hn">3</span>Producto, potencias y raíces</h4><p>En polar, \(r_\alpha\cdot s_\beta=(rs)_{\alpha+\beta}\): multiplicar por \(i=1_{90^\circ}\) es <b>girar 90°</b>. Las potencias siguen la fórmula de De Moivre: \((r_\alpha)^n=(r^n)_{n\alpha}\). Así \((1+i)^8=(\sqrt2_{45^\circ})^8=16_{360^\circ}=16\). Las <b>raíces</b> \(n\)-ésimas de \(r_\alpha\) son \(n\) números de módulo \(\sqrt[n]r\) y argumentos \(\frac{\alpha+360^\circ k}{n}\), \(k=0,\dots,n-1\): forman un polígono regular centrado en el origen.</p>

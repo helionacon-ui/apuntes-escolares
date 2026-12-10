@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Representar datos de dos variables en una nube de puntos, calcular covarianza y coeficiente de correlación, obtener la recta de regresión y hacer predicciones valorando su fiabilidad.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(s_{xy}=\frac{\sum x_iy_i}{n}-\bar x\bar y\).</li><li>\(r=\frac{s_{xy}}{s_xs_y}\in[-1,1]\).</li><li>Regresión de \(y\) sobre \(x\): \(y-\bar y=\frac{s_{xy}}{s_x^2}(x-\bar x)\).</li><li>Para predecir x a partir de y, usa la recta de x sobre y.</li><li>Correlación no es causalidad.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">A veces dos variables van juntas: más horas de estudio, mejores notas.</p><p>Dibujar cada individuo como un punto (x, y) da una nube que muestra la relación.</p><p>La recta que mejor se ajusta a la nube sirve para hacer estimaciones.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Estadística bidimensional</div><ul class="mp-r"><li><a class="mp-h" href="#f10-1"><i>1</i>Nube de puntos y correlación</a><span class="mp-ks"><span class="mp-k">positiva</span><span class="mp-k">negativa</span><span class="mp-k">covarianza</span></span></li><li><a class="mp-h" href="#f10-2"><i>2</i>Recta de regresión</a></li><li><a class="mp-h" href="#f10-3"><i>3</i>Predicciones</a></li><li><a class="mp-h" href="#f10-4"><i>4</i>Sentido crítico</a><span class="mp-ks"><span class="mp-k">varianza</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f10-1"><span class="hn">1</span>Nube de puntos y correlación</h4><p>En una nube de puntos se ve si la relación es <b>positiva</b> (suben juntas), <b>negativa</b> (una sube y la otra baja) o inexistente, y si es fuerte (puntos muy alineados) o débil (muy dispersos). La <b>covarianza</b> \(s_{xy}\) da el signo, pero depende de las unidades; el <b>coeficiente de Pearson</b> \(r=\frac{s_{xy}}{s_xs_y}\) no tiene unidades y está entre −1 y 1.</p>
 <h4 id="f10-2"><span class="hn">2</span>Recta de regresión</h4><p>Es la recta que minimiza la suma de los cuadrados de las distancias verticales de los puntos a ella. La de \(y\) sobre \(x\) tiene pendiente \(\frac{s_{xy}}{s_x^2}\) y pasa por \((\bar x,\bar y)\). Con los datos de horas de estudio (2, 4, 6, 8, 10) y notas (3, 5, 6, 9, 10): \(\bar x=6\), \(\bar y=6{,}6\), \(s_{xy}=7{,}2\), \(s_x^2=8\), pendiente 0,9; recta \(y=0{,}9x+1{,}2\).</p>
 <h4 id="f10-3"><span class="hn">3</span>Predicciones</h4><p>Con \(r\approx0{,}99\), predecir la nota de quien estudia 7 h (\(0{,}9\cdot7+1{,}2=7{,}5\)) es razonable. Predecir para 20 h (\(19{,}2\)) no tiene sentido: está fuera del rango y además la nota máxima es 10. Cuanto más cerca de 1 está \(|r|\) y más dentro del rango, más fiable.</p>

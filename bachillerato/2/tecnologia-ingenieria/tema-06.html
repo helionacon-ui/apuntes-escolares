@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Explicar el funcionamiento de los motores de cuatro y dos tiempos de gasolina y diésel, y calcular cilindrada, relación de compresión, par, potencia, rendimiento del ciclo ideal y consumo.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Cilindrada unitaria Vu = (π·D²/4)·L; total VT = z·Vu (z = número de cilindros).</li><li>Relación de compresión rc = (Vu + Vc)/Vc (Vc = volumen de la cámara de combustión).</li><li>Potencia P = M·ω, con ω = 2π·n/60 (n en rpm).</li><li>Otto (chispa, rc ≈ 8-12) y diésel (autoinflamación, rc ≈ 14-22).</li><li>Rendimiento Otto ideal: η = 1 − 1/rc^(γ−1), γ ≈ 1,4.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un motor de coche quema combustible dentro de los cilindros y empuja los pistones.</p><p>El movimiento de vaivén del pistón se convierte en giro con la biela y el cigüeñal.</p><p>Cuanto más se comprime la mezcla antes de quemarla, más rendimiento.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Motores de combustión interna alternativos</div><ul class="mp-r"><li><a class="mp-h" href="#f6-1"><i>1</i>Partes y conceptos</a><span class="mp-ks"><span class="mp-k">pistón</span><span class="mp-k">PMS</span><span class="mp-k">PMI</span></span></li><li><a class="mp-h" href="#f6-2"><i>2</i>Ciclos de cuatro y dos tiempos</a><span class="mp-ks"><span class="mp-k">Cuatro tiempos</span><span class="mp-k">Dos tiempos</span><span class="mp-k">Otto</span></span></li><li><a class="mp-h" href="#f6-3"><i>3</i>Par, potencia y rendimiento</a><span class="mp-ks"><span class="mp-k">par motor</span><span class="mp-k">potencia</span><span class="mp-k">rendimiento</span></span></li><li><a class="mp-h" href="#f6-4"><i>4</i>Motores y medio ambiente</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f6-1"><span class="hn">1</span>Partes y conceptos</h4><p>El <b>pistón</b> se mueve dentro del cilindro entre el punto muerto superior (<b>PMS</b>) y el inferior (<b>PMI</b>); la distancia es la <b>carrera</b> L y el diámetro del cilindro, el <b>calibre</b> D. La <b>biela</b> y el <b>cigüeñal</b> transforman el movimiento alternativo en rotación; el <b>árbol de levas</b> abre las válvulas. <b>Cilindrada unitaria</b>: Vu = π·D²/4·L; <b>total</b>: VT = z·Vu. <b>Volumen de la cámara</b> Vc: el que queda con el pistón en el PMS. <b>Relación de compresión</b>: rc = (Vu + Vc)/Vc.</p>
 <h4 id="f6-2"><span class="hn">2</span>Ciclos de cuatro y dos tiempos</h4><p><b>Cuatro tiempos</b>: admisión, compresión, explosión-expansión y escape, en dos vueltas del cigüeñal. <b>Dos tiempos</b>: el ciclo se completa en una vuelta; las lumbreras del cilindro sustituyen a las válvulas y el cárter hace de bomba; es más simple y ligero, pero contamina más. <b>Otto</b> (gasolina): mezcla aire-combustible encendida por la bujía. <b>Diésel</b>: se comprime solo aire hasta una temperatura que inflama el gasóleo inyectado; mayor relación de compresión y mayor rendimiento, motores más robustos. En un motor de 4T con z cilindros a n rpm hay z·n/2 explosiones por minuto.</p>
 <h4 id="f6-3"><span class="hn">3</span>Par, potencia y rendimiento</h4><p>El <b>par motor</b> M (N·m) es el momento que entrega el cigüeñal; la <b>potencia</b> es P = M·ω = M·2πn/60. Las curvas características muestran que el par máximo y la potencia máxima se dan a regímenes distintos. El <b>rendimiento</b> del ciclo Otto ideal es η = 1 − 1/rc^(γ−1): con rc = 10, η ≈ 60 %; los motores reales rondan el 25-35 % (gasolina) y el 35-45 % (diésel) por pérdidas de calor, rozamiento y combustión incompleta. El <b>consumo específico</b> (g/kWh) indica cuánto combustible gasta el motor por unidad de energía útil.</p>

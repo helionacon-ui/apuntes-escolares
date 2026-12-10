@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Operar con polinomios, dividir con la regla de Ruffini, usar el teorema del resto, factorizar y simplificar fracciones algebraicas sencillas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Grado: el mayor exponente. Raíz: valor que anula el polinomio.</li><li>Teorema del resto: el resto de dividir \(P(x)\) entre \(x-a\) es \(P(a)\).</li><li>Si \(P(a)=0\), entonces \(x-a\) es factor de \(P(x)\).</li><li>Las raíces enteras se buscan entre los divisores del término independiente.</li><li>Fracción algebraica: se simplifica factorizando numerador y denominador.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un polinomio es una suma de términos como 3x² − 5x + 2.</p><p>Factorizar es escribirlo como producto, como un número: 12 = 2·2·3.</p><p>Las raíces son los valores de x que hacen que el polinomio valga 0.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Polinomios y fracciones algebraicas</div><ul class="mp-r"><li><a class="mp-h" href="#f3-1"><i>1</i>Operaciones</a><span class="mp-ks"><span class="mp-k">sumar</span><span class="mp-k">multiplicar</span></span></li><li><a class="mp-h" href="#f3-2"><i>2</i>Ruffini y teorema del resto</a><span class="mp-ks"><span class="mp-k">teorema del resto</span></span></li><li><a class="mp-h" href="#f3-3"><i>3</i>Factorizar</a></li><li><a class="mp-h" href="#f3-4"><i>4</i>Fracciones algebraicas</a><span class="mp-ks"><span class="mp-k">simplifican</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f3-1"><span class="hn">1</span>Operaciones</h4><p>Para <b>sumar</b> se juntan términos semejantes; para <b>multiplicar</b>, cada término por cada término: \((2x-1)(x+3)=2x^2+6x-x-3=2x^2+5x-3\). Las identidades notables son productos frecuentes: \((x-4)^2=x^2-8x+16\), \((x+5)(x-5)=x^2-25\).</p>
 <h4 id="f3-2"><span class="hn">2</span>Ruffini y teorema del resto</h4><p>Para dividir entre \(x-a\) se usa la regla de Ruffini con los coeficientes (¡sin olvidar ceros de los términos que falten!). El <b>teorema del resto</b> dice que el resto es \(P(a)\): para saber si \(x=2\) es raíz de \(x^3-8\), basta calcular \(2^3-8=0\). Las raíces enteras de un polinomio con coeficientes enteros son divisores del término independiente: para \(x^3-2x^2-5x+6\) se prueban \(\pm1,\pm2,\pm3,\pm6\).</p>
 <h4 id="f3-3"><span class="hn">3</span>Factorizar</h4><p>Pasos: 1) sacar factor común; 2) buscar identidades notables; 3) si es de segundo grado, resolver la ecuación; 4) si es de grado mayor, Ruffini con los divisores. Ejemplo: \(x^3-2x^2-5x+6=(x-1)(x-3)(x+2)\). Una vez factorizado, las raíces se leen directamente: 1, 3 y −2.</p>

@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Resolver ecuaciones polinómicas, racionales, irracionales, exponenciales y logarítmicas, inecuaciones de una variable y sistemas lineales con el método de Gauss, comprobando siempre las soluciones.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Segundo grado: \(x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}\). Bicuadrada: cambio \(t=x^2\).</li><li>Irracionales: aislar la raíz, elevar al cuadrado y comprobar (pueden aparecer soluciones falsas).</li><li>Exponenciales: \(a^{f(x)}=a^{g(x)}\Rightarrow f(x)=g(x)\); si no, logaritmos.</li><li>Inecuaciones: raíces + tabla de signos. Al multiplicar por un negativo, la desigualdad cambia de sentido.</li><li>Gauss: hacer ceros por debajo de la diagonal; una fila 0 = k ≠ 0 indica sistema incompatible.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Resolver una ecuación es encontrar los números que la hacen verdadera.</p><p>Una inecuación tiene como solución un trozo de recta (intervalo), no un número suelto.</p><p>Un sistema son varias ecuaciones que deben cumplirse a la vez.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Ecuaciones, inecuaciones y sistemas</div><ul class="mp-r"><li><a class="mp-h" href="#f3-1"><i>1</i>Polinómicas, racionales e irracionales</a><span class="mp-ks"><span class="mp-k">polinómicas</span><span class="mp-k">Ruffini</span><span class="mp-k">bicuadradas</span></span></li><li><a class="mp-h" href="#f3-2"><i>2</i>Exponenciales y logarítmicas</a><span class="mp-ks"><span class="mp-k">logarítmicas</span></span></li><li><a class="mp-h" href="#f3-3"><i>3</i>Inecuaciones</a><span class="mp-ks"><span class="mp-k">sistemas de inecuaciones</span></span></li><li><a class="mp-h" href="#f3-4"><i>4</i>Sistemas y método de Gauss</a><span class="mp-ks"><span class="mp-k">compatible determinado</span><span class="mp-k">indeterminado</span><span class="mp-k">incompatible</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f3-1"><span class="hn">1</span>Polinómicas, racionales e irracionales</h4><p>Las <b>polinómicas</b> de grado mayor que 2 se factorizan con <b>Ruffini</b> probando divisores del término independiente: \(x^3-6x^2+11x-6=(x-1)(x-2)(x-3)\). Las <b>bicuadradas</b> \(ax^4+bx^2+c=0\) se resuelven con \(t=x^2\). En las <b>racionales</b> se multiplica por el mínimo común múltiplo y se descartan las soluciones que anulan algún denominador. En las <b>irracionales</b> se aísla la raíz y se eleva al cuadrado: \(\sqrt{x+7}=x+1\Rightarrow x+7=x^2+2x+1\Rightarrow x^2+x-6=0\Rightarrow x=2\) o \(x=-3\); comprobando, \(x=-3\) da \(2=-2\), falso. Solo vale \(x=2\).</p>
 <h4 id="f3-2"><span class="hn">2</span>Exponenciales y logarítmicas</h4><p>Si se pueden poner las dos partes con la misma base, se igualan exponentes: \(4^{x}=8\Rightarrow2^{2x}=2^3\Rightarrow x=\frac32\). Si aparecen \(a^x\) y \(a^{2x}\), cambio \(t=a^x\): \(4^x-3\cdot2^x-4=0\Rightarrow t^2-3t-4=0\Rightarrow t=4\) (la raíz \(t=-1\) no vale porque \(2^x>0\)) \(\Rightarrow x=2\). En las <b>logarítmicas</b> se agrupa con las propiedades hasta tener \(\log A=\log B\) y entonces \(A=B\). Hay que comprobar que los argumentos quedan positivos.</p>
 <h4 id="f3-3"><span class="hn">3</span>Inecuaciones</h4><p>Para \(P(x)>0\) o \(\frac{P(x)}{Q(x)}\le0\): se hallan raíces del numerador y del denominador, se ordenan en la recta y se estudia el signo en cada trozo. Los ceros del denominador nunca se incluyen. Ejemplo: \(\frac{x-2}{x+1}\ge0\): signo + en \((-\infty,-1)\), − en \((-1,2)\), + en \((2,\infty)\); solución \((-\infty,-1)\cup[2,\infty)\). Los <b>sistemas de inecuaciones</b> con dos incógnitas se resuelven dibujando: cada inecuación lineal es un semiplano y la solución es la región común.</p>

@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Plantear y resolver ecuaciones de distintos tipos y sistemas lineales de hasta tres incógnitas con el método de Gauss, interpretando la solución en el contexto del problema.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Segundo grado: \(x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}\); \(\Delta<0\): sin soluciones reales.</li><li>Irracionales y logarítmicas: comprobar siempre las soluciones.</li><li>Exponenciales: igualar bases o tomar logaritmos.</li><li>Gauss: escalonar haciendo ceros y despejar de abajo arriba.</li><li>Plantear: elige incógnitas, traduce cada frase a una ecuación, resuelve y comprueba.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una ecuación es una igualdad con una incógnita que hay que descubrir.</p><p>Un sistema son varias ecuaciones que se cumplen a la vez.</p><p>Muchos problemas de dinero, mezclas o repartos se resuelven planteando un sistema.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Ecuaciones y sistemas</div><ul class="mp-r"><li><a class="mp-h" href="#f4-1"><i>1</i>Ecuaciones de una incógnita</a><span class="mp-ks"><span class="mp-k">segundo grado</span><span class="mp-k">bicuadradas</span><span class="mp-k">racionales</span></span></li><li><a class="mp-h" href="#f4-2"><i>2</i>Sistemas lineales</a><span class="mp-ks"><span class="mp-k">método de Gauss</span></span></li><li><a class="mp-h" href="#f4-3"><i>3</i>Plantear problemas</a></li><li><a class="mp-h" href="#f4-4"><i>4</i>Sistemas no lineales</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f4-1"><span class="hn">1</span>Ecuaciones de una incógnita</h4><p>Las de <b>segundo grado</b> se resuelven con la fórmula; las <b>bicuadradas</b>, con el cambio \(t=x^2\); las de grado mayor, factorizando con Ruffini. Las <b>racionales</b> se multiplican por el mínimo común múltiplo (descartando soluciones que anulen denominadores) y las <b>irracionales</b> se resuelven aislando la raíz y elevando al cuadrado, comprobando al final. Las <b>exponenciales</b> aparecen en problemas de crecimiento: una población de 5000 habitantes que crece un 2 % anual tarda \(\frac{\ln 2}{\ln1{,}02}\approx35\) años en duplicarse.</p>
 <h4 id="f4-2"><span class="hn">2</span>Sistemas lineales</h4><p>Con dos incógnitas se usan sustitución, igualación o reducción. Gráficamente, cada ecuación es una recta y la solución es su punto de corte. Con tres incógnitas, el <b>método de Gauss</b>: se ordenan las ecuaciones, se hacen ceros debajo de la primera incógnita y luego de la segunda, y se despeja de abajo arriba. Si aparece \(0=0\), el sistema es indeterminado (infinitas soluciones, que se expresan con un parámetro); si aparece \(0=k\neq0\), es incompatible.</p>
 <h4 id="f4-3"><span class="hn">3</span>Plantear problemas</h4><p>Ejemplo: en una tienda de Murcia, 2 camisetas y 3 gorras cuestan 54 €, y 3 camisetas y 1 gorra, 46 €. Con \(c\) y \(g\): \(2c+3g=54\), \(3c+g=46\). De la segunda, \(g=46-3c\); sustituyendo, \(2c+138-9c=54\Rightarrow c=12\), \(g=10\). Siempre hay que comprobar que la solución tiene sentido (precios positivos, personas enteras…).</p>

@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -63,7 +63,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular primitivas inmediatas, aplicar la regla de Barrow y calcular áreas bajo una curva y entre dos curvas, interpretándolas en contextos económicos.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(\int x^n\,dx=\frac{x^{n+1}}{n+1}+C\) (\(n\neq-1\)); \(\int\frac1x\,dx=\ln|x|+C\); \(\int e^{kx}dx=\frac{e^{kx}}k+C\).</li><li>Barrow: \(\int_a^bf(x)\,dx=F(b)-F(a)\).</li><li>Linealidad: \(\int(f+g)=\int f+\int g\), \(\int kf=k\int f\); y \(\int_a^b+\int_b^c=\int_a^c\).</li><li>Área: halla los cortes con el eje y suma el valor absoluto de cada trozo.</li><li>Entre dos curvas: \(\int_a^b(\text{arriba}-\text{abajo})\,dx\) entre los cortes.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Integrar es lo contrario de derivar: si conoces el ritmo al que cambia algo (por ejemplo, el ingreso marginal), la integral te devuelve la cantidad total (el ingreso).</p><p>La integral definida tiene además un significado geométrico muy útil: el área bajo una curva. Si una gráfica muestra los litros por hora que entran en un embalse, el área bajo ella son los litros totales.</p><p>Para calcularla no hace falta sumar rectángulos: basta encontrar una primitiva y restar sus valores en los extremos (regla de Barrow).</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Integrales y cálculo de áreas</div><ul class="mp-r"><li><a class="mp-h" href="#f6-1"><i>1</i>Primitivas inmediatas</a></li><li><a class="mp-h" href="#f6-2"><i>2</i>Integral definida y Barrow</a></li><li><a class="mp-h" href="#f6-3"><i>3</i>Área bajo una curva</a></li><li><a class="mp-h" href="#f6-4"><i>4</i>Área entre dos curvas</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f6-1"><span class="hn">1</span>Primitivas inmediatas</h4><div class="eqd">\[\int k\,dx=kx+C\quad\int x^n\,dx=\frac{x^{n+1}}{n+1}+C\quad\int\frac1x\,dx=\ln|x|+C\quad\int e^{x}dx=e^x+C\]</div>
 <p>Con una función «de dentro» lineal: \(\int e^{2x}dx=\frac{e^{2x}}{2}+C\), \(\int\frac{1}{x+3}dx=\ln|x+3|+C\), \(\int(2x+1)^3dx=\frac{(2x+1)^4}{8}+C\).</p>
 <div class="box key"><b>Idea clave</b> Comprueba derivando: la derivada de tu resultado debe ser el integrando.</div>

@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#57534e">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Resolver en diédrico intersecciones de planos y de recta con plano, aplicar paralelismo y perpendicularidad y calcular distancias entre puntos, rectas y planos.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Intersección de dos planos: une el punto α₁ ∩ β₁ (traza H) con α₂ ∩ β₂ (traza V).</li><li>Intersección recta-plano: plano auxiliar proyectante que contenga a la recta; su intersección con el dado corta a la recta en el punto buscado.</li><li>Paralelismo: rectas con proyecciones paralelas; planos con trazas paralelas.</li><li>Recta perpendicular a un plano: r′ ⊥ α₁ y r″ ⊥ α₂.</li><li>Distancias: siempre se reducen a hallar un segmento perpendicular y su verdadera magnitud.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Dos paredes se cortan en una arista; una columna atraviesa el suelo en un punto. Esas intersecciones hay que dibujarlas en planta y alzado.</p><p>En diédrico, los planos se representan por sus «huellas» en el suelo y en la pared del fondo: las trazas.</p><p>Con unas pocas reglas (intersecciones, paralelismo y perpendicularidad) se resuelven casi todos los problemas métricos.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Sistema diédrico II: intersecciones, paralelismo, perpendicularidad y distancias</div><ul class="mp-r"><li><a class="mp-h" href="#f7-1"><i>1</i>Intersecciones</a><span class="mp-ks"><span class="mp-k">Plano con plano</span><span class="mp-k">Recta con plano</span><span class="mp-k">plano proyectante</span></span></li><li><a class="mp-h" href="#f7-2"><i>2</i>Paralelismo y perpendicularidad</a><span class="mp-ks"><span class="mp-k">perpendicular a un plano</span><span class="mp-k">r′ ⊥ α₁</span><span class="mp-k">r″ ⊥ α₂</span></span></li><li><a class="mp-h" href="#f7-3"><i>3</i>Distancias</a><span class="mp-ks"><span class="mp-k">Entre dos puntos</span><span class="mp-k">De un punto a un plano</span><span class="mp-k">De un punto a una recta</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f7-1"><span class="hn">1</span>Intersecciones</h4><p><b>Plano con plano</b>: la recta común pasa por el punto donde se cortan las trazas horizontales (H, con H″ en la LT) y por el punto donde se cortan las verticales (V, con V′ en la LT). Si las trazas de un nombre no se cortan en el dibujo, se usa un plano auxiliar (horizontal o frontal) que corte a ambos. <b>Recta con plano</b>: se hace pasar por la recta un <b>plano proyectante</b> (por ejemplo, vertical: su traza horizontal coincide con r′); se halla la intersección i de ese plano con el dado; el punto común I es el corte de i con r. Hay que estudiar después la <b>visibilidad</b>: la parte de la recta oculta por el plano se dibuja discontinua.</p>
 <h4 id="f7-2"><span class="hn">2</span>Paralelismo y perpendicularidad</h4><p>Dos rectas paralelas tienen sus proyecciones del mismo nombre paralelas. Dos planos paralelos tienen sus trazas del mismo nombre paralelas. Una recta es paralela a un plano si es paralela a alguna recta de ese plano. Por el <b>teorema de las tres perpendiculares</b>, una recta es <b>perpendicular a un plano</b> si sus proyecciones son perpendiculares a las trazas del mismo nombre: <b>r′ ⊥ α₁</b> y <b>r″ ⊥ α₂</b>. Para trazar el plano perpendicular a una recta por un punto P, se usa una recta horizontal del plano (su proyección horizontal es perpendicular a r′) que pase por P; su traza vertical da un punto de α₂.</p>
 <h4 id="f7-3"><span class="hn">3</span>Distancias</h4><p><b>Entre dos puntos</b>: verdadera magnitud del segmento (triángulo, giro o cambio de plano). <b>De un punto a un plano</b>: recta perpendicular por el punto, intersección con el plano y verdadera magnitud del segmento. <b>De un punto a una recta</b>: plano perpendicular a la recta por el punto; su intersección con la recta es el pie de la perpendicular. <b>Entre planos paralelos</b>: una perpendicular común y sus dos puntos de corte. <b>Entre rectas que se cruzan</b>: con cambios de plano se pone una de ellas de punta; la distancia aparece en verdadera magnitud como perpendicular desde ese punto a la otra proyección.</p>

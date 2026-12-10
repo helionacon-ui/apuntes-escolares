@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#57534e">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Definir homología y afinidad, determinar sus elementos (centro, eje, dirección, rectas límite), construir figuras homólogas y afines y aplicarlas a secciones y a la elipse.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Homología: transformación plana con un centro O y un eje e. Puntos homólogos alineados con O; rectas homólogas se cortan en el eje.</li><li>Se define con centro, eje y un par de puntos homólogos (A, A′).</li><li>Rectas límite: paralelas al eje; sus puntos se transforman en puntos del infinito.</li><li>Afinidad: homología de centro impropio. Las rectas AA′ son paralelas a una dirección; razón k = distancia de A′ al eje / distancia de A.</li><li>Aplicaciones: sección de una pirámide (homología) o de un prisma (afinidad) en verdadera magnitud; trazado de la elipse.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La homología es lo que ocurre con la sombra de un objeto iluminado por una bombilla sobre un plano inclinado: la figura se deforma, pero mantiene ciertos alineamientos.</p><p>Si la luz viene del sol (rayos paralelos), la deformación es una afinidad.</p><p>En examen te darán el centro, el eje y un par de puntos, y tendrás que transformar un polígono punto a punto.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Homología y afinidad</div><ul class="mp-r"><li><a class="mp-h" href="#f4-1"><i>1</i>Homología plana</a><span class="mp-ks"><span class="mp-k">homología</span><span class="mp-k">centro O</span><span class="mp-k">eje e</span></span></li><li><a class="mp-h" href="#f4-2"><i>2</i>Afinidad</a><span class="mp-ks"><span class="mp-k">paralelas</span><span class="mp-k">dirección de afinidad</span><span class="mp-k">razón</span></span></li><li><a class="mp-h" href="#f4-3"><i>3</i>Aplicación a sistemas de representación</a><span class="mp-ks"><span class="mp-k">pirámide</span><span class="mp-k">prisma</span><span class="mp-k">abatir</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f4-1"><span class="hn">1</span>Homología plana</h4><p>Una <b>homología</b> es una transformación del plano que cumple: 1) cada punto y su homólogo están alineados con un punto fijo, el <b>centro O</b>; 2) cada recta y su homóloga se cortan en una recta fija, el <b>eje e</b>; los puntos del eje son dobles. Queda determinada por el centro, el eje y un par de puntos homólogos A y A′ (que deben estar alineados con O). Para hallar B′: se une A con B hasta cortar al eje en M; la recta MA′ es la homóloga de AB, y su corte con OB es <b>B′</b>. Si AB es paralela al eje, A′B′ también lo es. Las <b>rectas límite</b> (RL y RL′) son paralelas al eje: los puntos de RL se transforman en puntos del infinito. Cumplen que la distancia de RL al eje es igual a la de O a RL′ (y viceversa). Con ellas se clasifica la imagen de una circunferencia: si no corta a la recta límite, su homóloga es una <b>elipse</b>; si es tangente, una <b>parábola</b>; si la corta, una <b>hipérbola</b>.</p>
 <h4 id="f4-2"><span class="hn">2</span>Afinidad</h4><p>Si el centro es un punto del infinito, las rectas que unen puntos homólogos son <b>paralelas</b> a una <b>dirección de afinidad</b>, y la transformación se llama <b>afinidad</b>. Se define con el eje, la dirección y un par de puntos, o con el eje y la <b>razón</b> k (cociente de distancias de A′ y de A al eje medidas en la dirección de afinidad). Si la dirección es perpendicular al eje, la afinidad es <b>ortogonal</b>. La afinidad conserva el paralelismo y la razón entre segmentos paralelos, y transforma una circunferencia en una <b>elipse</b>; los diámetros perpendiculares de la circunferencia se transforman en <b>diámetros conjugados</b> de la elipse.</p>
 <h4 id="f4-3"><span class="hn">3</span>Aplicación a sistemas de representación</h4><p>Al seccionar una <b>pirámide</b> por un plano, la base y la sección son figuras homólogas: centro en el vértice de la pirámide y eje en la intersección del plano secante con el plano de la base. En un <b>prisma</b> la relación es una afinidad con dirección la de las aristas laterales. Además, al <b>abatir</b> un plano en diédrico, la proyección horizontal de una figura y su abatimiento son afines (eje: la traza horizontal; dirección: perpendicular a ella). Esto permite obtener la verdadera magnitud de una sección sin construcciones repetidas.</p>

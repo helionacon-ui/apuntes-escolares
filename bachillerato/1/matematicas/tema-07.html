@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Escribir la ecuación de una recta en todas sus formas, estudiar posiciones relativas y calcular ángulos y distancias entre puntos y rectas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Pendiente \(m=\frac{v_2}{v_1}=\tan\alpha\). En \(Ax+By+C=0\), \(\vec n=(A,B)\) es perpendicular y \(\vec v=(-B,A)\) es director.</li><li>Paralelas: misma pendiente. Perpendiculares: \(m\cdot m'=-1\).</li><li>Distancia entre puntos: \(d(A,B)=|\vec{AB}|\).</li><li>Distancia de \(P(x_0,y_0)\) a \(Ax+By+C=0\): \(d=\frac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}\).</li><li>Ángulo entre rectas: \(\cos\alpha=\frac{|\vec v\cdot\vec w|}{|\vec v||\vec w|}\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una recta queda determinada por dos puntos, o por un punto y su inclinación.</p><p>La pendiente dice cuánto sube la recta por cada unidad que avanza.</p><p>La geometría analítica traduce dibujos en ecuaciones y al revés.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Geometría analítica: rectas</div><ul class="mp-r"><li><a class="mp-h" href="#f7-1"><i>1</i>Ecuaciones de la recta</a><span class="mp-ks"><span class="mp-k">vectorial</span><span class="mp-k">paramétricas</span><span class="mp-k">continua</span></span></li><li><a class="mp-h" href="#f7-2"><i>2</i>Posiciones relativas</a><span class="mp-ks"><span class="mp-k">secantes</span><span class="mp-k">paralelas</span><span class="mp-k">coincidentes</span></span></li><li><a class="mp-h" href="#f7-3"><i>3</i>Distancias y ángulos</a><span class="mp-ks"><span class="mp-k">mediatriz</span><span class="mp-k">bisectriz</span></span></li><li><a class="mp-h" href="#f7-4"><i>4</i>Aplicaciones</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f7-1"><span class="hn">1</span>Ecuaciones de la recta</h4><p>Con un punto \(A(a_1,a_2)\) y un vector director \(\vec v=(v_1,v_2)\): <b>vectorial</b> \((x,y)=A+t\vec v\); <b>paramétricas</b> \(x=a_1+tv_1,\ y=a_2+tv_2\); <b>continua</b> \(\frac{x-a_1}{v_1}=\frac{y-a_2}{v_2}\); quitando denominadores, la <b>general</b> \(Ax+By+C=0\); despejando \(y\), la <b>explícita</b> \(y=mx+n\), con pendiente \(m\) y ordenada en el origen \(n\). Por \(A(1,1)\) con \(\vec v=(1,2)\): \(\frac{x-1}1=\frac{y-1}2\Rightarrow2x-y-1=0\Rightarrow y=2x-1\).</p>
 <h4 id="f7-2"><span class="hn">2</span>Posiciones relativas</h4><p>Dos rectas \(Ax+By+C=0\) y \(A'x+B'y+C'=0\) son <b>secantes</b> si \(\frac{A}{A'}\neq\frac{B}{B'}\) (se cortan en un punto, que se halla resolviendo el sistema), <b>paralelas</b> si \(\frac A{A'}=\frac B{B'}\neq\frac C{C'}\) y <b>coincidentes</b> si las tres razones son iguales. Son perpendiculares si sus vectores directores lo son: \(m\cdot m'=-1\).</p>
 <h4 id="f7-3"><span class="hn">3</span>Distancias y ángulos</h4><p>La distancia de un punto a una recta es la del punto al pie de la perpendicular: \(d(P,r)=\frac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}\). La distancia entre dos paralelas es la de un punto de una a la otra. El ángulo entre dos rectas es el agudo que forman sus vectores directores. La <b>mediatriz</b> de un segmento (puntos a igual distancia de los extremos) y la <b>bisectriz</b> de un ángulo son ejemplos de lugares geométricos que llevan al tema siguiente.</p>

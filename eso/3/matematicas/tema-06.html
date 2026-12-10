@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Reconocer regularidades en sucesiones, obtener su término general y trabajar con progresiones aritméticas y geométricas: término general, suma de términos y problemas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Sucesión: lista ordenada de números a₁, a₂, a₃…; aₙ es el término general.</li><li>Aritmética: cada término es el anterior más d (diferencia).</li><li>Geométrica: cada término es el anterior por r (razón).</li><li>\(a_n=a_1+(n-1)d\); \(S_n=\frac{(a_1+a_n)\,n}2\).</li><li>\(a_n=a_1r^{n-1}\); \(S_n=\frac{a_1(r^n-1)}{r-1}\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Busca qué se hace para pasar de un término al siguiente: ¿se suma o se multiplica siempre lo mismo?</p><p>Escribe los primeros términos en una tabla con n = 1, 2, 3…</p><p>Comprueba la fórmula con un término que ya conozcas.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Sucesiones y progresiones</div><ul class="mp-r"><li><a class="mp-h" href="#f6-1"><i>1</i>Sucesiones</a><span class="mp-ks"><span class="mp-k">término general</span><span class="mp-k">recurrente</span></span></li><li><a class="mp-h" href="#f6-2"><i>2</i>Progresiones aritméticas</a></li><li><a class="mp-h" href="#f6-3"><i>3</i>Progresiones geométricas</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f6-1"><span class="hn">1</span>Sucesiones</h4><p>Una sucesión puede darse por su <b>término general</b> (\(a_n=n^2+1\): 2, 5, 10, 17…) o de forma <b>recurrente</b>, a partir de los anteriores (Fibonacci: 1, 1, 2, 3, 5, 8…). Ejemplos de regularidades: números cuadrados, triangulares (1, 3, 6, 10…), impares.</p>
 <h4 id="f6-2"><span class="hn">2</span>Progresiones aritméticas</h4><p>Diferencia constante \(d\). Ejemplo: las filas de un graderío con 20, 23, 26… asientos: \(a_n=20+3(n-1)\); la fila 15 tiene \(20+42=62\). Total de 15 filas: \(S_{15}=\frac{(20+62)\cdot15}2=615\) asientos. La fórmula de la suma sale de emparejar el primero con el último, el segundo con el penúltimo…</p>
 <h4 id="f6-3"><span class="hn">3</span>Progresiones geométricas</h4><p>Razón constante \(r\). Un vídeo que cada persona reenvía a 3: 1, 3, 9, 27… \(a_n=3^{n-1}\); en el paso 10 ya son \(3^9=19\,683\). Si \(0<r<1\), los términos disminuyen: un balón que rebota al 60 % de la altura anterior. Interés compuesto, crecimiento de bacterias y desintegración radiactiva siguen progresiones geométricas.</p>

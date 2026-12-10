@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#475569">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Descomponer problemas en pasos, representar algoritmos con diagramas de flujo y pseudocódigo, y programar con variables, condicionales, bucles y funciones en bloques y en texto.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Algoritmo: lista ordenada y finita de pasos para resolver un problema.</li><li>Diagrama de flujo: óvalo (inicio/fin), rectángulo (acción), rombo (decisión).</li><li>Variables guardan datos; condicionales eligen; bucles repiten.</li><li>Funciones: trozos de código con nombre que se reutilizan.</li><li>Traza: seguir el programa paso a paso para comprobarlo.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un ordenador solo hace lo que le dices, paso a paso.</p><p>Una receta de cocina ya es un algoritmo.</p><p>Programar es escribir esos pasos en un lenguaje que entienda la máquina.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Algoritmos y programación</div><ul class="mp-r"><li><a class="mp-h" href="#f7-1"><i>1</i>Pensamiento computacional</a><span class="mp-ks"><span class="mp-k">descomponer</span><span class="mp-k">reconocer patrones</span><span class="mp-k">abstraer</span></span></li><li><a class="mp-h" href="#f7-2"><i>2</i>Estructuras básicas</a><span class="mp-ks"><span class="mp-k">variable</span><span class="mp-k">condicional</span><span class="mp-k">bucle</span></span></li><li><a class="mp-h" href="#f7-3"><i>3</i>De bloques a texto</a><span class="mp-ks"><span class="mp-k">sangría</span><span class="mp-k">traza</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f7-1"><span class="hn">1</span>Pensamiento computacional</h4><p>Consiste en <b>descomponer</b> un problema en partes, <b>reconocer patrones</b>, <b>abstraer</b> lo importante y diseñar un <b>algoritmo</b>. Antes de programar se escribe en <b>pseudocódigo</b> o se dibuja un <b>diagrama de flujo</b>.</p>
 <h4 id="f7-2"><span class="hn">2</span>Estructuras básicas</h4><p>Una <b>variable</b> guarda un dato que puede cambiar (puntos = 0). Un <b>condicional</b> ejecuta una parte u otra: <i>si</i> la temperatura &gt; 30 <i>entonces</i> enciende el ventilador. Un <b>bucle</b> repite: <i>mientras</i> no llegue a la meta, avanza; <i>repetir</i> 4 veces, gira 90°. Una <b>función</b> agrupa instrucciones con un nombre: <i>dibujar_cuadrado(lado)</i>.</p>
 <h4 id="f7-3"><span class="hn">3</span>De bloques a texto</h4><p>En bloques (Scratch, MakeCode) las piezas encajan y no hay errores de escritura. En texto (Python) se escribe, por ejemplo: <code>for i in range(1, 11): s = s + i</code>. La <b>sangría</b> indica qué instrucciones están dentro del bucle. Para encontrar fallos se hace una <b>traza</b>: anotar el valor de cada variable en cada vuelta.</p>

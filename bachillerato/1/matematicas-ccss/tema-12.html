@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Reconocer y usar la distribución binomial para contar éxitos y la normal para variables continuas, tipificando y usando la tabla N(0, 1), e interpretar los resultados en contextos reales.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Binomial: \(n\) pruebas independientes, éxito con probabilidad \(p\): \(P(X=k)=\binom nk p^k(1-p)^{n-k}\).</li><li>Media \(np\), desviación \(\sqrt{np(1-p)}\).</li><li>Normal \(N(\mu,\sigma)\): tipificar \(Z=\frac{X-\mu}{\sigma}\) y usar la tabla.</li><li>\(P(Z\ge z)=1-P(Z\le z)\); \(P(Z\le-z)=1-P(Z\le z)\).</li><li>Aproximadamente el 68 %, 95 % y 99,7 % de los datos están a 1, 2 y 3 desviaciones de la media.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Muchos fenómenos se repiten igual muchas veces: lanzar una moneda, atender a clientes. Contar éxitos lleva a la binomial.</p><p>Las medidas como la estatura forman una campana: la mayoría cerca de la media y pocos en los extremos.</p><p>La probabilidad en una variable continua es un área bajo la curva.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Distribuciones binomial y normal</div><ul class="mp-r"><li><a class="mp-h" href="#f12-1"><i>1</i>Variables aleatorias</a><span class="mp-ks"><span class="mp-k">discreta</span><span class="mp-k">continua</span></span></li><li><a class="mp-h" href="#f12-2"><i>2</i>Distribución binomial</a></li><li><a class="mp-h" href="#f12-3"><i>3</i>Distribución normal</a><span class="mp-ks"><span class="mp-k">tipifica</span></span></li><li><a class="mp-h" href="#f12-4"><i>4</i>Aproximación de la binomial</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f12-1"><span class="hn">1</span>Variables aleatorias</h4><p>Una variable aleatoria asigna un número a cada resultado de un experimento. Es <b>discreta</b> si toma valores aislados (número de caras) y <b>continua</b> si toma cualquier valor de un intervalo (tiempo de espera). Una discreta se describe con su tabla de probabilidades, su media \(\mu=\sum x_ip_i\) y su desviación típica.</p>
 <h4 id="f12-2"><span class="hn">2</span>Distribución binomial</h4><p>Si un experimento con dos resultados (éxito con probabilidad \(p\)) se repite \(n\) veces de forma independiente, el número de éxitos sigue una \(B(n,p)\). Ejemplo: si el 20 % de los clientes de una tienda compra un producto, de 10 clientes, \(P(X=3)=\binom{10}3\,0{,}2^3\,0{,}8^7\approx0{,}201\) y \(P(X\ge1)=1-0{,}8^{10}\approx0{,}893\). La media es \(np=2\) clientes.</p>
 <h4 id="f12-3"><span class="hn">3</span>Distribución normal</h4><p>La \(N(\mu,\sigma)\) tiene forma de campana simétrica centrada en \(\mu\). Para calcular probabilidades se <b>tipifica</b>: \(Z=\frac{X-\mu}{\sigma}\) sigue una \(N(0,1)\), cuya tabla da \(P(Z\le z)\). Si la estatura de los chicos de 1.º de Bachillerato sigue \(N(170,8)\): \(P(X<180)=P(Z<1{,}25)=0{,}8944\); \(P(160<X<180)=0{,}8944-(1-0{,}8944)=0{,}7888\).</p>

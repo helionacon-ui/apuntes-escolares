@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Aplicar el primer principio a procesos de gases, calcular trabajo y calor en transformaciones sencillas, enunciar el segundo principio y calcular rendimientos reales e ideales (Carnot), potencias y consumos de combustible.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Primer principio: Q = ΔU + W (Q absorbido > 0; W realizado por el gas > 0).</li><li>Isobárico: W = p·ΔV. Isotérmico: W = n·R·T·ln(V₂/V₁). Adiabático: Q = 0, p·V^γ = cte.</li><li>Rendimiento: η = W/Q₁ = 1 − Q₂/Q₁. Carnot: η = 1 − T₂/T₁ (en K).</li><li>Potencia útil = η · potencia aportada; potencia aportada = consumo (kg/s) · poder calorífico (J/kg).</li><li>Ninguna máquina real supera el rendimiento de Carnot entre los mismos focos.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una máquina térmica convierte calor en trabajo: motores de coche, turbinas de una central.</p><p>Siempre necesita un foco caliente y uno frío, y siempre pierde parte del calor.</p><p>El rendimiento dice qué parte del calor se convierte en trabajo útil.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Termodinámica y máquinas térmicas</div><ul class="mp-r"><li><a class="mp-h" href="#f5-1"><i>1</i>Primer principio</a><span class="mp-ks"><span class="mp-k">Q = ΔU + W</span><span class="mp-k">isocórico</span><span class="mp-k">isobárico</span></span></li><li><a class="mp-h" href="#f5-2"><i>2</i>Segundo principio y Carnot</a><span class="mp-ks"><span class="mp-k">rendimiento</span><span class="mp-k">ciclo de Carnot</span><span class="mp-k">η = 1 − T₂/T₁</span></span></li><li><a class="mp-h" href="#f5-3"><i>3</i>Potencia y consumo</a></li><li><a class="mp-h" href="#f5-4"><i>4</i>Tipos de máquinas térmicas</a><span class="mp-ks"><span class="mp-k">combustión externa</span><span class="mp-k">combustión interna</span><span class="mp-k">máquinas frigoríficas</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f5-1"><span class="hn">1</span>Primer principio</h4><p>La energía se conserva: el calor Q que recibe un sistema se invierte en aumentar su energía interna ΔU y en realizar trabajo W: <b>Q = ΔU + W</b>. En un gas ideal, la energía interna solo depende de la temperatura. Trabajo en procesos sencillos: <b>isocórico</b> (V constante): W = 0, Q = ΔU; <b>isobárico</b> (p constante): W = p·(V₂ − V₁); <b>isotérmico</b> (T constante): ΔU = 0, Q = W = nRT·ln(V₂/V₁); <b>adiabático</b> (sin intercambio de calor): Q = 0, W = −ΔU y p·V^γ = constante (γ ≈ 1,4 para el aire). En un diagrama p-V el trabajo es el área bajo la curva; en un ciclo, el área encerrada.</p>
 <h4 id="f5-2"><span class="hn">2</span>Segundo principio y Carnot</h4><p>Es imposible construir una máquina que transforme íntegramente en trabajo el calor de un único foco (Kelvin-Planck): siempre hay que ceder calor Q₂ a un foco frío. El <b>rendimiento</b> es η = W/Q₁ = (Q₁ − Q₂)/Q₁. El <b>ciclo de Carnot</b> (expansión isotérmica, expansión adiabática, compresión isotérmica, compresión adiabática) es reversible e ideal y tiene el máximo rendimiento posible: <b>η = 1 − T₂/T₁</b>, con T en kelvin. Para aumentarlo hay que subir T₁ o bajar T₂. La central de ciclo combinado de Escombreras (Cartagena) encadena una turbina de gas y una de vapor para aprovechar mejor el calor.</p>
 <h4 id="f5-3"><span class="hn">3</span>Potencia y consumo</h4><p>Si un motor consume combustible con un caudal másico ṁ (kg/s) y poder calorífico Pc (J/kg), la potencia aportada es P₁ = ṁ·Pc y la útil P = η·ṁ·Pc. Con caudal volumétrico se usa la densidad: ṁ = ρ·Q<sub>v</sub>. Unidades frecuentes: 1 kWh = 3,6·10⁶ J; 1 kcal = 4,18 kJ; 1 CV = 736 W. El calor que no se aprovecha (Q₂) se disipa por el escape y la refrigeración.</p>

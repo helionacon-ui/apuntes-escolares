@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#475569">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Distinguir sistemas de control en lazo abierto y cerrado, identificar sensores y actuadores, y programar una placa microcontroladora para que un robot o sistema reaccione a su entorno.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Sistema de control: entrada → controlador → salida.</li><li>Lazo abierto: no comprueba el resultado. Lazo cerrado: realimentación.</li><li>Sensores (entradas) y actuadores (salidas).</li><li>Microcontrolador: ordenador pequeño en una placa (Arduino, micro:bit…).</li><li>Entradas y salidas digitales (0/1) y analógicas (valores intermedios).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Muchos aparatos funcionan solos: la nevera, el semáforo, el ascensor.</p><p>Miden algo, deciden y actúan.</p><p>Un robot hace lo mismo, pero puedes cambiar su programa.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Sistemas de control y robótica</div><ul class="mp-r"><li><a class="mp-h" href="#f8-1"><i>1</i>Lazo abierto y cerrado</a><span class="mp-ks"><span class="mp-k">lazo abierto</span><span class="mp-k">lazo cerrado</span><span class="mp-k">histéresis</span></span></li><li><a class="mp-h" href="#f8-2"><i>2</i>Microcontroladores</a><span class="mp-ks"><span class="mp-k">microcontrolador</span><span class="mp-k">digitales</span><span class="mp-k">analógicas</span></span></li><li><a class="mp-h" href="#f8-3"><i>3</i>Robótica</a><span class="mp-ks"><span class="mp-k">robot</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f8-1"><span class="hn">1</span>Lazo abierto y cerrado</h4><p>En un sistema en <b>lazo abierto</b> la salida no influye en la decisión: la lavadora sigue su programa aunque la ropa ya esté limpia. En <b>lazo cerrado</b> un sensor mide el resultado y el controlador corrige: el termostato enciende la calefacción cuando la temperatura baja de la consigna y la apaga al superarla. Para que no encienda y apague sin parar se usa una <b>histéresis</b>.</p>
 <h4 id="f8-2"><span class="hn">2</span>Microcontroladores</h4><p>Un <b>microcontrolador</b> es un pequeño ordenador con entradas y salidas. Se programa en bloques o en texto. Las entradas <b>digitales</b> solo valen 0 o 1 (pulsador); las <b>analógicas</b> dan un número en un rango (LDR, potenciómetro). Las salidas pueden encender un LED, mover un <b>servomotor</b> a un ángulo o activar un <b>relé</b> que controla un aparato de más potencia.</p>
 <h4 id="f8-3"><span class="hn">3</span>Robótica</h4><p>Un <b>robot</b> combina sensores, un controlador programable y actuadores. Un robot sigue-líneas usa dos sensores infrarrojos: si el izquierdo ve la línea negra, gira a la izquierda; si el derecho, a la derecha. Un robot que evita obstáculos usa ultrasonidos: si la distancia es menor de 15 cm, retrocede y gira. En la industria de la Región hay robots en conserveras, en el puerto de Cartagena y en almacenes de fruta.</p>

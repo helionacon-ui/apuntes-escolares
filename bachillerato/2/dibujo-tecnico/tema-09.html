@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#57534e">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Representar en diédrico conos, cilindros y esferas, situar puntos en su superficie, hallar secciones planas con su verdadera magnitud y desarrollar conos y cilindros.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Superficie radiada: generada por rectas que pasan por un punto (cono) o son paralelas a una dirección (cilindro).</li><li>Puntos sobre cono y cilindro: por generatrices; sobre la esfera: por paralelos (circunferencias horizontales).</li><li>Sección de un cilindro por un plano oblicuo: elipse (eje menor = diámetro del cilindro).</li><li>Sección de la esfera: siempre una circunferencia; el centro es el pie de la perpendicular desde el centro de la esfera.</li><li>Desarrollo del cono recto: sector circular de radio la generatriz g y ángulo θ = 360° · r / g.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un cucurucho, una lata y una pelota: tres superficies que aparecen en cualquier pieza técnica.</p><p>Para dibujar un punto sobre ellas se usan líneas auxiliares que sí sabemos dibujar: rectas (generatrices) o circunferencias (paralelos).</p><p>Cortarlas con un plano da curvas que ya conoces: elipses, parábolas, hipérbolas o circunferencias.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Superficies radiadas y de revolución: cono, cilindro y esfera</div><ul class="mp-r"><li><a class="mp-h" href="#f9-1"><i>1</i>Representación</a><span class="mp-ks"><span class="mp-k">cono recto</span><span class="mp-k">cilindro recto</span><span class="mp-k">esfera</span></span></li><li><a class="mp-h" href="#f9-2"><i>2</i>Secciones planas</a><span class="mp-ks"><span class="mp-k">Cilindro</span><span class="mp-k">elipse</span><span class="mp-k">Cono</span></span></li><li><a class="mp-h" href="#f9-3"><i>3</i>Desarrollos</a><span class="mp-ks"><span class="mp-k">desarrollo</span><span class="mp-k">sector circular</span><span class="mp-k">θ = 360° · r / g</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f9-1"><span class="hn">1</span>Representación</h4><p>Un <b>cono recto</b> con base en el PH se representa en planta con una circunferencia (y el vértice en el centro) y en alzado con un triángulo isósceles (contorno aparente). Un <b>cilindro recto</b>: circunferencia y rectángulo. Una <b>esfera</b>: dos circunferencias iguales de radio el de la esfera (ecuador en planta, meridiano principal en alzado). Para situar un punto P de la superficie conocida una proyección: en el cono, se traza la generatriz que pasa por P′ (desde V′) y se lleva al alzado, o el <b>paralelo</b> por P (circunferencia horizontal); en la esfera, el paralelo por P″ (una horizontal en el alzado) se dibuja en planta como circunferencia y P′ está sobre ella.</p>
 <h4 id="f9-2"><span class="hn">2</span>Secciones planas</h4><p><b>Cilindro</b>: un plano oblicuo al eje produce una <b>elipse</b>; su eje menor es el diámetro del cilindro y el mayor se ve en la proyección donde el plano es proyectante. <b>Cono</b>: según el ángulo del plano con el eje, <b>elipse</b>, <b>parábola</b> o <b>hipérbola</b>; se obtienen puntos cortando con planos auxiliares horizontales (cada uno da un paralelo y una recta del plano) o con generatrices. Los puntos notables (extremos de los ejes, puntos en los contornos aparentes) deben hallarse con precisión. <b>Esfera</b>: siempre una <b>circunferencia</b>, que en las proyecciones se ve como elipse si el plano es oblicuo. Su verdadera magnitud se obtiene por abatimiento; el radio es √(R² − d²), siendo d la distancia del centro al plano.</p>
 <h4 id="f9-3"><span class="hn">3</span>Desarrollos</h4><p>El <b>desarrollo</b> de un cilindro recto es un rectángulo de base 2πr y altura h; el de un cono recto, un <b>sector circular</b> de radio la generatriz g = √(r² + h²) y ángulo <b>θ = 360° · r / g</b>. Para llevar al desarrollo una línea de sección (la «transformada»), se divide la base en partes iguales y se mide la verdadera magnitud de cada tramo de generatriz entre la base y la sección (en el cono, girándola hasta el contorno aparente). Es la base de la calderería y de la fabricación de piezas en chapa.</p>

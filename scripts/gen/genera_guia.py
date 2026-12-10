@@ -13,7 +13,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..'))
 sys.path.insert(0, AQUI)
 
-V = '20261209b'  # versión de los recursos comunes (cambia para saltar la caché)
+V = '20261210a'  # versión de los recursos comunes (cambia para saltar la caché)
 
 
 def esc(s):
@@ -89,6 +89,31 @@ def crumb(G, *partes):
     return '<div class="crumb">' + '<span class="sep">›</span>'.join(p) + '</div>'
 
 
+# palabras en negrita que son avisos y no conceptos: no van al mapa del tema
+NO_CLAVE = {'cuidado', 'ojo', 'ejemplo', 'ejemplos', 'truco', 'nota', 'importante', 'atención', 'recuerda', 'fíjate', 'idea',
+            'clave', 'idea clave', 'resumen', 'solución', 'regla', 'error', 'error típico', 'pista', 'paso 1', 'paso 2', 'paso 3', 'paso 4',
+            'sí', 'no', 'example', 'note', 'tip', 'remember'}
+
+def mapa_tema(T):
+    """Diagrama «Mapa del tema»: el título en el centro, las partes de «A fondo» como ramas
+    y, colgando de cada una, las palabras clave que el texto pone en negrita."""
+    n, ramas = T['n'], []
+    for i, (h, body) in enumerate(T['fondo']):
+        vistos, claves = set(), []
+        for m in re.findall(r'<(?:b|strong)>(.*?)</(?:b|strong)>', body, flags=re.S):
+            t = texto_plano(m).strip(' .,:;')
+            k = t.lower()
+            if k in NO_CLAVE or k == texto_plano(h).lower():
+                continue
+            if 2 <= len(t) <= 30 and k not in vistos and not re.fullmatch(r'[\d\s.,=+\-×·/]+', t):
+                vistos.add(k); claves.append(t)
+        ramas.append(f'<li><a class="mp-h" href="#f{n}-{i + 1}"><i>{i + 1}</i>{esc(texto_plano(h))}</a>'
+                     + (('<span class="mp-ks">' + ''.join(f'<span class="mp-k">{esc(k)}</span>' for k in claves[:3]) + '</span>') if claves else '') + '</li>')
+    return ('<figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp">'
+            f'<div class="mp-c">{esc(T["titulo"])}</div><ul class="mp-r">' + ''.join(ramas) + '</ul></div>'
+            '<figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure>')
+
+
 def tema_html(G, T, prev, nxt):
     n = T['n']
     sec = [('obj', 'Objetivo'), ('flash', 'Resumen flash'), ('cero', 'Desde cero'), ('fondo', 'A fondo'), ('img', 'En imágenes'),
@@ -112,7 +137,7 @@ def tema_html(G, T, prev, nxt):
     P.append('<h2 id="cero">Desde cero</h2><div class="zero">' + ''.join(
         f'<p{" class=\"lede\"" if i == 0 else ""}>{p}</p>' for i, p in enumerate(T['cero'])) + '</div>')
     # 4 a fondo
-    P.append('<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">')
+    P.append('<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in">' + mapa_tema(T) + '<div class="deep">')
     for i, (h, body) in enumerate(T['fondo']):
         P.append(f'<h4 id="f{n}-{i + 1}"><span class="hn">{i + 1}</span>{h}</h4>{body}')
     P.append('</div></div></details>')

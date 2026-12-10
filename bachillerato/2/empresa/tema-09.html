@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#065f46">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular productividades y su variación, clasificar los costes, calcular el umbral de rentabilidad y el beneficio, decidir entre producir o comprar y explicar la gestión de inventarios.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Productividad de un factor = producción / cantidad de factor (ej.: unidades por hora). Tasa de variación = (P₁ − P₀) / P₀ × 100.</li><li>Productividad global = valor de la producción / coste de los factores (∑ p·Q / ∑ precio·factor).</li><li>Costes fijos (no dependen de Q) y variables (dependen de Q). CT = CF + cv·Q. Coste medio = CT / Q.</li><li>Umbral de rentabilidad o punto muerto: Q* = CF / (p − cv). Beneficio = (p − cv)·Q − CF.</li><li>Producir o comprar: comprar si Q < CF / (precio de compra − cv); producir si Q es mayor.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Producir es transformar recursos en algo que vale más.</p><p>Algunos costes se pagan aunque no vendas nada (alquiler): son fijos. Otros crecen con cada unidad (materia prima): son variables.</p><p>El punto muerto es cuántas unidades tienes que vender para no perder dinero.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Producción: productividad, costes y umbral de rentabilidad</div><ul class="mp-r"><li><a class="mp-h" href="#f9-1"><i>1</i>La función de producción</a><span class="mp-ks"><span class="mp-k">producción</span><span class="mp-k">proyecto</span><span class="mp-k">lotes</span></span></li><li><a class="mp-h" href="#f9-2"><i>2</i>Costes</a><span class="mp-ks"><span class="mp-k">costes fijos</span><span class="mp-k">variables</span><span class="mp-k">CT = CF + CV</span></span></li><li><a class="mp-h" href="#f9-3"><i>3</i>Umbral de rentabilidad</a><span class="mp-ks"><span class="mp-k">punto muerto</span><span class="mp-k">Q* = CF / (p − cv)</span><span class="mp-k">p − cv</span></span></li><li><a class="mp-h" href="#f9-4"><i>4</i>Inventarios y calidad</a><span class="mp-ks"><span class="mp-k">inventarios</span><span class="mp-k">stock de seguridad</span><span class="mp-k">punto de pedido</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f9-1"><span class="hn">1</span>La función de producción</h4><p>La <b>producción</b> transforma factores (trabajo, capital, materias primas) en bienes y servicios con más valor. Los sistemas productivos pueden ser por <b>proyecto</b>, por <b>lotes</b>, en <b>serie</b> o en <b>continuo</b>. La <b>eficiencia técnica</b> consiste en no desperdiciar factores; la <b>económica</b>, en elegir entre las técnicamente eficientes la de menor coste. La <b>productividad</b> de un factor es la producción obtenida por unidad de ese factor; la del trabajo se mide en unidades por trabajador o por hora. La <b>productividad global</b> compara el valor de la producción con el coste de todos los factores. Mejora con tecnología, formación, organización y motivación; es clave para la competitividad y los salarios.</p>
 <h4 id="f9-2"><span class="hn">2</span>Costes</h4><p>Los <b>costes fijos</b> (CF) no dependen de la cantidad producida a corto plazo: alquiler, seguros, amortización de máquinas, sueldos fijos. Los <b>variables</b> (CV) aumentan con la producción: materias primas, energía de las máquinas, comisiones. <b>CT = CF + CV</b>; si el coste variable por unidad es constante, <b>CV = cv·Q</b>. El <b>coste medio</b> o unitario es CT / Q y baja al aumentar Q porque los fijos se reparten entre más unidades (economías de escala). También se distinguen costes <b>directos</b> e <b>indirectos</b> según se asignen o no a un producto concreto.</p>
 <h4 id="f9-3"><span class="hn">3</span>Umbral de rentabilidad</h4><p>El <b>umbral de rentabilidad</b> o <b>punto muerto</b> es la cantidad para la que los ingresos igualan a los costes y el beneficio es cero: p·Q = CF + cv·Q, de donde <b>Q* = CF / (p − cv)</b>. La diferencia <b>p − cv</b> es el <b>margen de contribución</b> unitario: lo que aporta cada unidad a cubrir los costes fijos. Por encima de Q* hay beneficio; por debajo, pérdidas. Se puede expresar en euros: ventas en el umbral = p·Q*. La misma lógica sirve para la decisión de <b>producir o comprar</b>: si fabricar cuesta CF + cv·Q y comprar cuesta pc·Q, la cantidad de indiferencia es Q = CF / (pc − cv).</p>

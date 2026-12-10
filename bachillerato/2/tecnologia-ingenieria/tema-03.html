@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Leer diagramas de equilibrio de aleaciones binarias, aplicar la regla de la palanca para calcular la composición y la proporción de cada fase, conocer el diagrama hierro-carbono y explicar los tratamientos térmicos y termoquímicos del acero.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Línea de líquidus (por encima, todo líquido) y de sólidus (por debajo, todo sólido).</li><li>Regla de la palanca: %L = (Cα − C₀)/(Cα − CL)·100; %α = (C₀ − CL)/(Cα − CL)·100.</li><li>Fe-C: eutectoide 0,77 % C a 727 °C (perlita); eutéctico 4,3 % C a 1148 °C (ledeburita).</li><li>Fases del acero: ferrita (α, BCC, blanda), austenita (γ, FCC), cementita (Fe₃C, dura y frágil).</li><li>Temple → martensita (dura y frágil); revenido → menos fragilidad; recocido → blando.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una aleación no funde a una temperatura fija: entre dos temperaturas conviven líquido y sólido.</p><p>El diagrama de fases es un mapa: dada la composición y la temperatura, dice qué hay.</p><p>El acero se puede endurecer o ablandar con calor: eso son los tratamientos térmicos.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Diagramas de fases y tratamientos térmicos</div><ul class="mp-r"><li><a class="mp-h" href="#f3-1"><i>1</i>Diagramas de equilibrio</a><span class="mp-ks"><span class="mp-k">temperatura</span><span class="mp-k">composición</span><span class="mp-k">solubilidad total</span></span></li><li><a class="mp-h" href="#f3-2"><i>2</i>La regla de la palanca</a><span class="mp-ks"><span class="mp-k">más lejos</span></span></li><li><a class="mp-h" href="#f3-3"><i>3</i>El diagrama hierro-carbono</a><span class="mp-ks"><span class="mp-k">ferrita</span><span class="mp-k">austenita</span><span class="mp-k">cementita</span></span></li><li><a class="mp-h" href="#f3-4"><i>4</i>Tratamientos</a><span class="mp-ks"><span class="mp-k">Térmicos</span><span class="mp-k">recocido</span><span class="mp-k">normalizado</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f3-1"><span class="hn">1</span>Diagramas de equilibrio</h4><p>Un diagrama de fases representa, para una aleación de dos componentes, qué fases están presentes en equilibrio según la <b>temperatura</b> (eje vertical) y la <b>composición</b> (eje horizontal, en % en masa). En los de <b>solubilidad total</b> en estado sólido (Cu-Ni) hay tres zonas: líquido, líquido + sólido y sólido, separadas por las curvas de <b>líquidus</b> y <b>sólidus</b>. Si la solubilidad es parcial aparece un <b>eutéctico</b>: una composición que funde a temperatura fija y menor que la de los metales puros (Pb-Sn, base de las soldaduras blandas). La curva de enfriamiento de un metal puro tiene un tramo horizontal; la de una aleación, un cambio de pendiente.</p>
 <h4 id="f3-2"><span class="hn">2</span>La regla de la palanca</h4><p>En una zona de dos fases se traza la horizontal (isoterma) por el punto de la aleación. Sus cortes con las curvas dan la composición del líquido (CL) y del sólido (Cα). La proporción de cada fase se calcula como en una palanca: la fase que está <b>más lejos</b> del punto es la que menos hay. %L = (Cα − C₀)/(Cα − CL)·100 y %α = (C₀ − CL)/(Cα − CL)·100. Con las masas: m<sub>L</sub> = %L · m<sub>total</sub>.</p>
 <h4 id="f3-3"><span class="hn">3</span>El diagrama hierro-carbono</h4><p>Hasta 2,11 % de carbono hablamos de aceros; por encima, de fundiciones. Fases: <b>ferrita</b> (Fe α, BCC, muy poco carbono, blanda y dúctil), <b>austenita</b> (Fe γ, FCC, admite más carbono, estable a alta temperatura), <b>cementita</b> (Fe₃C, 6,67 % C, muy dura y frágil). Puntos clave: <b>eutectoide</b> a 727 °C y 0,77 % C, donde la austenita se transforma en <b>perlita</b> (láminas de ferrita y cementita); <b>eutéctico</b> a 1148 °C y 4,3 % C (ledeburita). Los aceros con menos de 0,77 % C son hipoeutectoides (ferrita + perlita) y los de más, hipereutectoides (perlita + cementita).</p>

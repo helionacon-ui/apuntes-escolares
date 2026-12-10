@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Organizar datos en tablas de frecuencias, elegir el gráfico adecuado, calcular medidas de centralización, posición y dispersión, e interpretar críticamente estadísticas de los medios.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Media \(\bar x=\frac{\sum x_if_i}{N}\); con intervalos, \(x_i\) es la marca de clase.</li><li>Mediana: deja la mitad de los datos a cada lado; no le afectan los valores extremos.</li><li>Varianza \(\sigma^2=\frac{\sum x_i^2f_i}{N}-\bar x^2\); desviación típica \(\sigma=\sqrt{\sigma^2}\).</li><li>Coeficiente de variación \(CV=\frac{\sigma}{\bar x}\): compara dispersiones.</li><li>Cuartiles Q₁, Q₂ = mediana, Q₃; rango intercuartílico Q₃ − Q₁.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La estadística resume muchos datos en unos pocos números y gráficos.</p><p>La media dice el valor típico; la desviación típica, cuánto se alejan los datos de ella.</p><p>Un mismo dato puede contarse de forma engañosa: hay que leer los gráficos con cuidado.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Estadística unidimensional</div><ul class="mp-r"><li><a class="mp-h" href="#f9-1"><i>1</i>Población, muestra y variables</a><span class="mp-ks"><span class="mp-k">población</span><span class="mp-k">muestra</span><span class="mp-k">cualitativas</span></span></li><li><a class="mp-h" href="#f9-2"><i>2</i>Gráficos</a><span class="mp-ks"><span class="mp-k">barras</span><span class="mp-k">histograma</span><span class="mp-k">sectores</span></span></li><li><a class="mp-h" href="#f9-3"><i>3</i>Centralización y posición</a><span class="mp-ks"><span class="mp-k">media</span><span class="mp-k">mediana</span><span class="mp-k">moda</span></span></li><li><a class="mp-h" href="#f9-4"><i>4</i>Dispersión</a><span class="mp-ks"><span class="mp-k">rango</span><span class="mp-k">varianza</span><span class="mp-k">desviación típica</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f9-1"><span class="hn">1</span>Población, muestra y variables</h4><p>La <b>población</b> es el conjunto completo que se estudia; la <b>muestra</b>, la parte que se observa. Las variables pueden ser <b>cualitativas</b> (color, partido votado) o <b>cuantitativas</b>, discretas (número de hermanos) o continuas (estatura). Se organizan en tablas con frecuencias absolutas \(f_i\), relativas \(h_i=f_i/N\) y acumuladas.</p>
 <h4 id="f9-2"><span class="hn">2</span>Gráficos</h4><p>Diagrama de <b>barras</b> para cualitativas y discretas; <b>histograma</b> para continuas agrupadas en intervalos; <b>sectores</b> para porcentajes de un total; <b>polígono de frecuencias</b> y <b>diagrama de caja</b> (con cuartiles) para comparar distribuciones. Un eje vertical que no empieza en 0 puede exagerar diferencias pequeñas: es un truco habitual en los medios.</p>
 <h4 id="f9-3"><span class="hn">3</span>Centralización y posición</h4><p>La <b>media</b> usa todos los datos pero le afectan mucho los extremos; la <b>mediana</b> no: por eso el sueldo mediano describe mejor a la mayoría que el sueldo medio, que suben unos pocos sueldos muy altos. La <b>moda</b> es el valor más repetido. Los <b>cuartiles</b> y <b>percentiles</b> dividen los datos ordenados en partes iguales: estar en el percentil 80 de altura significa que el 80 % mide menos.</p>

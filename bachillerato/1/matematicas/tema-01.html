@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Situar números reales en la recta, trabajar con intervalos y valor absoluto, operar con radicales (incluida la racionalización) y usar las propiedades de los logaritmos para calcular y resolver.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Reales = racionales (decimales exactos o periódicos) + irracionales (\(\sqrt2,\ \pi,\ e\)).</li><li>\(|x-a|<r \iff a-r<x<a+r\): intervalo centrado en \(a\) de radio \(r\).</li><li>\(\sqrt[n]{a^m}=a^{m/n}\). Racionalizar: multiplicar por el conjugado \(\sqrt a+\sqrt b\ \leftrightarrow\ \sqrt a-\sqrt b\).</li><li>\(\log_a x=y \iff a^y=x\) (con \(a>0,\ a\neq1,\ x>0\)).</li><li>\(\log(xy)=\log x+\log y\), \(\log x^n=n\log x\), \(\log_a x=\frac{\ln x}{\ln a}\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Los números reales son todos los que puedes poner en una recta: enteros, fracciones y números como √2 o π, que tienen infinitos decimales sin repetir.</p><p>Un logaritmo responde a una pregunta: ¿a qué número hay que elevar la base para obtener otro? log₂ 8 = 3 porque 2³ = 8.</p><p>Los radicales son potencias de exponente fraccionario: √x = x^(1/2).</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Números reales, radicales y logaritmos</div><ul class="mp-r"><li><a class="mp-h" href="#f1-1"><i>1</i>Los números reales y la recta</a><span class="mp-ks"><span class="mp-k">racionales</span><span class="mp-k">irracionales</span><span class="mp-k">reales</span></span></li><li><a class="mp-h" href="#f1-2"><i>2</i>Radicales</a><span class="mp-ks"><span class="mp-k">simplificar</span><span class="mp-k">semejantes</span><span class="mp-k">Racionalizar</span></span></li><li><a class="mp-h" href="#f1-3"><i>3</i>Logaritmos</a></li><li><a class="mp-h" href="#f1-4"><i>4</i>Aproximaciones y errores</a><span class="mp-ks"><span class="mp-k">error absoluto</span><span class="mp-k">error relativo</span><span class="mp-k">notación científica</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f1-1"><span class="hn">1</span>Los números reales y la recta</h4><p>Los <b>racionales</b> \(\mathbb Q\) son los que se escriben como fracción: su expresión decimal es exacta o periódica. Los <b>irracionales</b> tienen infinitas cifras sin periodo: \(\sqrt2\), \(\pi\), \(e\), \(\sqrt[3]{5}\). Juntos forman los <b>reales</b> \(\mathbb R\), que llenan la recta sin huecos. Un <b>intervalo</b> es un conjunto de reales entre dos extremos: \([a,b]\) cerrado, \((a,b)\) abierto, \([a,b)\) semiabierto, \((-\infty,a]\) semirrecta. El <b>valor absoluto</b> \(|x|\) es la distancia de \(x\) al 0; \(|x-a|\) es la distancia entre \(x\) y \(a\). Por eso \(|x-3|\le 2\) significa \(1\le x\le5\): los puntos a distancia como mucho 2 de 3.</p>
 <h4 id="f1-2"><span class="hn">2</span>Radicales</h4><p>\(\sqrt[n]{a}=a^{1/n}\) y \(\sqrt[n]{a^m}=a^{m/n}\): todas las reglas de las potencias valen para los radicales. Para <b>simplificar</b> se sacan factores: \(\sqrt{72}=\sqrt{36\cdot2}=6\sqrt2\). Solo se suman radicales <b>semejantes</b> (mismo índice y radicando): \(3\sqrt2+5\sqrt2=8\sqrt2\), pero \(\sqrt2+\sqrt3\) no se simplifica. <b>Racionalizar</b> es quitar raíces del denominador: \(\frac{6}{\sqrt3}=\frac{6\sqrt3}{3}=2\sqrt3\); si hay una suma, se multiplica por el <b>conjugado</b>: \(\frac{1}{\sqrt5-\sqrt3}=\frac{\sqrt5+\sqrt3}{5-3}=\frac{\sqrt5+\sqrt3}{2}\).</p>
 <h4 id="f1-3"><span class="hn">3</span>Logaritmos</h4><p>\(\log_a x=y\) significa \(a^y=x\). Solo existen para \(x>0\) y bases \(a>0\), \(a\neq1\). Los más usados son el decimal \(\log x=\log_{10}x\) y el neperiano \(\ln x=\log_e x\). Propiedades: \(\log_a(xy)=\log_a x+\log_a y\); \(\log_a\frac xy=\log_a x-\log_a y\); \(\log_a x^n=n\log_a x\); cambio de base \(\log_a x=\frac{\ln x}{\ln a}\). Sirven para despejar exponentes: si un capital crece un 3 % al año, \(1{,}03^t=2\Rightarrow t=\frac{\ln 2}{\ln 1{,}03}\approx 23{,}4\) años para duplicarse.</p>

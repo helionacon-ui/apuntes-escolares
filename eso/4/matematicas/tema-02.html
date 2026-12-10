@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Operar con potencias de exponente entero y fraccionario, simplificar y operar radicales, racionalizar y calcular logaritmos sencillos con sus propiedades.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(a^{-n}=\frac1{a^n}\) y \(a^{m/n}=\sqrt[n]{a^m}\).</li><li>Sacar factores: \(\sqrt{50}=\sqrt{25\cdot2}=5\sqrt2\).</li><li>Solo se suman radicales semejantes: \(3\sqrt2+5\sqrt2=8\sqrt2\), pero \(\sqrt2+\sqrt3\) no se simplifica.</li><li>Racionalizar: \(\frac{1}{\sqrt3}=\frac{\sqrt3}{3}\); con binomios, multiplicar por el conjugado.</li><li>\(\log_a x=y \iff a^y=x\); \(\log 1000=3\), \(\log_2 32=5\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una potencia es una multiplicación repetida: 2⁵ = 2·2·2·2·2 = 32.</p><p>Una raíz deshace una potencia: la raíz cúbica de 8 es 2 porque 2³ = 8.</p><p>Un logaritmo responde a «¿a qué exponente?»: log₂ 8 = 3 porque 2³ = 8.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Potencias, radicales y logaritmos</div><ul class="mp-r"><li><a class="mp-h" href="#f2-1"><i>1</i>Potencias de exponente entero</a></li><li><a class="mp-h" href="#f2-2"><i>2</i>Radicales</a><span class="mp-ks"><span class="mp-k">simplificar</span><span class="mp-k">sumar</span><span class="mp-k">multiplicar</span></span></li><li><a class="mp-h" href="#f2-3"><i>3</i>Logaritmos</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f2-1"><span class="hn">1</span>Potencias de exponente entero</h4><p>Las reglas \(a^m\cdot a^n=a^{m+n}\), \(a^m:a^n=a^{m-n}\) y \((a^m)^n=a^{mn}\) obligan a definir \(a^0=1\) y \(a^{-n}=\frac1{a^n}\). Así \(2^{-3}=\frac18\) y \(\left(\frac23\right)^{-2}=\frac94\). Cuidado con los signos: \((-2)^4=16\) pero \(-2^4=-16\), porque la potencia va antes que el signo.</p>
 <h4 id="f2-2"><span class="hn">2</span>Radicales</h4><p>\(\sqrt[n]{a}=a^{1/n}\). Para <b>simplificar</b>, se descompone en factores y se saca todo lo que forma grupos de \(n\): \(\sqrt[3]{54}=\sqrt[3]{27\cdot2}=3\sqrt[3]{2}\). Para <b>sumar</b>, primero se simplifica y luego se juntan los semejantes: \(\sqrt{12}+\sqrt{27}=2\sqrt3+3\sqrt3=5\sqrt3\). Para <b>multiplicar</b> radicales del mismo índice, se multiplican los radicandos: \(\sqrt6\cdot\sqrt{3}=\sqrt{18}=3\sqrt2\).</p><p><b>Racionalizar</b> es quitar raíces del denominador: \(\frac{6}{\sqrt2}=\frac{6\sqrt2}{2}=3\sqrt2\). Si hay un binomio, se multiplica por el conjugado: \(\frac{1}{\sqrt5-1}=\frac{\sqrt5+1}{5-1}=\frac{\sqrt5+1}{4}\).</p>
 <h4 id="f2-3"><span class="hn">3</span>Logaritmos</h4><p>\(\log_a x\) (con \(a>0\), \(a\ne1\), \(x>0\)) es el exponente al que hay que elevar \(a\) para obtener \(x\). \(\log\) sin base es base 10, y \(\ln\) es base \(e\approx2,718\). Propiedades: \(\log(xy)=\log x+\log y\), \(\log\frac xy=\log x-\log y\), \(\log x^n=n\log x\). Para calcular en otra base con la calculadora: \(\log_2 10=\frac{\log10}{\log2}\approx3,32\).</p><p>Los logaritmos aparecen en escalas que abarcan muchos órdenes de magnitud: el pH, los decibelios o la magnitud de los terremotos.</p>

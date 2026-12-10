@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Organizar datos de dos variables, interpretar la nube de puntos, calcular covarianza y coeficiente de correlación, obtener las rectas de regresión y hacer predicciones valorando su fiabilidad.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Covarianza \(s_{xy}=\frac{\sum x_iy_i}{n}-\bar x\bar y\): signo de la relación.</li><li>Correlación \(r=\frac{s_{xy}}{s_xs_y}\in[-1,1]\): \(|r|\) cerca de 1, relación lineal fuerte.</li><li>Recta de \(y\) sobre \(x\): \(y-\bar y=\frac{s_{xy}}{s_x^2}(x-\bar x)\).</li><li>Predecir solo dentro del rango de los datos y con |r| alto.</li><li>Correlación no implica causalidad.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">A veces se miden dos cosas a la vez de cada individuo: horas de estudio y nota, altura y peso…</p><p>Al dibujar cada pareja como un punto aparece una nube que muestra si las variables van juntas.</p><p>Si los puntos se agrupan en torno a una recta, esa recta sirve para predecir.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Estadística bidimensional</div><ul class="mp-r"><li><a class="mp-h" href="#f12-1"><i>1</i>Variables bidimensionales</a><span class="mp-ks"><span class="mp-k">tabla de doble entrada</span><span class="mp-k">nube de puntos</span></span></li><li><a class="mp-h" href="#f12-2"><i>2</i>Covarianza y correlación</a><span class="mp-ks"><span class="mp-k">covarianza</span></span></li><li><a class="mp-h" href="#f12-3"><i>3</i>Rectas de regresión</a></li><li><a class="mp-h" href="#f12-4"><i>4</i>Predicciones y sentido crítico</a><span class="mp-ks"><span class="mp-k">correlación no es causalidad</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f12-1"><span class="hn">1</span>Variables bidimensionales</h4><p>Una variable bidimensional \((X,Y)\) recoge dos características de cada individuo. Los datos se organizan en una tabla de pares o en una <b>tabla de doble entrada</b> con frecuencias. La <b>nube de puntos</b> (diagrama de dispersión) muestra el tipo de relación: lineal creciente, decreciente, no lineal o ninguna.</p>
 <h4 id="f12-2"><span class="hn">2</span>Covarianza y correlación</h4><p>La <b>covarianza</b> \(s_{xy}\) es positiva si las variables tienden a crecer juntas y negativa si una crece cuando la otra baja. Depende de las unidades, así que para medir la fuerza se usa el <b>coeficiente de correlación de Pearson</b> \(r=\frac{s_{xy}}{s_xs_y}\), sin unidades y entre −1 y 1. \(r=\pm1\): todos los puntos en una recta; \(r\approx0\): sin relación lineal. Como orientación, \(|r|>0{,}8\) indica una relación fuerte.</p>
 <h4 id="f12-3"><span class="hn">3</span>Rectas de regresión</h4><p>La recta de regresión de \(y\) sobre \(x\) es la que mejor se ajusta a la nube minimizando los cuadrados de las distancias verticales (mínimos cuadrados): \(y-\bar y=\frac{s_{xy}}{s_x^2}(x-\bar x)\). Pasa por \((\bar x,\bar y)\). Para estimar \(x\) a partir de \(y\) se usa la otra recta, la de \(x\) sobre \(y\). Las dos se cortan en \((\bar x,\bar y)\) y coinciden solo si \(|r|=1\).</p>

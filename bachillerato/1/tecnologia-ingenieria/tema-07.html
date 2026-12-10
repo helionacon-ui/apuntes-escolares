@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -67,7 +67,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Resolver circuitos de corriente continua en serie, en paralelo y mixtos con la ley de Ohm y las leyes de Kirchhoff, calcular potencias y energías, interpretar esquemas normalizados y medir con el polímetro.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>V = I · R. Tensión en voltios (V), intensidad en amperios (A), resistencia en ohmios (Ω).</li><li>Serie: se suman las resistencias; la intensidad es la misma. Paralelo: se suman las inversas; la tensión es la misma.</li><li>Dos en paralelo: R = R₁ · R₂ / (R₁ + R₂).</li><li>Kirchhoff: lo que entra en un nudo sale; en una malla, las subidas de tensión igualan a las caídas.</li><li>P = V · I = I² · R = V² / R. Energía E = P · t; 1 kWh = 3,6 MJ.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La corriente eléctrica es un movimiento de cargas que necesita un camino cerrado: el circuito.</p><p>La pila empuja (tensión), los cables conducen y los receptores (bombillas, motores) usan la energía.</p><p>La resistencia mide cuánto le cuesta a la corriente atravesar un elemento.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Circuitos de corriente continua</div><ul class="mp-r"><li><a class="mp-h" href="#f7-1"><i>1</i>Magnitudes y ley de Ohm</a><span class="mp-ks"><span class="mp-k">intensidad</span><span class="mp-k">tensión</span><span class="mp-k">resistencia</span></span></li><li><a class="mp-h" href="#f7-2"><i>2</i>Serie, paralelo y mixtos</a><span class="mp-ks"><span class="mp-k">serie</span><span class="mp-k">paralelo</span><span class="mp-k">mixto</span></span></li><li><a class="mp-h" href="#f7-3"><i>3</i>Leyes de Kirchhoff</a><span class="mp-ks"><span class="mp-k">Ley de los nudos</span><span class="mp-k">Ley de las mallas</span></span></li><li><a class="mp-h" href="#f7-4"><i>4</i>Potencia, energía y medida</a><span class="mp-ks"><span class="mp-k">potencia</span><span class="mp-k">energía</span><span class="mp-k">polímetro</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f7-1"><span class="hn">1</span>Magnitudes y ley de Ohm</h4><p>La <b>intensidad</b> I es la carga que pasa por segundo (A); la <b>tensión</b> o diferencia de potencial V es la energía por unidad de carga que el generador da o el receptor consume (V); la <b>resistencia</b> R mide la oposición al paso de corriente (Ω). En un conductor, R = ρ · L / S: crece con la longitud y disminuye con la sección (por eso los cables de la vitrocerámica son más gruesos). La <b>ley de Ohm</b>, V = I · R, relaciona las tres. En corriente continua la corriente circula siempre en el mismo sentido: pilas, baterías, placas solares, cargadores.</p>
 <h4 id="f7-2"><span class="hn">2</span>Serie, paralelo y mixtos</h4><p>En <b>serie</b> la corriente solo tiene un camino: la intensidad es la misma y las tensiones se reparten (V = V₁ + V₂); R total = R₁ + R₂ + … Si un elemento se abre, todo se apaga. En <b>paralelo</b> todos los elementos tienen la misma tensión y la corriente se reparte (I = I₁ + I₂); 1/R = 1/R₁ + 1/R₂ + …, y la resistencia total es menor que la menor. Así están conectados los enchufes de casa. Un circuito <b>mixto</b> se resuelve por pasos: se reduce a una resistencia equivalente, se calcula la intensidad total y se «deshace» el camino calculando tensiones e intensidades de cada parte.</p>
 <h4 id="f7-3"><span class="hn">3</span>Leyes de Kirchhoff</h4><p><b>Ley de los nudos</b>: la suma de las intensidades que entran en un nudo es igual a la suma de las que salen (la carga no se acumula). <b>Ley de las mallas</b>: en cualquier recorrido cerrado, la suma de las fuerzas electromotrices es igual a la suma de las caídas de tensión I · R. Se usan cuando el circuito tiene varias fuentes o no se puede reducir: se asigna un sentido a cada intensidad, se plantean las ecuaciones y se resuelve el sistema. Si una intensidad sale negativa, el sentido real es el contrario.</p>

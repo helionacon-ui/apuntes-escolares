@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -63,7 +63,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Organizar datos en matrices, operar con ellas (suma, producto, traspuesta, potencias), calcular la inversa y despejar ecuaciones matriciales.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Una matriz \(m\times n\) tiene \(m\) filas y \(n\) columnas.</li><li>Producto \(AB\): fila de \(A\) por columna de \(B\). Solo si columnas de \(A\) = filas de \(B\). En general \(AB\neq BA\).</li><li>Inversa 2 × 2: \(\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac1{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}\) si \(ad-bc\neq0\).</li><li>\(AX=B\Rightarrow X=A^{-1}B\); \(XA=B\Rightarrow X=BA^{-1}\). El lado importa.</li><li>\((A^t)^t=A\), \((AB)^t=B^tA^t\), \((AB)^{-1}=B^{-1}A^{-1}\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una matriz es una tabla de números con filas y columnas. Si una cadena de tiendas de Cartagena apunta cuántos cuadernos, bolígrafos y carpetas vende cada tienda, esa tabla ya es una matriz.</p><p>Las matrices se suman casilla a casilla, pero se multiplican de una forma especial: fila por columna. Esa regla, que al principio parece rara, es justo la que calcula de golpe cantidades por precios, horas por salarios o personas por consumos.</p><p>Como con los números, algunas matrices tienen «inversa», la que deshace lo que hace la original. Con ella se resuelven ecuaciones en las que la incógnita es una matriz entera.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Matrices y ecuaciones matriciales</div><ul class="mp-r"><li><a class="mp-h" href="#f1-1"><i>1</i>Tipos de matrices y operaciones</a><span class="mp-ks"><span class="mp-k">Suma</span><span class="mp-k">Producto por un número</span><span class="mp-k">Traspuesta</span></span></li><li><a class="mp-h" href="#f1-2"><i>2</i>Potencias de una matriz</a></li><li><a class="mp-h" href="#f1-3"><i>3</i>Matriz inversa</a><span class="mp-ks"><span class="mp-k">Por la fórmula</span><span class="mp-k">Por Gauss-Jordan</span><span class="mp-k">Por determinantes</span></span></li><li><a class="mp-h" href="#f1-4"><i>4</i>Ecuaciones matriciales</a><span class="mp-ks"><span class="mp-k">sin dividir</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f1-1"><span class="hn">1</span>Tipos de matrices y operaciones</h4><p>Cuadrada (\(n\times n\)), fila, columna, diagonal, identidad \(I\), nula \(O\), triangular, simétrica (\(A^t=A\)).</p>
 <p><b>Suma</b>: casilla a casilla (mismas dimensiones). <b>Producto por un número</b>: cada casilla. <b>Traspuesta</b> \(A^t\): filas por columnas.</p>
 <div class="eqd">\[(AB)_{ij}=\sum_k a_{ik}b_{kj}\qquad (m\times n)(n\times p)=(m\times p)\]</div>

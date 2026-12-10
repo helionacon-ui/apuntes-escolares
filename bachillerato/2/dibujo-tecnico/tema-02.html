@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#57534e">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Resolver los casos más frecuentes del problema de Apolonio (PPR, PPC, PRR) mediante potencia y eje radical, justificando la construcción.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Problema de Apolonio: trazar circunferencias tangentes o que pasan por tres elementos (puntos, rectas, circunferencias).</li><li>PPR: M = AB ∩ r; MT² = MA·MB; centros en las perpendiculares a r por T₁ y T₂. Dos soluciones.</li><li>PPC: una circunferencia auxiliar por A y B corta a la dada; el centro radical da M; tangentes desde M dan T₁ y T₂.</li><li>PRR: el centro está en la bisectriz de las rectas; con el simétrico de P se convierte en PPR.</li><li>Siempre: el punto de tangencia, el centro de la solución y (si hay) el centro de la circunferencia dada están alineados.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una tangencia es un contacto «de puntillas»: dos líneas se tocan en un único punto sin cortarse.</p><p>Apolonio de Perge, hace 2200 años, se preguntó cómo trazar una circunferencia que toque o pase por tres cosas dadas.</p><p>Con la potencia del tema anterior, los casos de examen se resuelven con regla y compás, sin probar al azar.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Tangencias: problemas de Apolonio por potencia</div><ul class="mp-r"><li><a class="mp-h" href="#f2-1"><i>1</i>Propiedades de la tangencia</a><span class="mp-ks"><span class="mp-k">perpendicular al radio</span><span class="mp-k">alineados</span><span class="mp-k">bisectrices</span></span></li><li><a class="mp-h" href="#f2-2"><i>2</i>Casos PPR y PPC</a><span class="mp-ks"><span class="mp-k">PPR</span><span class="mp-k">MT = √(MA·MB)</span><span class="mp-k">PPC</span></span></li><li><a class="mp-h" href="#f2-3"><i>3</i>Caso PRR y otros</a><span class="mp-ks"><span class="mp-k">PRR</span><span class="mp-k">bisectriz</span><span class="mp-k">P′</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f2-1"><span class="hn">1</span>Propiedades de la tangencia</h4><p>Una recta es tangente a una circunferencia si es <b>perpendicular al radio</b> en el punto de contacto. Dos circunferencias son tangentes si sus centros y el punto de tangencia están <b>alineados</b>; la distancia entre centros es la suma de radios (tangentes exteriores) o la diferencia (interiores). Los centros de las circunferencias tangentes a dos rectas están en sus <b>bisectrices</b>; los de las que pasan por dos puntos, en su <b>mediatriz</b>. Estas son las propiedades que convierten un problema de tangencias en uno de lugares geométricos.</p>
 <h4 id="f2-2"><span class="hn">2</span>Casos PPR y PPC</h4><p><b>PPR</b> (pasa por A y B, tangente a r). Toda circunferencia que pasa por A y B tiene como eje radical con cualquier otra que también pase por ellos la recta AB. Si M es el corte de AB con r, M tiene la misma potencia respecto a todas ellas: MA·MB. Como la buscada es tangente a r en T, esa potencia es MT². Así, <b>MT = √(MA·MB)</b>: se halla con la media geométrica (semicircunferencia de diámetro MA + MB, o tangente desde M a cualquier circunferencia que pase por A y B). Se lleva MT sobre r a ambos lados de M y se obtienen T₁ y T₂; los centros están en las perpendiculares a r por T y en la mediatriz de AB. Si AB es paralela a r, hay una sola solución, con T en la mediatriz. <b>PPC</b> (pasa por A y B, tangente a la circunferencia c). Se traza una circunferencia auxiliar por A y B que corte a c; su eje radical con c y la recta AB se cortan en el <b>centro radical</b> M. Desde M se trazan las tangentes a c: los puntos de contacto T₁ y T₂ son los de tangencia de las soluciones, cuyos centros están en la recta que une T con el centro de c y en la mediatriz de AB.</p>
 <h4 id="f2-3"><span class="hn">3</span>Caso PRR y otros</h4><p><b>PRR</b> (pasa por P, tangente a r y s). El centro está en la <b>bisectriz</b> de r y s (la del ángulo que contiene a P). Como la bisectriz es eje de simetría, la solución también pasa por <b>P′</b>, simétrico de P respecto a ella: el problema se reduce a <b>PPR</b> con P, P′ y r. Otra vía es la homotecia: se dibuja cualquier circunferencia tangente a r y s y se amplía desde el vértice. Los casos con circunferencias (RRC, RCC, CCC) se resuelven por <b>reducción</b> (dilatar o contraer radios para convertir una circunferencia en un punto) o por <b>inversión</b> (tema 3).</p>

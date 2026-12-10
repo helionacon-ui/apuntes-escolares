@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#db2777">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Explicar cómo se digitaliza el sonido, calcular el tamaño de archivos de audio, distinguir formatos y MIDI, y usar un programa de edición para grabar, cortar y mezclar pistas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Digitalizar: tomar muestras (Hz) y medirlas con bits.</li><li>Calidad CD: 44 100 Hz, 16 bits, estéreo.</li><li>MP3: comprimido con pérdida; FLAC: sin pérdida; WAV: sin comprimir.</li><li>MIDI: instrucciones (nota, duración, intensidad), no sonido grabado.</li><li>DAW: programa para grabar, editar y mezclar por pistas.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Toda la música que escuchas en el móvil es digital.</p><p>Se graba, se edita y se mezcla con el ordenador.</p><p>Puedes producir una canción con herramientas gratuitas.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Música y tecnología: grabar y producir</div><ul class="mp-r"><li><a class="mp-h" href="#f12-1"><i>1</i>Del sonido al número</a><span class="mp-ks"><span class="mp-k">interfaz de audio</span><span class="mp-k">frecuencia de muestreo</span><span class="mp-k">bits</span></span></li><li><a class="mp-h" href="#f12-2"><i>2</i>Formatos y MIDI</a><span class="mp-ks"><span class="mp-k">WAV</span><span class="mp-k">FLAC</span><span class="mp-k">MP3</span></span></li><li><a class="mp-h" href="#f12-3"><i>3</i>Producir</a><span class="mp-ks"><span class="mp-k">ecualizador</span><span class="mp-k">reverberación</span><span class="mp-k">compresor</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f12-1"><span class="hn">1</span>Del sonido al número</h4><p>El micrófono convierte la vibración en una señal eléctrica. La <b>interfaz de audio</b> la mide muchas veces por segundo (<b>frecuencia de muestreo</b>) y guarda cada medida con cierto número de <b>bits</b>. A más muestras y más bits, más fidelidad y archivos más grandes. Para grabar un sonido hace falta muestrear al menos al doble de su frecuencia: por eso el CD usa 44 100 Hz, por encima del doble de 20 000 Hz.</p>
 <h4 id="f12-2"><span class="hn">2</span>Formatos y MIDI</h4><p>El <b>WAV</b> guarda el audio sin comprimir. El <b>FLAC</b> lo comprime sin perder información. El <b>MP3</b> y otros formatos con pérdida eliminan lo que apenas oímos y ocupan unas diez veces menos. El <b>MIDI</b> no es sonido: son instrucciones (qué nota, cuándo, con qué fuerza) que un sintetizador o un programa convierte en sonido.</p>
 <h4 id="f12-3"><span class="hn">3</span>Producir</h4><p>En una <b>estación de trabajo de audio digital</b> (DAW) cada instrumento va en su <b>pista</b>. Se graba, se corta, se ajusta el volumen y la panorámica, y se añaden efectos: <b>ecualizador</b> (graves, medios, agudos), <b>reverberación</b> (espacio), <b>compresor</b> (iguala el volumen). Al final se mezcla y se masteriza.</p>

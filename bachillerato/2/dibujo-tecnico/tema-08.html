@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#57534e">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Representar tetraedro, hexaedro y octaedro en diédrico apoyados por una cara, una arista o un vértice, determinar sus relaciones métricas y hallar secciones planas en verdadera magnitud.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Cinco poliedros regulares (sólidos platónicos); en la PAU: tetraedro, hexaedro (cubo) y octaedro.</li><li>Tetraedro apoyado en una cara: planta = triángulo equilátero con medianas; altura h = a·√(2/3).</li><li>Sección principal del tetraedro: triángulo isósceles con lados a, ha, ha (ha = a·√3/2, altura de cara).</li><li>Octaedro con una diagonal vertical: planta = cuadrado de lado a; altura total = a·√2.</li><li>Sección plana: intersección de cada arista con el plano; verdadera magnitud por abatimiento o cambio de plano.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un dado de rol de cuatro caras es un tetraedro; el de ocho, un octaedro. Todas sus caras y aristas son iguales.</p><p>Dibujarlos en planta y alzado exige conocer su altura real, que no se ve directamente: se obtiene con una sección auxiliar.</p><p>Después, el examen suele pedir cortarlos con un plano y dibujar la sección en verdadera magnitud.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Poliedros regulares en sistema diédrico y sus secciones</div><ul class="mp-r"><li><a class="mp-h" href="#f8-1"><i>1</i>Los sólidos platónicos</a><span class="mp-ks"><span class="mp-k">poliedro regular</span><span class="mp-k">fórmula de Euler</span><span class="mp-k">autodual</span></span></li><li><a class="mp-h" href="#f8-2"><i>2</i>Representación</a><span class="mp-ks"><span class="mp-k">Tetraedro apoyado por una cara</span><span class="mp-k">sección principal</span><span class="mp-k">Cubo apoyado por una cara</span></span></li><li><a class="mp-h" href="#f8-3"><i>3</i>Secciones planas</a><span class="mp-ks"><span class="mp-k">homología</span><span class="mp-k">afinidad</span><span class="mp-k">verdadera magnitud</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f8-1"><span class="hn">1</span>Los sólidos platónicos</h4><p>Un <b>poliedro regular</b> tiene todas sus caras polígonos regulares iguales y en cada vértice concurren las mismas caras. Solo hay cinco: tetraedro (4 triángulos), hexaedro o cubo (6 cuadrados), octaedro (8 triángulos), dodecaedro (12 pentágonos) e icosaedro (20 triángulos). Cumplen la <b>fórmula de Euler</b>: C + V = A + 2. El tetraedro es <b>autodual</b>; el cubo y el octaedro son <b>duales</b> entre sí (los centros de las caras de uno son los vértices del otro).</p>
 <h4 id="f8-2"><span class="hn">2</span>Representación</h4><p><b>Tetraedro apoyado por una cara</b> en el PH: la planta es el triángulo equilátero ABC con el vértice D′ en su centro (las aristas laterales se ven como medianas). La altura se halla con la <b>sección principal</b>: el triángulo formado por una arista (a), y las dos alturas de cara (a·√3/2); su altura es h = a·√(2/3). En el alzado se marca D″ a cota h. <b>Cubo apoyado por una cara</b>: planta y alzado cuadrados. Si se apoya por una arista o se pide con una diagonal vertical, se usa la sección diagonal (rectángulo de lados a y a·√2). <b>Octaedro con una diagonal vertical</b>: planta cuadrada de lado a con sus diagonales; los vértices superior e inferior están sobre el centro a distancia a·√2/2 del plano medio. Apoyado por una cara, su planta es un hexágono regular con dos triángulos equiláteros superpuestos.</p>
 <h4 id="f8-3"><span class="hn">3</span>Secciones planas</h4><p>Para cortar un poliedro con un plano α se halla la intersección de cada arista con el plano (recta-plano) o, más rápido, se usan las propiedades de la <b>homología</b> (pirámide) o la <b>afinidad</b> (prisma). Si el plano es proyectante, la sección se ve directamente en una proyección como un segmento y basta con trasladar los puntos a la otra. Se dibuja la sección en ambas proyecciones con la visibilidad correcta y luego su <b>verdadera magnitud</b> por abatimiento o cambio de plano. Sección clásica: un cubo cortado por un plano perpendicular a una diagonal por su punto medio da un <b>hexágono regular</b>.</p>

@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#57534e">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Representar punto, recta y plano en diédrico y aplicar abatimientos, giros y cambios de plano para obtener verdaderas magnitudes de segmentos, ángulos y figuras planas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Punto: proyección horizontal A′ (alejamiento) y vertical A″ (cota), en la misma perpendicular a la LT.</li><li>Recta: proyecciones r′ y r″; trazas H (cota 0) y V (alejamiento 0). Plano: trazas α₁ y α₂ que se cortan en la LT.</li><li>Abatimiento: girar el plano alrededor de su traza hasta el horizontal; la figura se ve en verdadera magnitud.</li><li>Giro: alrededor de un eje vertical, la proyección horizontal gira y la cota se mantiene.</li><li>Cambio de plano vertical: nueva LT; se conservan las cotas. Cambio horizontal: se conservan los alejamientos.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">El sistema diédrico representa un objeto de 3D con dos dibujos: lo que se ve desde arriba (planta) y lo que se ve de frente (alzado).</p><p>Pero un segmento inclinado se ve más corto de lo que es. Para conocer su longitud real hay que «moverlo» o cambiar el punto de vista.</p><p>Eso hacen el abatimiento, el giro y el cambio de plano: tres trucos para ver las cosas de verdad.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Sistema diédrico I: abatimientos, giros y cambios de plano</div><ul class="mp-r"><li><a class="mp-h" href="#f6-1"><i>1</i>Elementos del sistema</a><span class="mp-ks"><span class="mp-k">horizontal</span><span class="mp-k">vertical</span><span class="mp-k">línea de tierra</span></span></li><li><a class="mp-h" href="#f6-2"><i>2</i>Abatimiento y giro</a><span class="mp-ks"><span class="mp-k">abatir</span><span class="mp-k">afinidad</span><span class="mp-k">desabatimiento</span></span></li><li><a class="mp-h" href="#f6-3"><i>3</i>Cambio de plano</a><span class="mp-ks"><span class="mp-k">cambio de plano vertical</span><span class="mp-k">cota</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f6-1"><span class="hn">1</span>Elementos del sistema</h4><p>Dos planos de proyección perpendiculares, el <b>horizontal</b> (PH) y el <b>vertical</b> (PV), se cortan en la <b>línea de tierra</b> (LT). Un punto A se proyecta ortogonalmente en ambos: A′ y A″; al abatir el PV sobre el PH, ambas proyecciones quedan en una perpendicular a la LT (<b>línea de referencia</b>). La distancia de A″ a la LT es la <b>cota</b>; la de A′, el <b>alejamiento</b>. Una <b>recta</b> se da por sus proyecciones; sus <b>trazas</b> son los puntos donde corta a los planos de proyección. Un <b>plano</b> se da por sus trazas α₁ (horizontal) y α₂ (vertical). Posiciones particulares: horizontal, frontal, de perfil, proyectante horizontal o vertical, paralelo a la LT, que pasa por la LT.</p>
 <h4 id="f6-2"><span class="hn">2</span>Abatimiento y giro</h4><p>Para <b>abatir</b> un plano α sobre el PH se gira alrededor de su traza horizontal α₁ (charnela). Un punto A del plano se mueve en un plano perpendicular a la charnela: su proyección A′ recorre una perpendicular a α₁. Se construye el triángulo rectángulo con cateto la distancia de A′ a α₁ y el otro cateto la cota de A: la hipotenusa es el radio de abatimiento. La traza vertical abatida se obtiene llevando la distancia del punto de la LT con el compás. Entre la proyección horizontal y el abatimiento existe una <b>afinidad</b> (eje α₁, dirección perpendicular), útil para abatir polígonos. El <b>desabatimiento</b> es el proceso inverso. En un <b>giro</b> alrededor de un eje vertical, la proyección horizontal de cada punto describe un arco con centro en la del eje y la cota se mantiene: así se lleva una recta a posición frontal para ver su verdadera magnitud y el ángulo con el PH.</p>
 <h4 id="f6-3"><span class="hn">3</span>Cambio de plano</h4><p>Se sustituye uno de los planos de proyección por otro perpendicular al que queda. En un <b>cambio de plano vertical</b>, la nueva LT se traza en la planta; los puntos conservan su proyección horizontal y su <b>cota</b>, que se lleva desde la nueva LT. En un cambio horizontal se conservan los alejamientos. Aplicaciones: convertir una recta en frontal (nueva LT paralela a r′) para ver su verdadera magnitud; después, otro cambio con LT perpendicular a la nueva proyección la convierte en recta de punta; convertir un plano en proyectante para ver su ángulo con el PH o la verdadera magnitud de una figura contenida.</p>

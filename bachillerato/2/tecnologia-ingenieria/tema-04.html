@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular las reacciones de vigas biapoyadas y en voladizo con cargas puntuales y repartidas, dibujar los diagramas de esfuerzos cortantes y momentos flectores y localizar la sección más solicitada.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Equilibrio: ΣFx = 0, ΣFy = 0, ΣM = 0 (en cualquier punto).</li><li>Carga repartida q (kN/m) en una longitud L: equivale a q·L en su centro.</li><li>Cortante V(x): suma de fuerzas verticales a la izquierda de la sección.</li><li>Flector M(x): suma de momentos a la izquierda; dM/dx = V; M es máximo donde V = 0 o cambia de signo.</li><li>Voladizo con P en el extremo: M empotramiento = P·L; biapoyada con q: M máx = q·L²/8.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una viga es una barra horizontal apoyada que soporta cargas: un puente, una estantería, una grúa.</p><p>Primero se calculan las fuerzas que hacen los apoyos (reacciones) para que no se caiga ni gire.</p><p>Después se estudia, sección a sección, cuánto la intenta cortar (cortante) y doblar (flector) la carga.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Estructuras: vigas, cortantes y flectores</div><ul class="mp-r"><li><a class="mp-h" href="#f4-1"><i>1</i>Apoyos y reacciones</a><span class="mp-ks"><span class="mp-k">apoyo móvil</span><span class="mp-k">apoyo fijo</span><span class="mp-k">empotramiento</span></span></li><li><a class="mp-h" href="#f4-2"><i>2</i>Esfuerzo cortante</a></li><li><a class="mp-h" href="#f4-3"><i>3</i>Momento flector</a><span class="mp-ks"><span class="mp-k">máximo</span></span></li><li><a class="mp-h" href="#f4-4"><i>4</i>Esfuerzos en estructuras</a><span class="mp-ks"><span class="mp-k">tracción</span><span class="mp-k">compresión</span><span class="mp-k">flexión</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f4-1"><span class="hn">1</span>Apoyos y reacciones</h4><p>Un <b>apoyo móvil</b> (rodillo) da una reacción perpendicular a la superficie; un <b>apoyo fijo</b> (articulación) da dos componentes; un <b>empotramiento</b> da dos fuerzas y un momento. Una estructura es <b>isostática</b> si las ecuaciones de la estática bastan para calcular las reacciones. Se aplican tres ecuaciones: ΣFx = 0, ΣFy = 0 y ΣM = 0; conviene tomar momentos en un apoyo para eliminar su reacción. Una carga repartida uniforme q se sustituye por su resultante q·L aplicada en el centro del tramo cargado.</p>
 <h4 id="f4-2"><span class="hn">2</span>Esfuerzo cortante</h4><p>En una sección de la viga a distancia x de A, el <b>esfuerzo cortante</b> V(x) es la suma de las fuerzas verticales a su izquierda (hacia arriba, positivas). Con cargas puntuales el diagrama es escalonado: salta en cada carga o reacción. Con carga repartida es una recta de pendiente −q. En una viga biapoyada con P en a: V = R_A entre A y la carga y V = R_A − P después.</p>
 <h4 id="f4-3"><span class="hn">3</span>Momento flector</h4><p>El <b>momento flector</b> M(x) es la suma de los momentos respecto a la sección de las fuerzas a su izquierda (positivo si la viga se curva con la concavidad hacia arriba). Con cargas puntuales M es lineal a tramos; con carga repartida, una parábola. Se cumple dM/dx = V, así que el <b>máximo</b> está donde el cortante se anula o cambia de signo. En los extremos apoyados M = 0. En un voladizo el máximo está en el empotramiento. Ese momento máximo es el que se usa para dimensionar la viga: σ = M/W, siendo W el módulo resistente de la sección.</p>

@@ -11,21 +11,21 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular primitivas inmediatas y aplicar los métodos de cambio de variable, integración por partes y descomposición en fracciones simples.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>\(F\) es primitiva de \(f\) si \(F'=f\). \(\int f(x)\,dx=F(x)+C\).</li><li>Inmediatas «compuestas»: \(\int u'u^n=\frac{u^{n+1}}{n+1}\), \(\int\frac{u'}{u}=\ln|u|\), \(\int u'e^u=e^u\).</li><li>Partes: \(\int u\,dv=uv-\int v\,du\) (ALPES para elegir \(u\)).</li><li>Cambio de variable: \(t=g(x)\), \(dt=g'(x)dx\), y deshacer el cambio al final.</li><li>Racionales: si grado arriba ≥ grado abajo, divide; luego fracciones simples.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Integrar es deshacer una derivada. Si derivar es pasar de la posición de un barco a su velocidad, integrar es lo contrario: conocida la velocidad en cada instante, reconstruir por dónde ha ido.</p><p>El problema es que la vuelta no es única: si sumas una constante a una función, su derivada no cambia. Por eso una integral indefinida no da una función, da una familia entera, y se escribe \(+C\) al final.</p><p>Derivar es mecánico; integrar, no siempre. Hay que reconocer patrones, y cuando no se ven a la primera, transformar la integral con alguno de los tres métodos de este tema hasta que aparezca una que sí sabemos hacer.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Integral indefinida: cálculo de primitivas</div><ul class="mp-r"><li><a class="mp-h" href="#f9-1"><i>1</i>Tabla de integrales inmediatas</a></li><li><a class="mp-h" href="#f9-2"><i>2</i>Cambio de variable</a><span class="mp-ks"><span class="mp-k">deshaz el cambio</span></span></li><li><a class="mp-h" href="#f9-3"><i>3</i>Integración por partes</a></li><li><a class="mp-h" href="#f9-4"><i>4</i>Integrales racionales</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f9-1"><span class="hn">1</span>Tabla de integrales inmediatas</h4><div class="tw"><table><tr><th>\(\int\)</th><th>Primitiva</th><th>\(\int\)</th><th>Primitiva</th></tr>
 <tr><td>\(u'u^n\ (n\neq-1)\)</td><td>\(\frac{u^{n+1}}{n+1}\)</td><td>\(\frac{u'}{u}\)</td><td>\(\ln|u|\)</td></tr>
 <tr><td>\(u'e^u\)</td><td>\(e^u\)</td><td>\(u'a^u\)</td><td>\(\frac{a^u}{\ln a}\)</td></tr>

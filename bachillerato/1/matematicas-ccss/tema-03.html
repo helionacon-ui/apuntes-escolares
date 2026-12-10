@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Operar con polinomios, dividir con Ruffini, factorizar usando raíces e identidades notables, y simplificar y operar fracciones algebraicas.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Teorema del resto: el resto de P(x) : (x − a) es P(a).</li><li>Las raíces enteras de un polinomio con coeficientes enteros dividen al término independiente.</li><li>\((a\pm b)^2=a^2\pm2ab+b^2\); \((a+b)(a-b)=a^2-b^2\).</li><li>Para simplificar una fracción algebraica, factoriza numerador y denominador.</li><li>Para sumar fracciones algebraicas, usa el mínimo común múltiplo de los denominadores.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un polinomio es una suma de términos con x elevada a exponentes naturales: 3x² − 5x + 2.</p><p>Factorizar es escribirlo como producto, igual que 12 = 2·2·3.</p><p>Las raíces son los valores de x que hacen 0 el polinomio.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Polinomios y fracciones algebraicas</div><ul class="mp-r"><li><a class="mp-h" href="#f3-1"><i>1</i>Operaciones con polinomios</a><span class="mp-ks"><span class="mp-k">regla de Ruffini</span><span class="mp-k">teorema del resto</span></span></li><li><a class="mp-h" href="#f3-2"><i>2</i>Factorización</a></li><li><a class="mp-h" href="#f3-3"><i>3</i>Fracciones algebraicas</a><span class="mp-ks"><span class="mp-k">simplifican</span><span class="mp-k">suman</span></span></li><li><a class="mp-h" href="#f3-4"><i>4</i>Para qué sirven</a><span class="mp-ks"><span class="mp-k">factores</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f3-1"><span class="hn">1</span>Operaciones con polinomios</h4><p>Se suman y restan agrupando términos semejantes y se multiplican aplicando la propiedad distributiva. Para dividir se usa el algoritmo de la división o, si el divisor es \(x-a\), la <b>regla de Ruffini</b>. El <b>teorema del resto</b> dice que el resto de dividir \(P(x)\) entre \(x-a\) es \(P(a)\); por eso, si \(P(a)=0\), \(x-a\) es un factor de \(P\).</p>
 <h4 id="f3-2"><span class="hn">2</span>Factorización</h4><p>Pasos: 1) sacar factor común; 2) reconocer identidades notables; 3) si es de segundo grado, hallar las raíces con la fórmula; 4) si es de grado mayor, probar con Ruffini los divisores del término independiente. Ejemplo: \(x^3-6x^2+11x-6\): los candidatos son ±1, ±2, ±3, ±6; \(P(1)=0\), y queda \((x-1)(x^2-5x+6)=(x-1)(x-2)(x-3)\).</p>
 <h4 id="f3-3"><span class="hn">3</span>Fracciones algebraicas</h4><p>Son cocientes de polinomios. Se <b>simplifican</b> factorizando y tachando factores comunes (nunca sumandos): \(\frac{x^2-4}{x^2+2x}=\frac{(x-2)(x+2)}{x(x+2)}=\frac{x-2}{x}\). Se <b>suman</b> con el mínimo común múltiplo: \(\frac1{x}+\frac{2}{x+1}=\frac{x+1+2x}{x(x+1)}=\frac{3x+1}{x(x+1)}\). Se multiplican y dividen como fracciones numéricas.</p>

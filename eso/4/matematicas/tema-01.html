@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Distinguir números racionales e irracionales, representarlos en la recta, usar intervalos, aproximar con el error adecuado y manejar la notación científica.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Racional: se puede escribir como fracción; su decimal es exacto o periódico.</li><li>Irracional: decimal infinito no periódico, como \(\sqrt2\), \(\pi\) o \(\sqrt5\).</li><li>Intervalo \([a,b)\): \(a\le x<b\). Corchete incluye, paréntesis excluye; con \(\infty\), siempre paréntesis.</li><li>Error absoluto = |valor real − aproximación|; error relativo = error absoluto / valor real.</li><li>Notación científica: \(a\cdot10^n\) con \(1\le|a|<10\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Las fracciones no llenan la recta: hay puntos, como √2, que no son ninguna fracción.</p><p>Juntando racionales e irracionales tenemos los números reales: a cada punto de la recta le corresponde uno.</p><p>Un intervalo es un trozo de recta: todos los números entre dos extremos.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Números reales</div><ul class="mp-r"><li><a class="mp-h" href="#f1-1"><i>1</i>Racionales e irracionales</a><span class="mp-ks"><span class="mp-k">racional</span><span class="mp-k">exacta</span><span class="mp-k">periódica</span></span></li><li><a class="mp-h" href="#f1-2"><i>2</i>La recta real e intervalos</a><span class="mp-ks"><span class="mp-k">intervalo</span><span class="mp-k">valor absoluto</span></span></li><li><a class="mp-h" href="#f1-3"><i>3</i>Aproximaciones y errores</a><span class="mp-ks"><span class="mp-k">Truncar</span><span class="mp-k">redondear</span><span class="mp-k">error absoluto</span></span></li><li><a class="mp-h" href="#f1-4"><i>4</i>Notación científica</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f1-1"><span class="hn">1</span>Racionales e irracionales</h4><p>Un número es <b>racional</b> si se puede escribir como \(\frac pq\) con \(p,q\) enteros y \(q\ne0\). Su expresión decimal es <b>exacta</b> (0,75) o <b>periódica</b> (0,333… o 1,2454545…). Cualquier periódico se pasa a fracción: si \(x=0,\overline{36}\), entonces \(100x=36,\overline{36}\) y restando \(99x=36\), \(x=\frac{36}{99}=\frac4{11}\).</p><p>Un número es <b>irracional</b> si su decimal es infinito y no periódico. Son irracionales las raíces no exactas (\(\sqrt2\), \(\sqrt[3]{5}\)), \(\pi\) o el número \(e\). La diagonal de un cuadrado de lado 1 mide \(\sqrt2\): los griegos ya sabían que no es una fracción.</p>
 <h4 id="f1-2"><span class="hn">2</span>La recta real e intervalos</h4><p>Los números reales \(\mathbb R\) ocupan toda la recta. Un <b>intervalo</b> es el conjunto de los números entre dos extremos:</p><ul><li>\((a,b)\): abierto, \(a<x<b\).</li><li>\([a,b]\): cerrado, \(a\le x\le b\).</li><li>\([a,b)\) o \((a,b]\): semiabiertos.</li><li>\((a,+\infty)\), \((-\infty,b]\)…: semirrectas.</li></ul><p>El <b>valor absoluto</b> \(|x|\) es la distancia de \(x\) al 0. Así, \(|x|<3\) es el intervalo \((-3,3)\) y \(|x-2|\le1\) es \([1,3]\): números a distancia como mucho 1 del 2.</p>
 <h4 id="f1-3"><span class="hn">3</span>Aproximaciones y errores</h4><p>Para trabajar con irracionales usamos aproximaciones. <b>Truncar</b> es cortar las cifras; <b>redondear</b> es mirar la siguiente cifra: si es 5 o más, se sube. \(\pi\approx3,1416\) redondeando a diezmilésimas y \(3,1415\) truncando.</p><p>El <b>error absoluto</b> es \(|x-\tilde x|\) y el <b>error relativo</b> es \(\frac{|x-\tilde x|}{|x|}\), que se suele dar en %. Equivocarse en 1 m al medir el Mar Menor (unos 135 km² de superficie) no es grave; equivocarse en 1 m al medir una mesa sí: el relativo lo deja claro.</p>

@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#0284c7">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular el campo magnético de hilos, espiras y solenoides, y la fuerza sobre cargas en movimiento y sobre corrientes; describir el movimiento circular de una partícula cargada.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Lorentz: \(\vec F=q\,\vec v\times\vec B\); módulo \(F=|q|vB\sin\alpha\).</li><li>Carga ⊥ B: circunferencia de radio \(r=\frac{mv}{|q|B}\) y periodo \(T=\frac{2\pi m}{|q|B}\).</li><li>Hilo: \(B=\frac{\mu_0I}{2\pi d}\); espira (centro): \(B=\frac{\mu_0I}{2R}\); solenoide: \(B=\mu_0\frac{N}{L}I\).</li><li>Sobre un conductor: \(\vec F=I\,\vec L\times\vec B\). Hilos paralelos: \(\frac FL=\frac{\mu_0I_1I_2}{2\pi d}\).</li><li>\(\mu_0=4\pi\cdot10^{-7}\) T·m/A. El campo magnético no es conservativo.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Los imanes y las corrientes eléctricas crean campos magnéticos. Oersted lo descubrió en 1820 al ver que una brújula se movía junto a un cable con corriente: electricidad y magnetismo son dos caras de lo mismo.</p><p>El campo magnético solo empuja a las cargas que se mueven, y lo hace de lado, perpendicular a su velocidad. Por eso las partículas cargadas giran en círculos: así funcionan los aceleradores circulares y las auroras polares.</p><p>Dos cables con corriente en el mismo sentido se atraen. Los motores eléctricos de un patinete aprovechan precisamente la fuerza entre corrientes e imanes.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Campo magnético y fuerza de Lorentz</div><ul class="mp-r"><li><a class="mp-h" href="#f4-1"><i>1</i>Fuerza de Lorentz</a></li><li><a class="mp-h" href="#f4-2"><i>2</i>Campos creados por corrientes</a><span class="mp-ks"><span class="mp-k">no es conservativo</span></span></li><li><a class="mp-h" href="#f4-3"><i>3</i>Fuerzas sobre corrientes</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f4-1"><span class="hn">1</span>Fuerza de Lorentz</h4><div class="eqd">\[\vec F=q(\vec E+\vec v\times\vec B)\]</div><p>La parte magnética es perpendicular a \(\vec v\) y a \(\vec B\): no hace trabajo. Si \(\vec v\perp\vec B\), la partícula describe una circunferencia:</p>
 <div class="eqd">\[|q|vB=m\frac{v^2}{r}\Rightarrow r=\frac{mv}{|q|B}\qquad T=\frac{2\pi m}{|q|B}\]</div><p>Si \(\vec v\parallel\vec B\), no hay fuerza. En el selector de velocidades, \(qE=qvB\Rightarrow v=E/B\).</p>
 <h4 id="f4-2"><span class="hn">2</span>Campos creados por corrientes</h4><div class="eqd">\[B_{hilo}=\frac{\mu_0I}{2\pi d}\qquad B_{espira}=\frac{\mu_0I}{2R}\qquad B_{solenoide}=\mu_0\frac{N}{L}I\]</div><p>Sentido: regla de la mano derecha (pulgar en la corriente, los dedos dan el giro de \(B\)). La ley de Ampère dice que la circulación de \(\vec B\) en una línea cerrada es \(\mu_0I_{enc}\): el campo magnético <b>no es conservativo</b>.</p>

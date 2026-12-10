@@ -11,21 +11,21 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Escribir rectas y planos en todas sus formas, pasar de una a otra y estudiar la posición relativa de rectas y planos, también con parámetros.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Recta: un punto \(P\) y un vector director \(u\). Formas: vectorial, paramétricas, continua e implícita (dos planos).</li><li>Plano: un punto y dos vectores, o un punto y el normal \(n=(A,B,C)\): \(Ax+By+Cz+D=0\).</li><li>Dos rectas: coincidentes, paralelas, secantes o se cruzan. Mira \(\operatorname{rg}(u,v)\) y \(\operatorname{rg}(u,v,\overrightarrow{PQ})\).</li><li>Recta y plano: \(u\cdot n\neq0\Rightarrow\) secantes; si \(u\cdot n=0\), paralela o contenida.</li><li>Dos planos: normales proporcionales → paralelos o coincidentes; si no, se cortan en una recta.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Para fijar una recta en el espacio basta un punto por el que pasa y una dirección, como un rayo láser que sale desde la torre del faro de Cabo de Palos en una dirección concreta. Todos sus puntos se obtienen saliendo del punto y avanzando cualquier cantidad en esa dirección.</p><p>Un plano es como el suelo de una habitación inclinada: queda fijado por un punto y por la dirección que es perpendicular a él, su vector normal. Esa idea, «perpendicular a todo el plano», es la que hace que su ecuación sea tan sencilla: una sola ecuación lineal \(Ax+By+Cz+D=0\).</p><p>Después viene lo interesante: ¿cómo se colocan dos rectas, una recta y un plano, o dos planos? Para responder no hace falta dibujar: basta comparar vectores y, como en los sistemas, calcular algún rango.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Rectas y planos en el espacio</div><ul class="mp-r"><li><a class="mp-h" href="#f5-1"><i>1</i>Ecuaciones de la recta</a><span class="mp-ks"><span class="mp-k">implícita</span></span></li><li><a class="mp-h" href="#f5-2"><i>2</i>Ecuaciones del plano</a></li><li><a class="mp-h" href="#f5-3"><i>3</i>Posición de dos rectas</a></li><li><a class="mp-h" href="#f5-4"><i>4</i>Recta y plano; dos y tres planos</a><span class="mp-ks"><span class="mp-k">Recta–plano</span><span class="mp-k">Dos planos</span><span class="mp-k">Tres planos</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f5-1"><span class="hn">1</span>Ecuaciones de la recta</h4><p>Con \(P(p_1,p_2,p_3)\) y \(u=(u_1,u_2,u_3)\):</p>
 <div class="eqd">\[(x,y,z)=P+\lambda u\qquad\begin{cases}x=p_1+\lambda u_1\\y=p_2+\lambda u_2\\z=p_3+\lambda u_3\end{cases}\qquad\frac{x-p_1}{u_1}=\frac{y-p_2}{u_2}=\frac{z-p_3}{u_3}\]</div>
 <p>La forma <b>implícita</b> son dos ecuaciones de planos que se cortan en la recta. Para pasar de implícita a paramétricas: resuelve el sistema con un parámetro. El director también es \(n_1\times n_2\).</p>

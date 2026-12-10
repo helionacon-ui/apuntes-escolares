@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Entender la derivada como tasa de variación instantánea y como pendiente de la tangente, derivar funciones elementales con las reglas y la regla de la cadena, y aplicarla a tangentes, monotonía, extremos y problemas de optimización sencillos.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>TVM en \([a,b]\): \(\frac{f(b)-f(a)}{b-a}\). Derivada: \(f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}h\).</li><li>Tangente en \(a\): \(y-f(a)=f'(a)(x-a)\).</li><li>\(f'>0\) crece; \(f'<0\) decrece; \(f'(a)=0\) con cambio de signo: extremo.</li><li>Cadena: \((f(g(x)))'=f'(g(x))\cdot g'(x)\).</li><li>Derivable implica continua (pero no al revés: \(|x|\) en 0).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La derivada mide lo rápido que cambia algo: la velocidad es la derivada de la posición.</p><p>Geométricamente, es la pendiente de la recta que toca la curva en un punto (la tangente).</p><p>Donde una función pasa de subir a bajar, la derivada vale 0: ahí hay un máximo.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Derivadas y aplicaciones</div><ul class="mp-r"><li><a class="mp-h" href="#f11-1"><i>1</i>Tasa de variación y derivada</a><span class="mp-ks"><span class="mp-k">tasa de variación media</span><span class="mp-k">derivada</span></span></li><li><a class="mp-h" href="#f11-2"><i>2</i>Reglas de derivación</a><span class="mp-ks"><span class="mp-k">Producto</span><span class="mp-k">Cociente</span><span class="mp-k">Cadena</span></span></li><li><a class="mp-h" href="#f11-3"><i>3</i>Monotonía y extremos</a><span class="mp-ks"><span class="mp-k">máximo relativo</span><span class="mp-k">mínimo</span></span></li><li><a class="mp-h" href="#f11-4"><i>4</i>Optimización</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f11-1"><span class="hn">1</span>Tasa de variación y derivada</h4><p>La <b>tasa de variación media</b> \(\frac{f(b)-f(a)}{b-a}\) es la pendiente de la secante: si un coche recorre los 50 km de Cartagena a Murcia en 40 minutos, su velocidad media es 75 km/h. La <b>derivada</b> es el límite cuando el intervalo se hace muy pequeño: la velocidad instantánea, la que marca el velocímetro. Por definición, para \(f(x)=x^2\): \(f'(a)=\lim_{h\to0}\frac{(a+h)^2-a^2}{h}=\lim_{h\to0}(2a+h)=2a\).</p>
 <h4 id="f11-2"><span class="hn">2</span>Reglas de derivación</h4><p>Derivada de una constante: 0. De \(x^n\): \(nx^{n-1}\) (vale para raíces: \(\sqrt x=x^{1/2}\to\frac1{2\sqrt x}\)). Suma: se derivan los sumandos. <b>Producto</b>: \((uv)'=u'v+uv'\). <b>Cociente</b>: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\). <b>Cadena</b>: se deriva «de fuera hacia dentro»: \((\mathrm{sen}(3x^2))'=\cos(3x^2)\cdot6x\); \((e^{2x+1})'=2e^{2x+1}\); \((\ln(x^2+1))'=\frac{2x}{x^2+1}\).</p>
 <h4 id="f11-3"><span class="hn">3</span>Monotonía y extremos</h4><p>Si \(f'>0\) en un intervalo, \(f\) crece; si \(f'<0\), decrece. Los candidatos a extremo son los puntos con \(f'=0\) (y los puntos donde \(f\) no es derivable). Se estudia el signo de \(f'\) a cada lado: de + a − hay un <b>máximo relativo</b>; de − a +, un <b>mínimo</b>. Para \(f(x)=x^3-3x\): \(f'=3(x-1)(x+1)\); máximo en \((-1,2)\) y mínimo en \((1,-2)\).</p>

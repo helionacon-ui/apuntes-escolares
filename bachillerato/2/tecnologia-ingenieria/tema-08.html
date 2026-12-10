@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -66,7 +66,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Identificar los componentes neumáticos e hidráulicos y sus símbolos, interpretar circuitos sencillos con funciones lógicas, y calcular fuerzas de cilindros, consumos de aire, velocidades, caudales y presiones.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>p = F/A; 1 bar = 10⁵ Pa ≈ 1 kp/cm²; 1 MPa = 10 bar.</li><li>Avance: F = p·π·D²/4; retroceso: F = p·π·(D² − d²)/4 (multiplicado por el rendimiento si se da).</li><li>Consumo de aire (a presión atmosférica): V = (A_av + A_ret)·L·(p + p_atm)/p_atm por ciclo.</li><li>Hidráulica: principio de Pascal F₁/A₁ = F₂/A₂; caudal Q = v·A; potencia P = p·Q.</li><li>Lógica neumática: selectora = O; simultaneidad = Y.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La neumática usa aire comprimido para mover cilindros; la hidráulica, aceite.</p><p>La fuerza depende de la presión y de la superficie del émbolo.</p><p>Las válvulas son como interruptores: dejan pasar o cortan el aire.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Neumática e hidráulica</div><ul class="mp-r"><li><a class="mp-h" href="#f8-1"><i>1</i>Producción y preparación del aire</a><span class="mp-ks"><span class="mp-k">compresor</span><span class="mp-k">depósito</span><span class="mp-k">unidad de mantenimiento FRL</span></span></li><li><a class="mp-h" href="#f8-2"><i>2</i>Cilindros y válvulas</a><span class="mp-ks"><span class="mp-k">simple efecto</span><span class="mp-k">doble efecto</span><span class="mp-k">válvulas distribuidoras</span></span></li><li><a class="mp-h" href="#f8-3"><i>3</i>Cálculos</a><span class="mp-ks"><span class="mp-k">Fuerza</span><span class="mp-k">Consumo de aire</span><span class="mp-k">Hidráulica</span></span></li><li><a class="mp-h" href="#f8-4"><i>4</i>Circuitos</a><span class="mp-ks"><span class="mp-k">simultaneidad</span><span class="mp-k">selectora</span><span class="mp-k">electroneumática</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f8-1"><span class="hn">1</span>Producción y preparación del aire</h4><p>Un <b>compresor</b> aspira aire atmosférico y lo comprime en un <b>depósito</b> (6-10 bar en la industria). Antes de usarlo, la <b>unidad de mantenimiento FRL</b> lo filtra, regula la presión y, si hace falta, lo lubrica. La presión que dan los manómetros es <b>relativa</b> (sobre la atmosférica); la <b>absoluta</b> = relativa + 1,013 bar. El aire es compresible: sistemas rápidos y limpios pero poco precisos y de fuerzas moderadas. La <b>hidráulica</b> usa aceite incompresible, con presiones de 100-300 bar: grúas, prensas, excavadoras, frenos.</p>
 <h4 id="f8-2"><span class="hn">2</span>Cilindros y válvulas</h4><p>Cilindro de <b>simple efecto</b>: el aire empuja en un sentido y un muelle lo devuelve. De <b>doble efecto</b>: el aire empuja en los dos sentidos; en el retroceso actúa sobre la corona circular. Las <b>válvulas distribuidoras</b> se designan por vías y posiciones (2/2, 3/2, 4/2, 5/2) y por el accionamiento (pulsador, palanca, rodillo, pilotaje neumático, solenoide) y el retorno (muelle). Otras válvulas: <b>antirretorno</b>, <b>selectora</b> (función O), <b>simultaneidad</b> (función Y), <b>reguladora de caudal unidireccional</b> (velocidad), <b>temporizador</b>. Los <b>finales de carrera</b> (válvulas de rodillo) detectan la posición del vástago para automatizar ciclos.</p>
 <h4 id="f8-3"><span class="hn">3</span>Cálculos</h4><p><b>Fuerza</b> teórica de avance F = p·A = p·π·D²/4 y de retroceso F = p·π·(D² − d²)/4; la real se obtiene multiplicando por el rendimiento o restando el rozamiento. <b>Consumo de aire</b> por ciclo (doble efecto) a presión de trabajo: V = (A<sub>av</sub> + A<sub>ret</sub>)·L; para expresarlo como aire aspirado a presión atmosférica se multiplica por la relación de compresión (p<sub>rel</sub> + p<sub>atm</sub>)/p<sub>atm</sub>; si hay n ciclos por minuto, el caudal es n veces ese volumen. <b>Hidráulica</b>: Pascal (F₁/A₁ = F₂/A₂), velocidad del vástago v = Q/A y potencia P = p·Q.</p>

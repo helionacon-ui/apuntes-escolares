@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -63,7 +63,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Estudiar el dominio, los cortes, las asíntotas y la continuidad de funciones (polinómicas, racionales y a trozos) que modelizan situaciones económicas y sociales.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Dominio: quita lo que anula denominadores, lo que hace negativo un radicando par y lo que anula o hace negativo el argumento de un logaritmo.</li><li>Asíntota vertical \(x=a\): \(\lim_{x\to a}f=\pm\infty\) (ceros del denominador que no anulan el numerador).</li><li>Horizontal \(y=L\): \(\lim_{x\to\pm\infty}f=L\). En racionales: mismo grado → cociente de coeficientes principales.</li><li>Oblicua \(y=mx+n\): grado del numerador = grado del denominador + 1. \(m=\lim f/x\), \(n=\lim(f-mx)\).</li><li>Continua en \(a\): \(\lim_{x\to a^-}f=\lim_{x\to a^+}f=f(a)\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Una función describe cómo depende una cantidad de otra: el coste de producir según las unidades, el número de espectadores según la hora, el precio según la demanda.</p><p>El límite responde a «¿a qué se acerca la función cuando…?». Por ejemplo, si el coste medio de fabricar \(x\) piezas es \(\frac{2x+100}{x}\), cuando se fabrican muchísimas el coste medio se acerca a 2 €: los gastos fijos se reparten.</p><p>Una función es continua si su gráfica se puede dibujar sin levantar el lápiz. En las funciones definidas a trozos (tarifas, impuestos por tramos) hay que comprobar que los trozos «encajan» en los puntos de unión.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Funciones, límites y continuidad</div><ul class="mp-r"><li><a class="mp-h" href="#f4-1"><i>1</i>Dominio y cortes</a></li><li><a class="mp-h" href="#f4-2"><i>2</i>Cálculo de límites</a></li><li><a class="mp-h" href="#f4-3"><i>3</i>Asíntotas</a><span class="mp-ks"><span class="mp-k">Verticales</span><span class="mp-k">Horizontales</span><span class="mp-k">Oblicuas</span></span></li><li><a class="mp-h" href="#f4-4"><i>4</i>Continuidad</a><span class="mp-ks"><span class="mp-k">evitable</span><span class="mp-k">de salto</span><span class="mp-k">esencial/infinita</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f4-1"><span class="hn">1</span>Dominio y cortes</h4><p>Polinomios: todo \(\mathbb R\). Racionales: \(\mathbb R\) menos los ceros del denominador. Raíces pares: radicando \(\ge0\). Logaritmos: argumento \(&gt;0\).</p>
 <p>Corte con el eje \(Y\): \(f(0)\). Cortes con el eje \(X\): resuelve \(f(x)=0\).</p>
 <h4 id="f4-2"><span class="hn">2</span>Cálculo de límites</h4><p>Sustituye. Si sale una indeterminación:</p>

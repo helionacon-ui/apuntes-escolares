@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -67,7 +67,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Explicar cómo funcionan los motores y generadores de corriente continua, hacer su balance de potencias y su rendimiento, y usar resistencias, LDR, condensadores, diodos, LED, transistores y relés en circuitos sencillos de control.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Motor CC: una corriente en un campo magnético sufre una fuerza (F = B · I · L) → par de giro.</li><li>Fuerza contraelectromotriz: V = E′ + Ri · I. Arranque: E′ = 0 → corriente muy alta.</li><li>P absorbida = V · I; P cobre = Ri · I²; P útil = P absorbida − pérdidas; η = P útil / P absorbida.</li><li>LED: R = (V fuente − V LED) / I LED.</li><li>Transistor: Ic = β · Ib; en corte no conduce, en saturación es un interruptor cerrado.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un motor eléctrico convierte energía eléctrica en giro; un generador hace lo contrario.</p><p>Funcionan gracias a la relación entre electricidad y magnetismo.</p><p>Los componentes electrónicos (diodos, transistores…) son las piezas con las que se controlan los circuitos.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Máquinas eléctricas de continua y componentes electrónicos</div><ul class="mp-r"><li><a class="mp-h" href="#f8-1"><i>1</i>Principio del motor y del generador</a><span class="mp-ks"><span class="mp-k">F = B · I · L</span><span class="mp-k">colector</span><span class="mp-k">estátor</span></span></li><li><a class="mp-h" href="#f8-2"><i>2</i>Fuerza contraelectromotriz y potencias</a><span class="mp-ks"><span class="mp-k">fuerza contraelectromotriz</span><span class="mp-k">V = E′ + Ri · I</span><span class="mp-k">arranque</span></span></li><li><a class="mp-h" href="#f8-3"><i>3</i>Componentes pasivos y diodos</a><span class="mp-ks"><span class="mp-k">resistencias</span><span class="mp-k">LDR</span><span class="mp-k">NTC</span></span></li><li><a class="mp-h" href="#f8-4"><i>4</i>Transistores y relés</a><span class="mp-ks"><span class="mp-k">transistor</span><span class="mp-k">Ic = β · Ib</span><span class="mp-k">corte</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f8-1"><span class="hn">1</span>Principio del motor y del generador</h4><p>Un conductor con corriente dentro de un campo magnético sufre una fuerza (<b>F = B · I · L</b>); en una espira, las fuerzas sobre los dos lados forman un par que la hace girar. El <b>colector</b> (delgas y escobillas) invierte la corriente cada media vuelta para que el giro continúe. El motor de continua tiene un <b>estátor</b> (imanes o bobinas inductoras que crean el campo) y un <b>rotor</b> o inducido (bobinas que giran). Si se hace girar el rotor desde fuera, aparece una tensión inducida (ley de Faraday): es un <b>generador</b> o dinamo.</p>
 <h4 id="f8-2"><span class="hn">2</span>Fuerza contraelectromotriz y potencias</h4><p>Al girar, el inducido del motor genera una tensión opuesta, la <b>fuerza contraelectromotriz</b> E′, proporcional a la velocidad. Se cumple <b>V = E′ + Ri · I</b>, donde Ri es la resistencia del inducido. En el <b>arranque</b> el motor está quieto, E′ = 0 y la corriente es V / Ri, muchas veces la nominal: por eso se usan arrancadores o controladores. Balance: P absorbida = V · I; pérdidas en el cobre = Ri · I²; P electromagnética = E′ · I; a esta se le restan las pérdidas mecánicas y en el hierro para obtener la <b>P útil</b> en el eje, y η = P útil / P absorbida. Según cómo se conecten inductor e inducido, los motores son de excitación independiente, serie (mucho par al arrancar), derivación o compuesta; hoy son muy comunes los de imanes permanentes y los <b>sin escobillas</b> (drones, patinetes).</p>
 <div class="box trap"><b>Cuidado</b> E′ no es la tensión de la fuente: es la que genera el propio motor al girar, siempre algo menor que V.</div>

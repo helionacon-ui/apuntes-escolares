@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#065f46">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Seleccionar inversiones con el plazo de recuperación, el VAN y la TIR, interpretar sus resultados y clasificar las fuentes de financiación de la empresa según su procedencia y plazo.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Inversión: desembolso hoy (D) a cambio de flujos de caja futuros (Q₁, Q₂…).</li><li>Plazo de recuperación (payback): tiempo para recuperar D sumando flujos. Método estático: no tiene en cuenta el valor del dinero en el tiempo.</li><li>VAN = −D + ∑ Qₜ / (1 + k)ᵗ. Si VAN > 0, la inversión es rentable; entre varias, la de mayor VAN.</li><li>TIR: tipo de descuento que hace VAN = 0. Se acepta si TIR > k (coste del dinero).</li><li>Financiación: propia (interna: autofinanciación; externa: capital, subvenciones) y ajena (a largo: préstamo, empréstito, leasing; a corto: proveedores, crédito, descuento, factoring).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Invertir es gastar hoy para ganar en el futuro: una máquina, una tienda nueva.</p><p>Un euro hoy vale más que un euro dentro de tres años, porque podrías invertirlo y cobrar intereses.</p><p>Por eso, para comparar, hay que «traer» los euros futuros al presente: eso es actualizar.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Inversión y financiación</div><ul class="mp-r"><li><a class="mp-h" href="#f10-1"><i>1</i>La inversión</a><span class="mp-ks"><span class="mp-k">inversión</span><span class="mp-k">desembolso inicial</span><span class="mp-k">flujos netos de caja</span></span></li><li><a class="mp-h" href="#f10-2"><i>2</i>Plazo de recuperación</a><span class="mp-ks"><span class="mp-k">liquidez</span></span></li><li><a class="mp-h" href="#f10-3"><i>3</i>VAN y TIR</a><span class="mp-ks"><span class="mp-k">valor actual neto</span><span class="mp-k">positivo</span><span class="mp-k">tasa interna de rentabilidad</span></span></li><li><a class="mp-h" href="#f10-4"><i>4</i>Fuentes de financiación</a><span class="mp-ks"><span class="mp-k">propiedad</span><span class="mp-k">propia</span><span class="mp-k">ajena</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f10-1"><span class="hn">1</span>La inversión</h4><p>Una <b>inversión</b> es la compra de bienes que la empresa usará durante varios años (inversión productiva) o de activos financieros. Se caracteriza por el <b>desembolso inicial</b> (D), los <b>flujos netos de caja</b> (cobros − pagos de cada año, Qₜ), la <b>duración</b> y el <b>valor residual</b>. Los métodos de selección <b>estáticos</b> no tienen en cuenta que el dinero cambia de valor con el tiempo; los <b>dinámicos</b> sí, actualizando los flujos con un tipo de descuento k (coste del capital o rentabilidad de otra alternativa).</p>
 <h4 id="f10-2"><span class="hn">2</span>Plazo de recuperación</h4><p>El <b>plazo de recuperación</b> o payback es el tiempo que tarda la inversión en recuperar el desembolso inicial sumando los flujos de caja. Si un año solo se necesita una parte del flujo, se calcula la fracción (suponiendo flujos repartidos uniformemente): fracción = lo que falta / flujo de ese año, y se pasa a meses multiplicando por 12. Es sencillo y mide la <b>liquidez</b> y el riesgo, pero no tiene en cuenta el valor del dinero en el tiempo ni los flujos posteriores a la recuperación.</p>
 <h4 id="f10-3"><span class="hn">3</span>VAN y TIR</h4><p>El <b>valor actual neto</b> suma todos los flujos actualizados al momento cero: <b>VAN = −D + Q₁/(1+k) + Q₂/(1+k)² + … + Qₙ/(1+k)ⁿ</b>. Si el VAN es <b>positivo</b>, la inversión genera más de lo que cuesta el dinero y es rentable; si es negativo, no; entre varias, se elige la de mayor VAN. La <b>tasa interna de rentabilidad</b> (TIR o r) es el tipo de descuento que anula el VAN: −D + ∑ Qₜ/(1+r)ᵗ = 0. Mide la rentabilidad relativa del proyecto; se acepta si <b>TIR > k</b>. Con dos años se resuelve una ecuación de segundo grado haciendo x = 1 + r. Al subir k, el VAN baja.</p>

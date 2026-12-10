@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Entender la derivada como tasa de variación instantánea, calcular derivadas de funciones sencillas y usarlas para hallar tangentes, intervalos de crecimiento y máximos y mínimos en problemas económicos (coste e ingreso marginal, beneficio máximo).</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>TVM \(=\frac{f(b)-f(a)}{b-a}\); \(f'(a)\) = tasa instantánea = pendiente de la tangente.</li><li>\((x^n)'=nx^{n-1}\); \((e^x)'=e^x\); \((\ln x)'=\frac1x\).</li><li>Tangente: \(y-f(a)=f'(a)(x-a)\).</li><li>\(f'>0\): crece; \(f'<0\): decrece; \(f'=0\) con cambio de signo: máximo o mínimo.</li><li>Coste marginal = C′(x): coste aproximado de producir una unidad más.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">La derivada mide la rapidez con la que cambia algo en un instante.</p><p>En economía, la derivada del coste dice cuánto cuesta producir una unidad más.</p><p>El máximo beneficio está donde la derivada del beneficio vale 0.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Derivadas y aplicaciones</div><ul class="mp-r"><li><a class="mp-h" href="#f8-1"><i>1</i>Tasa de variación</a><span class="mp-ks"><span class="mp-k">tasa de variación media</span><span class="mp-k">tasa instantánea</span></span></li><li><a class="mp-h" href="#f8-2"><i>2</i>Cálculo de derivadas</a></li><li><a class="mp-h" href="#f8-3"><i>3</i>Crecimiento y extremos</a><span class="mp-ks"><span class="mp-k">beneficio máximo</span></span></li><li><a class="mp-h" href="#f8-4"><i>4</i>Derivadas en economía</a><span class="mp-ks"><span class="mp-k">coste marginal</span><span class="mp-k">ingreso marginal</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f8-1"><span class="hn">1</span>Tasa de variación</h4><p>La <b>tasa de variación media</b> entre \(a\) y \(b\) es \(\frac{f(b)-f(a)}{b-a}\): si una empresa ingresaba 20 000 € en 2022 y 26 000 € en 2024, sus ingresos crecieron a 3000 €/año de media. La <b>tasa instantánea</b>, la derivada \(f'(a)\), es el límite de la media cuando el intervalo se hace muy pequeño; geométricamente, la pendiente de la recta tangente.</p>
 <h4 id="f8-2"><span class="hn">2</span>Cálculo de derivadas</h4><p>Reglas básicas: \((k)'=0\), \((x^n)'=nx^{n-1}\), \((kf)'=kf'\), \((f\pm g)'=f'\pm g'\), \((fg)'=f'g+fg'\), \(\left(\frac fg\right)'=\frac{f'g-fg'}{g^2}\), \((e^x)'=e^x\), \((\ln x)'=\frac1x\). Ejemplo: \(B(x)=-0{,}5x^2+40x-200\Rightarrow B'(x)=-x+40\).</p>
 <h4 id="f8-3"><span class="hn">3</span>Crecimiento y extremos</h4><p>Donde \(f'>0\) la función crece y donde \(f'<0\) decrece. Los máximos y mínimos relativos están donde \(f'=0\) y cambia de signo. Con \(B'(x)=-x+40\): \(B\) crece hasta \(x=40\) y decrece después; el <b>beneficio máximo</b> es \(B(40)=600\) €.</p>

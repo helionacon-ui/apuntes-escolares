@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#0284c7">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -62,7 +62,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Aplicar las leyes de los gases y la ecuación de estado de los gases ideales, las presiones parciales, y calcular y preparar disoluciones de concentración conocida.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>pV = nRT con R = 0,082 atm·L·mol⁻¹·K⁻¹ (o 8,31 J·mol⁻¹·K⁻¹).</li><li>T(K) = T(°C) + 273. En condiciones normales (0 °C, 1 atm) 1 mol ocupa 22,4 L.</li><li>Dalton: pᵢ = xᵢ·p_total, con xᵢ = nᵢ/n_total.</li><li>Molaridad M = n_soluto / V_disolución (L); % en masa = m_soluto/m_disolución · 100.</li><li>Dilución: M₁V₁ = M₂V₂.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un gas llena todo el recipiente y su presión se debe a los choques de las partículas.</p><p>Si calientas un gas en un recipiente cerrado, su presión sube: por eso explotan los aerosoles al fuego.</p><p>Una disolución es una mezcla homogénea: la concentración dice cuánto soluto hay.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Gases y disoluciones</div><ul class="mp-r"><li><a class="mp-h" href="#f2-1"><i>1</i>Leyes de los gases</a><span class="mp-ks"><span class="mp-k">Boyle</span><span class="mp-k">Charles</span><span class="mp-k">Gay-Lussac</span></span></li><li><a class="mp-h" href="#f2-2"><i>2</i>Gases ideales y mezclas</a><span class="mp-ks"><span class="mp-k">mezcla</span></span></li><li><a class="mp-h" href="#f2-3"><i>3</i>Disoluciones</a><span class="mp-ks"><span class="mp-k">molaridad</span><span class="mp-k">diluir</span></span></li><li><a class="mp-h" href="#f2-4"><i>4</i>Propiedades coligativas</a><span class="mp-ks"><span class="mp-k">disolución</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f2-1"><span class="hn">1</span>Leyes de los gases</h4><p>La teoría cinética explica que la presión de un gas se debe a los choques de las partículas y que la temperatura mide su energía cinética media. <b>Boyle</b>: a T constante, \(pV=\) cte. <b>Charles</b>: a p constante, \(V/T=\) cte. <b>Gay-Lussac</b>: a V constante, \(p/T=\) cte. Juntas: \(\frac{p_1V_1}{T_1}=\frac{p_2V_2}{T_2}\). Con la hipótesis de Avogadro se llega a la <b>ecuación de los gases ideales</b> \(pV=nRT\).</p>
 <h4 id="f2-2"><span class="hn">2</span>Gases ideales y mezclas</h4><p>2 mol de gas a 27 °C en un recipiente de 10 L ejercen \(p=\frac{2\cdot0{,}082\cdot300}{10}=4{,}92\) atm. La ecuación permite calcular la masa molar de un gas: \(M=\frac{mRT}{pV}\), o su densidad \(d=\frac{pM}{RT}\). En una <b>mezcla</b>, cada gas ejerce su presión parcial como si estuviera solo, y la total es la suma (ley de Dalton). El aire a nivel del mar tiene un 21 % de O₂: \(p_{\text{O}_2}\approx0{,}21\) atm.</p>
 <h4 id="f2-3"><span class="hn">3</span>Disoluciones</h4><p>Formas de expresar la concentración: g/L, % en masa, % en volumen, <b>molaridad</b> (mol/L) y fracción molar. 10 g de NaCl (58,44 g/mol) en 250 mL de disolución: \(\frac{10/58{,}44}{0{,}25}=0{,}68\) M. Para <b>diluir</b> se añade disolvente y los moles de soluto no cambian: \(M_1V_1=M_2V_2\). Para preparar 250 mL de HCl 0,5 M a partir de HCl 2 M se toman 62,5 mL y se enrasa en un matraz aforado.</p>

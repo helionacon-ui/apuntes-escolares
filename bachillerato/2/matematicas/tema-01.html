@@ -11,21 +11,21 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Operar con matrices (suma, producto por un número, producto, traspuesta y potencias), reconocer los tipos de matrices y usarlas para ordenar datos de un problema real.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Una matriz \(m\times n\) es una tabla de números con \(m\) filas y \(n\) columnas; \(a_{ij}\) está en la fila \(i\), columna \(j\).</li><li>Sumar: casilla a casilla, solo con el mismo tamaño. Por un número: se multiplica cada casilla.</li><li>Producto \(AB\): fila de \(A\) por columna de \(B\). Solo si «columnas de \(A\) = filas de \(B\)».</li><li>El producto <b>no es conmutativo</b>: en general \(AB\neq BA\).</li><li>Traspuesta \(A^t\): las filas pasan a ser columnas; \((AB)^t=B^tA^t\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Imagina la cartelera de un fin de semana en el Teatro Romano de Cartagena: cuántas entradas se venden de cada tipo cada día. Si lo apuntas en una tabla, con los días en filas y los tipos de entrada en columnas, ya tienes una matriz. Una matriz no es más que eso: números ordenados en filas y columnas, de forma que la posición de cada número dice qué significa.</p><p>Lo interesante empieza cuando operamos con esas tablas. Sumar dos matrices es sumar las tablas casilla a casilla, como juntar las ventas de dos semanas. Multiplicar es más curioso: para saber cuánto se ha recaudado cada día, multiplicas las entradas de ese día por sus precios y lo sumas. Esa cuenta, «fila por columna», es justo el producto de matrices.</p><p>Por eso el producto exige que encajen las dimensiones: cada entrada vendida necesita su precio. Y por eso tampoco da igual el orden: multiplicar ventas por precios tiene sentido, pero precios por ventas, en general, ni siquiera se puede hacer.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Matrices</div><ul class="mp-r"><li><a class="mp-h" href="#f1-1"><i>1</i>Tipos de matrices que debes reconocer</a><span class="mp-ks"><span class="mp-k">cuadrada</span><span class="mp-k">diagonal principal</span><span class="mp-k">Identidad</span></span></li><li><a class="mp-h" href="#f1-2"><i>2</i>Suma y producto por un número</a><span class="mp-ks"><span class="mp-k">espacio vectorial</span></span></li><li><a class="mp-h" href="#f1-3"><i>3</i>Producto de matrices</a><span class="mp-ks"><span class="mp-k">no es conmutativo</span></span></li><li><a class="mp-h" href="#f1-4"><i>4</i>Traspuesta y sus propiedades</a></li><li><a class="mp-h" href="#f1-5"><i>5</i>Potencias y patrones</a><span class="mp-ks"><span class="mp-k">busca el patrón</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f1-1"><span class="hn">1</span>Tipos de matrices que debes reconocer</h4><p>Una matriz es <b>cuadrada</b> si tiene tantas filas como columnas (orden \(n\)). Su <b>diagonal principal</b> son las casillas \(a_{11},a_{22},\dots,a_{nn}\).</p>
 <ul><li><b>Identidad</b> \(I\): unos en la diagonal y ceros fuera. Es el «1» de las matrices: \(AI=IA=A\).</li>
 <li><b>Nula</b> \(O\): todo ceros.</li>

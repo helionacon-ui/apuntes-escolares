@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#5b3fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular múltiplos y divisores de un número, aplicar los criterios de divisibilidad, distinguir números primos y compuestos y resolver problemas de repartos y coincidencias.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Múltiplos de 6: 6, 12, 18, 24… (la tabla del 6).</li><li>Divisores de 12: 1, 2, 3, 4, 6 y 12.</li><li>Primo: solo tiene dos divisores, el 1 y él mismo.</li><li>Criterios: 2 (par), 3 (suma de cifras), 5 (acaba en 0 o 5), 10 (acaba en 0).</li><li>Mínimo común múltiplo: cuándo vuelven a coincidir. Máximo común divisor: el trozo más grande igual.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Si tienes 12 cromos, puedes hacer montones iguales de 1, 2, 3, 4, 6 o 12: esos son los divisores de 12.</p><p>Con 13 cromos solo puedes hacer un montón de 13 o 13 montones de 1: el 13 es primo.</p><p>La criba de Eratóstenes es un algoritmo: una receta de pasos para encontrar primos.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Múltiplos, divisores y números primos</div><ul class="mp-r"><li><a class="mp-h" href="#f3-1"><i>1</i>Múltiplos y divisores</a><span class="mp-ks"><span class="mp-k">múltiplo</span><span class="mp-k">divisor</span></span></li><li><a class="mp-h" href="#f3-2"><i>2</i>Criterios de divisibilidad</a></li><li><a class="mp-h" href="#f3-3"><i>3</i>Primos y compuestos</a><span class="mp-ks"><span class="mp-k">primo</span><span class="mp-k">compuesto</span><span class="mp-k">Criba de Eratóstenes</span></span></li><li><a class="mp-h" href="#f3-4"><i>4</i>Coincidencias y repartos</a><span class="mp-ks"><span class="mp-k">36 minutos</span><span class="mp-k">mínimo común múltiplo</span><span class="mp-k">12 cm</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f3-1"><span class="hn">1</span>Múltiplos y divisores</h4><p>Un <b>múltiplo</b> de un número se obtiene al multiplicarlo por 1, 2, 3, 4… Los múltiplos de 7 son 7, 14, 21, 28… y no se acaban nunca.</p>
 <p>Un <b>divisor</b> de un número lo divide de forma exacta (resto 0). Los divisores de 18 son 1, 2, 3, 6, 9 y 18.</p>
 <div class="box key"><b>Idea clave</b> Si 18 es múltiplo de 6, entonces 6 es divisor de 18. Son dos formas de decir lo mismo.</div>

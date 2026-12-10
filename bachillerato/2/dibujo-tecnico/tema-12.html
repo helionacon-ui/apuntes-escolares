@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#57534e">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -64,7 +64,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Representar piezas con las vistas normalizadas necesarias, aplicar cortes y secciones, acotar según las normas UNE-EN ISO, trabajar con escalas y conocer las herramientas básicas de CAD.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Sistema europeo (primer diedro): planta debajo del alzado; perfil izquierdo a la derecha. Americano: al revés.</li><li>Vistas necesarias y suficientes: normalmente alzado, planta y un perfil.</li><li>Acotación: líneas de cota y auxiliares finas, flechas cerradas, cifras encima en mm; sin repetir cotas.</li><li>Cortes: el plano de corte se indica con línea de trazo y punto, gruesa en los extremos; material cortado rayado a 45°.</li><li>Escala = dibujo / realidad. Formatos serie A (A4 = 210 × 297 mm).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un plano técnico es un idioma: quien lo lea en Cartagena o en Japón debe entender lo mismo.</p><p>Por eso hay normas que fijan cómo se colocan las vistas, qué grosor tiene cada línea y cómo se escriben las medidas.</p><p>Hoy casi todo se dibuja con ordenador (CAD), pero las reglas son las mismas que a mano.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Normalización: vistas, cortes, acotación, escalas y CAD</div><ul class="mp-r"><li><a class="mp-h" href="#f12-1"><i>1</i>Vistas</a><span class="mp-ks"><span class="mp-k">sistema europeo</span><span class="mp-k">debajo</span><span class="mp-k">derecha</span></span></li><li><a class="mp-h" href="#f12-2"><i>2</i>Cortes, secciones y acotación</a><span class="mp-ks"><span class="mp-k">corte</span><span class="mp-k">rayan</span><span class="mp-k">sección</span></span></li><li><a class="mp-h" href="#f12-3"><i>3</i>Escalas, formatos y CAD</a><span class="mp-ks"><span class="mp-k">escala</span><span class="mp-k">formatos</span><span class="mp-k">cajetín</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f12-1"><span class="hn">1</span>Vistas</h4><p>Una pieza se proyecta ortogonalmente sobre las caras de un cubo que la envuelve: alzado, planta, perfiles, vista inferior y posterior. En el <b>sistema europeo</b> (primer diedro, el usado en España), la planta se dibuja <b>debajo</b> del alzado y el perfil izquierdo a la <b>derecha</b>; en el <b>americano</b> (tercer diedro), la planta va encima y el perfil izquierdo a la izquierda. Se elige como alzado la vista que mejor describe la forma, y se dibujan solo las vistas <b>necesarias y suficientes</b>. Las aristas ocultas, con trazos finos; los ejes de simetría, con trazo y punto fino. Las vistas particulares, auxiliares y de detalle completan piezas complejas.</p>
 <h4 id="f12-2"><span class="hn">2</span>Cortes, secciones y acotación</h4><p>Un <b>corte</b> imagina la pieza cortada por un plano y retirada la parte delantera, para mostrar el interior. Se indica el plano con línea de trazo y punto (gruesa en los extremos) y letras (A-A); las zonas macizas cortadas se <b>rayan</b> con líneas finas a 45°. Tipos: total, medio corte (piezas simétricas), parcial, quebrado. Una <b>sección</b> muestra solo lo que está en el plano. No se cortan longitudinalmente nervios, tornillos ni ejes macizos. En la <b>acotación</b> (UNE-EN ISO 129) se usan líneas de cota y auxiliares finas, flechas o trazos oblicuos, cifras en mm sin unidad, legibles desde abajo o desde la derecha. Cada dimensión se acota una sola vez, en la vista donde se vea mejor; símbolos: ⌀ diámetro, R radio, □ cuadrado. Sistemas: en serie, en paralelo, combinada, por coordenadas.</p>
 <h4 id="f12-3"><span class="hn">3</span>Escalas, formatos y CAD</h4><p>La <b>escala</b> es la razón entre la medida en el dibujo y la real: 1:100 (reducción, arquitectura), 1:1 (natural), 5:1 (ampliación, piezas pequeñas). Escalas normalizadas: 1:2, 1:5, 1:10, 1:20, 1:50… Los <b>formatos</b> de la serie A parten del A0 (1 m²) con proporción 1:√2; el A4 mide 210 × 297 mm. El <b>cajetín</b> recoge título, escala, autor y método de proyección. Los programas <b>CAD</b> (2D y 3D) trabajan con capas, órdenes de dibujo y modificación, referencias a objetos, bloques y cotas asociativas, y generan las vistas a partir de un modelo 3D. Hay opciones gratuitas como FreeCAD o LibreCAD.</p>

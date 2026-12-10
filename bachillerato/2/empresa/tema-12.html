@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#065f46">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -65,7 +65,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Calcular e interpretar el fondo de maniobra, los ratios de liquidez, tesorería, garantía y endeudamiento, la rentabilidad económica y financiera y el apalancamiento, y proponer medidas de mejora.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Fondo de maniobra = AC − PC = (PN + PNC) − ANC. Positivo: la empresa puede pagar sus deudas a corto.</li><li>Liquidez = AC / PC; tesorería = (realizable + disponible) / PC; disponibilidad = disponible / PC.</li><li>Garantía = activo / pasivo exigible; endeudamiento = pasivo / (PN + pasivo) o pasivo / PN.</li><li>Rentabilidad económica RE = BAII / activo × 100 (rendimiento de los activos). Rentabilidad financiera RF = BN / PN × 100 (rendimiento para los socios).</li><li>Apalancamiento positivo: si RE > coste de la deuda, endeudarse aumenta la RF.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Analizar una empresa es como hacerle un chequeo médico: se miran varios indicadores.</p><p>La liquidez dice si puede pagar a tiempo; la rentabilidad, si gana lo suficiente.</p><p>Una empresa rentable puede cerrar por no tener dinero para pagar mañana.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Análisis económico-financiero: fondo de maniobra, ratios y rentabilidad</div><ul class="mp-r"><li><a class="mp-h" href="#f12-1"><i>1</i>El fondo de maniobra</a><span class="mp-ks"><span class="mp-k">fondo de maniobra</span><span class="mp-k">FM = AC − PC</span><span class="mp-k">FM = (PN + PNC) − ANC</span></span></li><li><a class="mp-h" href="#f12-2"><i>2</i>Ratios financieros</a><span class="mp-ks"><span class="mp-k">ratio</span><span class="mp-k">Liquidez</span><span class="mp-k">Tesorería</span></span></li><li><a class="mp-h" href="#f12-3"><i>3</i>Rentabilidad y apalancamiento</a><span class="mp-ks"><span class="mp-k">rentabilidad económica</span><span class="mp-k">RE = BAII / activo total × 100</span><span class="mp-k">rentabilidad financiera</span></span></li><li><a class="mp-h" href="#f12-4"><i>4</i>Diagnóstico y medidas</a><span class="mp-ks"><span class="mp-k">interpreta</span><span class="mp-k">propone</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f12-1"><span class="hn">1</span>El fondo de maniobra</h4><p>El <b>fondo de maniobra</b> (FM) es la parte del activo corriente financiada con recursos a largo plazo: <b>FM = AC − PC</b> o, de forma equivalente, <b>FM = (PN + PNC) − ANC</b>. Si es <b>positivo</b>, la empresa tiene un colchón para pagar sus deudas a corto. Si es <b>negativo</b>, parte del activo no corriente se financia con deudas a corto y puede tener problemas de pago (riesgo de <b>concurso de acreedores</b>), aunque en sectores que cobran al contado y pagan a plazo (supermercados) puede ser normal. Situaciones: <b>estabilidad total</b> (sin deudas), <b>equilibrio financiero normal</b> (FM > 0), <b>desequilibrio a corto</b> (FM < 0) y <b>quiebra técnica</b> o desequilibrio total (PN < 0: el activo no cubre las deudas).</p>
 <h4 id="f12-2"><span class="hn">2</span>Ratios financieros</h4><p>Un <b>ratio</b> es un cociente entre dos magnitudes. <b>Liquidez</b> = AC / PC (orientativo 1,5-2): capacidad de pagar a corto con todo el activo corriente. <b>Tesorería</b> o prueba ácida = (realizable + disponible) / PC (≈ 1): sin contar existencias, que tardan más en convertirse en dinero. <b>Disponibilidad</b> = disponible / PC (≈ 0,1-0,3): demasiado alto indica dinero ocioso. <b>Garantía</b> = activo / pasivo (> 1,5): cuántos euros de activo hay por euro de deuda; si es menor que 1, quiebra técnica. <b>Endeudamiento</b> = pasivo / (PN + pasivo) (≈ 0,4-0,6) o pasivo / PN. También se analiza la <b>calidad</b> de la deuda: PC / pasivo (cuanto menor, mejor). Los valores orientativos cambian según el sector y el libro: interpreta siempre el resultado.</p>
 <h4 id="f12-3"><span class="hn">3</span>Rentabilidad y apalancamiento</h4><p>La <b>rentabilidad económica</b> (RE) mide el rendimiento de todos los activos, sin importar cómo se financian: <b>RE = BAII / activo total × 100</b>. Se puede descomponer en margen (BAII / ventas) × rotación (ventas / activo): se gana vendiendo caro o vendiendo mucho. La <b>rentabilidad financiera</b> (RF) mide el rendimiento para los propietarios: <b>RF = beneficio neto / patrimonio neto × 100</b>. El <b>apalancamiento financiero</b> explica su relación: si la RE es mayor que el coste medio de la deuda, pedir prestado aumenta la RF (apalancamiento positivo); si es menor, la reduce. Por eso endeudarse es útil solo cuando la inversión rinde más de lo que cuesta el préstamo.</p>

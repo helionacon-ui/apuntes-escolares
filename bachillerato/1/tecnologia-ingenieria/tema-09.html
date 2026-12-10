@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -67,7 +67,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Describir un problema como algoritmo, representarlo con diagramas de flujo o pseudocódigo y escribirlo en un lenguaje textual (Python como ejemplo) usando variables, tipos de datos, condicionales, bucles, listas y funciones, y aprender a probarlo y depurarlo.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Algoritmo: pasos finitos y sin ambigüedad que resuelven un problema.</li><li>Variable: nombre que guarda un dato (entero, real, texto, booleano). Asignar: x = 5.</li><li>if / elif / else para decidir; while y for para repetir.</li><li>Función: bloque con nombre, parámetros y valor de retorno; evita repetir código.</li><li>Depurar: probar con casos conocidos, imprimir valores intermedios y seguir la traza.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Un ordenador solo hace lo que se le dice, paso a paso y al pie de la letra.</p><p>Programar es escribir esos pasos en un lenguaje que el ordenador entienda.</p><p>Antes de escribir código conviene pensar el algoritmo con un dibujo o en castellano.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Fundamentos de programación</div><ul class="mp-r"><li><a class="mp-h" href="#f9-1"><i>1</i>Algoritmos y su representación</a><span class="mp-ks"><span class="mp-k">algoritmo</span><span class="mp-k">pseudocódigo</span><span class="mp-k">diagrama de flujo</span></span></li><li><a class="mp-h" href="#f9-2"><i>2</i>Lenguajes, variables y tipos</a><span class="mp-ks"><span class="mp-k">lenguajes de alto nivel</span><span class="mp-k">compilador</span><span class="mp-k">intérprete</span></span></li><li><a class="mp-h" href="#f9-3"><i>3</i>Estructuras de control</a><span class="mp-ks"><span class="mp-k">condicional</span><span class="mp-k">bucles</span><span class="mp-k">listas</span></span></li><li><a class="mp-h" href="#f9-4"><i>4</i>Desarrollo y depuración</a><span class="mp-ks"><span class="mp-k">probar</span><span class="mp-k">sintaxis</span><span class="mp-k">ejecución</span></span></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f9-1"><span class="hn">1</span>Algoritmos y su representación</h4><p>Un <b>algoritmo</b> es una secuencia finita de instrucciones precisas que transforma unos datos de entrada en un resultado. Se puede describir en <b>pseudocódigo</b> (frases cortas cercanas al código) o con un <b>diagrama de flujo</b>, con símbolos normalizados: óvalo para inicio y fin, paralelogramo para entrada y salida, rectángulo para procesos y rombo para decisiones. Un buen algoritmo es correcto, termina siempre y no da más vueltas de las necesarias.</p>
 <h4 id="f9-2"><span class="hn">2</span>Lenguajes, variables y tipos</h4><p>Los <b>lenguajes de alto nivel</b> (Python, C, Java, JavaScript) se acercan al lenguaje humano y se traducen a código máquina con un <b>compilador</b> (todo el programa de una vez) o un <b>intérprete</b> (línea a línea, como Python). Una <b>variable</b> guarda un dato con un nombre; los tipos básicos son entero (<code>int</code>), real (<code>float</code>), texto (<code>str</code>) y booleano (<code>True</code>/<code>False</code>). Los <b>operadores</b> son aritméticos (<code>+ − * / // %</code>), de comparación (<code>== != &lt; &gt;</code>) y lógicos (<code>and or not</code>). El operador <code>%</code> da el resto de una división: <code>n % 2 == 0</code> comprueba si n es par.</p>
 <h4 id="f9-3"><span class="hn">3</span>Estructuras de control</h4><p>El <b>condicional</b> elige qué hacer: <code>if temperatura &gt; 30: encender_ventilador()</code>, con <code>elif</code> y <code>else</code> para más casos. Los <b>bucles</b> repiten: <code>while</code> mientras se cumpla una condición (cuidado con los bucles infinitos) y <code>for</code> un número de veces o recorriendo una lista: <code>for i in range(1, n + 1): s = s + i</code>. Las <b>listas</b> guardan varios datos en orden (<code>notas = [6, 8, 5]</code>, <code>notas[0]</code> es el primero). Las <b>funciones</b> agrupan instrucciones con un nombre, reciben <b>parámetros</b> y devuelven un resultado con <code>return</code>; hacen el código más claro y reutilizable. En Python los bloques se marcan con la <b>sangría</b>.</p>

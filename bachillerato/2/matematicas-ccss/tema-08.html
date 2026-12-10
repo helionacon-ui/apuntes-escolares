@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#7a4fd6">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -63,7 +63,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Reconocer situaciones que siguen una binomial o una normal, calcular probabilidades con ellas, usar la tabla de la normal tipificada y resolver el problema inverso (hallar el valor que deja una probabilidad dada).</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Binomial \(B(n,p)\): \(P(X=k)=\binom nk p^k(1-p)^{n-k}\); \(\mu=np\), \(\sigma=\sqrt{np(1-p)}\).</li><li>«Al menos uno»: \(1-P(X=0)\).</li><li>Normal \(N(\mu,\sigma)\): tipifica \(Z=\frac{X-\mu}{\sigma}\) y busca en la tabla \(P(Z\le z)\).</li><li>\(P(Z\ge a)=1-P(Z\le a)\); \(P(Z\le-a)=1-P(Z\le a)\).</li><li>Problema inverso: busca dentro de la tabla la probabilidad y despeja \(x=\mu+z\sigma\).</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Hay situaciones que se repiten tanto que tienen nombre propio. Si lanzas 8 veces un dardo con una probabilidad de acierto del 25 %, el número de aciertos sigue una distribución binomial.</p><p>Otras magnitudes, como el gasto mensual en ocio de los jóvenes o las notas de un examen numeroso, se agrupan alrededor de un valor medio con forma de campana: la distribución normal.</p><p>Para la normal hay una única tabla, la de la normal estándar \(N(0,1)\). Cualquier otra normal se «traduce» a ella tipificando: restar la media y dividir entre la desviación típica.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Distribuciones binomial y normal</div><ul class="mp-r"><li><a class="mp-h" href="#f8-1"><i>1</i>Distribución binomial</a></li><li><a class="mp-h" href="#f8-2"><i>2</i>Distribución normal y tipificación</a></li><li><a class="mp-h" href="#f8-3"><i>3</i>Problema inverso</a><span class="mp-ks"><span class="mp-k">dentro</span></span></li><li><a class="mp-h" href="#f8-4"><i>4</i>Aproximación de la binomial por la normal</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f8-1"><span class="hn">1</span>Distribución binomial</h4><p>Se repite \(n\) veces una prueba con dos resultados, de forma independiente y con la misma probabilidad de éxito \(p\). \(X\) = n.º de éxitos.</p>
 <div class="eqd">\[P(X=k)=\binom nk p^k(1-p)^{n-k}\qquad \mu=np\qquad\sigma=\sqrt{np(1-p)}\]</div>
 <h4 id="f8-2"><span class="hn">2</span>Distribución normal y tipificación</h4><div class="eqd">\[Z=\frac{X-\mu}{\sigma}\sim N(0,1)\qquad P(a\le X\le b)=P\left(\frac{a-\mu}\sigma\le Z\le\frac{b-\mu}\sigma\right)\]</div>

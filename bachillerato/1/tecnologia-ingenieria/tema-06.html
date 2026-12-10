@@ -11,22 +11,22 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../../comun/guia.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel.css?v=20261209b">
-<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261209b">
+<link rel="stylesheet" href="../../../comun/guia.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel.css?v=20261210a">
+<link rel="stylesheet" href="../../../comun/piel-temas.css?v=20261210a">
 <meta name="theme-color" content="#334155">
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="icon" href="../../../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
-<script src="datos-guia.js?v=20261209b"></script>
-<script defer src="../../../comun/asig-nav.js?v=20261209b"></script>
-<script defer src="../../../comun/piel.js?v=20261209b"></script>
-<script defer src="../../../comun/guia.js?v=20261209b"></script>
-<script defer src="../../../comun/sugerencias.js?v=20261209b"></script>
-<script defer src="reels-data.js?v=20261209b"></script>
-<script defer src="../../../comun/reels.js?v=20261209b"></script>
-<script defer src="../../../comun/sims.js?v=20261209b"></script>
-<script defer src="sims-guia.js?v=20261209b"></script>
+<script src="datos-guia.js?v=20261210a"></script>
+<script defer src="../../../comun/asig-nav.js?v=20261210a"></script>
+<script defer src="../../../comun/piel.js?v=20261210a"></script>
+<script defer src="../../../comun/guia.js?v=20261210a"></script>
+<script defer src="../../../comun/sugerencias.js?v=20261210a"></script>
+<script defer src="reels-data.js?v=20261210a"></script>
+<script defer src="../../../comun/reels.js?v=20261210a"></script>
+<script defer src="../../../comun/sims.js?v=20261210a"></script>
+<script defer src="sims-guia.js?v=20261210a"></script>
 </head>
 
 <body>
@@ -67,7 +67,7 @@
 <p class="obj" id="obj"><b>Objetivo</b>Reconocer los mecanismos que convierten giro en desplazamiento lineal o alternativo y al revés, calcular avances y carreras, y conocer los elementos que sostienen, unen, embragan y frenan los ejes de una máquina.</p>
 <div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul><li>Piñón-cremallera: avance = z · paso por vuelta (o π · d por vuelta).</li><li>Tornillo-tuerca: avance por vuelta = paso (× número de entradas).</li><li>Biela-manivela: carrera = 2 · r (diámetro de la manivela).</li><li>Leva: el perfil decide cómo sube y baja el seguidor.</li><li>Rodamientos (bolas, rodillos) reducen el rozamiento; embrague conecta o separa ejes; freno disipa energía.</li></ul></div>
 <h2 id="cero">Desde cero</h2><div class="zero"><p class="lede">Muchas máquinas tienen un motor que gira, pero necesitan algo que suba, baje o empuje.</p><p>Los mecanismos de transformación convierten un movimiento en otro.</p><p>Además, todo eje que gira necesita apoyarse y unirse a otros: para eso están los soportes y acoplamientos.</p></div>
-<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><div class="deep">
+<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in"><figure class="mapa" aria-label="Mapa del tema"><p class="ft">Mapa del tema · de un vistazo</p><div class="mp"><div class="mp-c">Transformación del movimiento, soportes y uniones</div><ul class="mp-r"><li><a class="mp-h" href="#f6-1"><i>1</i>De giro a lineal</a><span class="mp-ks"><span class="mp-k">piñón-cremallera</span><span class="mp-k">tornillo-tuerca</span><span class="mp-k">paso</span></span></li><li><a class="mp-h" href="#f6-2"><i>2</i>De giro a alternativo</a><span class="mp-ks"><span class="mp-k">biela-manivela</span><span class="mp-k">carrera</span><span class="mp-k">cigüeñal</span></span></li><li><a class="mp-h" href="#f6-3"><i>3</i>Soportes y uniones</a><span class="mp-ks"><span class="mp-k">cojinetes</span><span class="mp-k">rodamientos</span><span class="mp-k">acoplamientos</span></span></li><li><a class="mp-h" href="#f6-4"><i>4</i>Diseñar un sistema mecánico</a></li></ul></div><figcaption>Cada rama es un apartado de «A fondo» (pulsa para ir) y debajo van sus palabras clave.</figcaption></figure><div class="deep">
 <h4 id="f6-1"><span class="hn">1</span>De giro a lineal</h4><p>El <b>piñón-cremallera</b> convierte el giro en desplazamiento recto (y al revés): por cada vuelta, la cremallera avanza tantos dientes como tenga el piñón; en distancia, π · d (d = diámetro primitivo). Se usa en la dirección de los coches y en puertas correderas. El <b>tornillo-tuerca</b> (husillo) avanza un <b>paso</b> por vuelta: muy lento, pero con mucha fuerza y sin retroceder solo (gato del coche, tornillo de banco, ejes de las impresoras 3D y las fresadoras CNC). Si el tornillo tiene varias entradas, el avance es paso × entradas.</p>
 <h4 id="f6-2"><span class="hn">2</span>De giro a alternativo</h4><p>En la <b>biela-manivela</b> la manivela gira y la biela empuja un émbolo que va y viene entre dos puntos muertos; la <b>carrera</b> es 2r. Funciona en los dos sentidos: en un motor de combustión el pistón empuja y el <b>cigüeñal</b> gira. La posición del émbolo es x = r · cos θ + √(L² − r² · sen² θ), así que su velocidad no es constante. La <b>leva</b> es una pieza de perfil especial que, al girar, empuja un seguidor; con el perfil se diseña el movimiento (en los motores abre y cierra las válvulas). La <b>excéntrica</b> es una rueda con el eje desplazado. El <b>trinquete</b> deja girar en un sentido y bloquea el otro.</p>
 <h4 id="f6-3"><span class="hn">3</span>Soportes y uniones</h4><p>Los ejes que giran se apoyan en <b>cojinetes</b>: casquillos de fricción o <b>rodamientos</b> de bolas o de rodillos, que sustituyen el rozamiento por deslizamiento por rodadura. Para unir ejes se usan <b>acoplamientos</b> rígidos o elásticos (admiten pequeñas desalineaciones) y juntas cardán (ejes en ángulo). Las piezas se fijan al eje con <b>chavetas</b>, estrías o pasadores. El <b>embrague</b> conecta y desconecta un eje motor de otro conducido sin parar el motor (de fricción en los coches). El <b>freno</b> convierte energía cinética en calor; en los vehículos eléctricos, el freno regenerativo la devuelve a la batería.</p>
