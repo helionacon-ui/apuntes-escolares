@@ -117,3 +117,4 @@ Fase 0 (hecha): portal + plantilla común + guía piloto de Matemáticas II. Fas
 
 ## Siguiente paso
 Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, sin parar entre guías): ESO 4.º (1.º de Bachillerato completo), cada una como `scripts/gen/<clave>/`, añadida a `GUIAS` en `genera_portal.py`. Después ESO 4º→1º → Primaria 6º→1º (instrumentales primero).
+- 2026-12-10: dibujos hechos a mano («Dibujo para entenderlo», al final de «Desde cero») en los 444 temas de Primaria: scripts/gen/dib.py (biblioteca SVG) + <pkg>/dibujos.py D={n:(título, svg, pie)}; copias 6p→5p, 4p→3p, 2p→1p. V=20261210b. Siguiente: ESO y Bachillerato.

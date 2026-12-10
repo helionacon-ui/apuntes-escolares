@@ -13,7 +13,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..'))
 sys.path.insert(0, AQUI)
 
-V = '20261210a'  # versión de los recursos comunes (cambia para saltar la caché)
+V = '20261210b'  # versión de los recursos comunes (cambia para saltar la caché)
 
 
 def esc(s):
@@ -89,6 +89,14 @@ def crumb(G, *partes):
     return '<div class="crumb">' + '<span class="sep">›</span>'.join(p) + '</div>'
 
 
+def dibujo_html(T):
+    d = T.get('dibujo')
+    if not d:
+        return ''
+    t, s, c = d
+    return f'<figure class="fig dibujo"><p class="ft">✏️ Dibujo para entenderlo · {esc(t)}</p>{s}<figcaption>{c}</figcaption></figure>'
+
+
 # palabras en negrita que son avisos y no conceptos: no van al mapa del tema
 NO_CLAVE = {'cuidado', 'ojo', 'ejemplo', 'ejemplos', 'truco', 'nota', 'importante', 'atención', 'recuerda', 'fíjate', 'idea',
             'clave', 'idea clave', 'resumen', 'solución', 'regla', 'error', 'error típico', 'pista', 'paso 1', 'paso 2', 'paso 3', 'paso 4',
@@ -135,7 +143,7 @@ def tema_html(G, T, prev, nxt):
     P.append('<div class="min1" id="flash"><p class="ft">Resumen flash · lo esencial en 1 minuto</p><ul>' + ''.join(f'<li>{x}</li>' for x in T['flash']) + '</ul></div>')
     # 3 desde cero
     P.append('<h2 id="cero">Desde cero</h2><div class="zero">' + ''.join(
-        f'<p{" class=\"lede\"" if i == 0 else ""}>{p}</p>' for i, p in enumerate(T['cero'])) + '</div>')
+        f'<p{" class=\"lede\"" if i == 0 else ""}>{p}</p>' for i, p in enumerate(T['cero'])) + dibujo_html(T) + '</div>')
     # 4 a fondo
     P.append('<details class="fold" id="fondo" open><summary>Desarrollo teórico a fondo <small>paso a paso, con fórmulas</small></summary><div class="fold-in">' + mapa_tema(T) + '<div class="deep">')
     for i, (h, body) in enumerate(T['fondo']):
@@ -225,6 +233,10 @@ def main(nombre):
     G['temas'] = [importlib.import_module(f'{nombre}.t{i:02d}').T for i in range(1, G['n_temas'] + 1)]
     for T in G['temas']:
         T['figs'] = importlib.import_module(f'{nombre}.t{T["n"]:02d}').figs()
+    if os.path.exists(os.path.join(AQUI, nombre, 'dibujos.py')):  # dibujo propio de cada tema para «Desde cero»
+        D = importlib.import_module(f'{nombre}.dibujos').D
+        for T in G['temas']:
+            T['dibujo'] = D.get(T['n'])
     out = os.path.join(RAIZ, G['dir'])
     pkg = os.path.join(AQUI, nombre)
     os.makedirs(out, exist_ok=True)

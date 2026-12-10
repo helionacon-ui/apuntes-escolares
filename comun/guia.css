@@ -283,3 +283,7 @@ table.tabla th{background:color-mix(in srgb,var(--tc) 10%,transparent)}
 @media (max-width:700px){.mp{grid-template-columns:1fr;gap:0}.mp-c::after{left:28px;top:100%;width:0;height:16px;border-top:0;border-left:3px solid var(--mc)}
   .mp-r{margin-top:16px;padding-left:22px}.mp-r::before{left:28px;top:-16px}.mp-r li{margin-left:6px}.mp-r li::before{left:-0px;width:0}}
 @media print{.mapa{break-inside:avoid}}
+/* dibujo propio de cada tema dentro de «Desde cero» (paquete/dibujos.py) */
+figure.fig.dibujo{border:2px solid color-mix(in srgb,var(--mc) 30%,var(--line));background:color-mix(in srgb,var(--mc) 3%,var(--surface));margin:1.2em 0 .4em}
+figure.fig.dibujo .ft{color:var(--tc)}
+figure.fig.dibujo svg{max-height:360px}
