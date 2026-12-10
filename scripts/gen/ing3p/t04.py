@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Canta «Head, shoulders, knees and toes» tocándote cada parte.', 'Hair, sin -s.'],
     errores=['Decir *foots.', 'Decir *She has got long hairs.', 'Confundir he/she.'],
-    videos=[],
+    videos=[('ZanHgPprl-0', 'Head, shoulders, knees and toes (sing it)', 'Super Simple Songs - Kids Songs')],
     mas=r'''<p>Dibuja un monstruo y descríbelo: «It’s got three eyes and six legs».</p>''',
 )

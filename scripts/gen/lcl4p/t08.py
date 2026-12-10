@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['¿Quién + verbo? → sujeto.', 'El predicado empieza casi siempre en el verbo.'],
     errores=['No hacer concordar sujeto y verbo.', 'Olvidar el signo de apertura ¿ o ¡.', 'Pensar que el sujeto siempre va al principio.'],
-    videos=[],
+    videos=[('AFNypXZFLX4', 'La oración: el sujeto y el predicado', 'SmartFun')],
     mas=r'''<p>Recorta titulares de periódico y busca en ellos el sujeto y el verbo.</p>''',
 )

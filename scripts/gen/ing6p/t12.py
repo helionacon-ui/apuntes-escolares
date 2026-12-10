@@ -68,6 +68,6 @@ T = dict(
     ],
     trucos=['Next + tiempo = futuro: next week, next year.', 'Compara siempre las fiestas de allí con las de aquí.'],
     errores=['*I going to…', '*She’s going to plays.', 'Olvidar los signos de las preguntas.'],
-    videos=[],
+    videos=[('Y-Idcas93f8', 'Months of the year song', 'FreddiesVilleVideos')],
     mas=r'''<p>Prepara una presentación en inglés sobre una fiesta de tu pueblo para un amigo extranjero. En ESO verás will para predicciones y el presente continuo para citas.</p>''',
 )

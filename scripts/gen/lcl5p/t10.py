@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Di la palabra en voz alta dando palmas: la palmada fuerte es la tónica.', 'Repasa tus textos buscando solo tildes, y otra vez buscando solo comas.'],
     errores=['Poner tilde a «examen» o «joven».', 'Olvidar la mayúscula después de punto.', 'Escribir «fué» o «dió».'],
-    videos=[],
+    videos=[('817UeqYCx3Q', 'Palabras agudas, llanas y esdrújulas, y la sílaba tónica', 'SmartFun')],
     mas=r'''<p>Haz un dictado de dos minutos en casa y corrígelo tú con el libro o el diccionario. En ESO verás la acentuación de diptongos y triptongos.</p>''',
 )

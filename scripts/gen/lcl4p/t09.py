@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Prefijo delante, sufijo detrás.', 'Verbos en infinitivo para buscar en el diccionario.'],
     errores=['Buscar una forma conjugada en el diccionario.', 'Repetir la misma palabra en un texto: usa sinónimos.', 'Pensar que todas las palabras parecidas son de la misma familia.'],
-    videos=[],
+    videos=[('t8di_2Y5PAg', 'Cómo usar el diccionario', 'Clases Particulares en Ávila')],
     mas=r'''<p>Apunta en un cuaderno las palabras nuevas que aprendas cada semana con su significado y un dibujo.</p>''',
 )

@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Head, shoulders, knees and toes.', 'Foot → feet.'],
     errores=['Decir «foots».', 'Confundir hand (mano) y head (cabeza).', 'Olvidar la -s del plural: two eye.'],
-    videos=[],
+    videos=[('ZanHgPprl-0', 'Head, shoulders, knees and toes (sing it)', 'Super Simple Songs - Kids Songs')],
     mas='<p>Baila una canción de partes del cuerpo en inglés con tu familia.</p>',
 )

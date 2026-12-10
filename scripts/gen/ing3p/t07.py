@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Uno → there is. Varios → there are.', 'Any en preguntas y negativas.'],
     errores=['Decir *There are a sofa.', 'Decir *There is two chairs.', 'Confundir kitchen y chicken.'],
-    videos=[],
+    videos=[('4HqXrSaYh9Y', 'Parts of the house: vocabulary for kids', 'Little CoCo - Learn and Play')],
     mas=r'''<p>Construye con una caja de zapatos tu habitación soñada y preséntala en inglés.</p>''',
 )

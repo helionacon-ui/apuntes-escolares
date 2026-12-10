@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Carta: F-S-C-D-F (fecha, saludo, cuerpo, despedida, firma).', 'Noticia: qué, quién, dónde, cuándo, por qué.'],
     errores=['Olvidar la firma.', 'Escribir un correo sin asunto.', 'Creer todo lo que se lee en internet.'],
-    videos=[],
+    videos=[('rhbXw28iHGg', 'La carta: características y elementos', 'Smile and Learn - Español')],
     mas=r'''<p>Escribe con tu familia una carta de papel a alguien que viva lejos y llévala a Correos.</p>''',
 )

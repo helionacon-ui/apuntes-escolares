@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Días con mayúscula.', 'Weekend: Saturday y Sunday.'],
     errores=['Escribir los días con minúscula en inglés.', 'Confundir Tuesday y Thursday.', 'Decir «Wednesday» tal como se escribe: suena «uénsdei».'],
-    videos=[],
+    videos=[('7AvNq2CQnOI', 'Days of the week song', 'KidsTV123')],
     mas='<p>Haz un calendario de la semana en inglés y apunta qué haces cada día.</p>',
 )

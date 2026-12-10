@@ -75,6 +75,6 @@ T = dict(
     ],
     trucos=['Para la rima, tapa todo menos el final desde la vocal que suena más fuerte.', 'Cuenta sílabas dando palmas.'],
     errores=['Contar sílabas sin unir vocales (sinalefa).', 'Confundir rima asonante y consonante.', 'Pensar que la poesía siempre tiene que rimar.'],
-    videos=[],
+    videos=[('-zX1wElrRrQ', 'La rima asonante y consonante, verso y estrofa', 'SmartFun')],
     mas=r'''<p>Pregunta a tus abuelos qué canciones, refranes o adivinanzas conocen y haced un cancionero de clase. En ESO estudiarás las estrofas y los grandes poetas de la literatura española.</p>''',
 )

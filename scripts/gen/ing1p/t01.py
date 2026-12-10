@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['I’m + nombre. I’m + edad.', 'Hello al llegar, goodbye al irte.'],
     errores=['Decir «I have seven years» para la edad.', 'Confundir good morning y good night.', 'Olvidar «thank you».'],
-    videos=[],
+    videos=[('arlp4bhjHn8', "Hello! What's your name? (song)", 'ABC KIDS')],
     mas='<p>Aprende una canción de saludo en inglés y cántala con tu familia.</p>',
 )

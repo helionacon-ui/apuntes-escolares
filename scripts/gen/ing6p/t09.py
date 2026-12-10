@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Haz un diario del fin de semana con tres frases en pasado.', 'Did ya es pasado: el verbo va «desnudo».'],
     errores=['*I didn’t played.', '*They was.', '*studyed.'],
-    videos=[],
+    videos=[('7oVxxDkyMFg', 'Verbos regulares e irregulares: el past simple', 'Easy English Now')],
     mas=r'''<p>Escribe una postal en inglés contando una excursión. En el siguiente tema verás los verbos irregulares, que no llevan -ed.</p>''',
 )

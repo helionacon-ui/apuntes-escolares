@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['-teen del 13 al 19.', 'Más de uno: -s.'],
     errores=['Confundir thirteen (13) y thirty (30).', 'Decir «two cat».', 'Pronunciar «three» como «tri» sin la lengua entre los dientes.'],
-    videos=[],
+    videos=[('Qm3ihZO5p8Q', "Let's count 1-20: number song", 'Fun Kids English')],
     mas='<p>Cuenta en inglés las cosas que ves en el camino al cole: coches, árboles, perros…</p>',
 )

@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Riman si acaban igual.', 'Adivinanza: describe sin decir el nombre.'],
     errores=['Decir la respuesta en la propia adivinanza.', 'Pensar que todas las poesías tienen que rimar.', 'Recitar demasiado rápido.'],
-    videos=[],
+    videos=[('-zX1wElrRrQ', 'La rima asonante y consonante, verso y estrofa', 'SmartFun')],
     mas='<p>Pregunta a tus abuelos por una canción de cuando eran niños y apréndela.</p>',
 )

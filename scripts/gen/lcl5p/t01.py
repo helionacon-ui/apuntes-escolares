@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Pregúntate siempre: ¿a quién hablo y dónde estoy?', 'En un escrito formal, empieza con un saludo y termina con una despedida.'],
     errores=['Escribir a un profesor como a un amigo por chat.', 'Confundir el canal con el código.', 'Pensar que hay acentos mejores que otros.'],
-    videos=[],
+    videos=[('mDMD5mP807Q', 'La comunicación: emisor, receptor, mensaje, canal y código', 'Smile and Learn - Español')],
     mas=r'''<p>Pregunta en casa palabras de la huerta o del campo que usaban tus abuelos y haz un pequeño diccionario de clase. En ESO estudiarás las variedades del español con más detalle.</p>''',
 )

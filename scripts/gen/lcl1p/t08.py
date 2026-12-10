@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Quién + qué hace.', '¿Pregunta? ¡Exclamación! Signos al principio y al final.'],
     errores=['Olvidar el signo de apertura ¿ o ¡.', 'Poner la acción en singular con varios: «los perros ladra».', 'Escribir frases sin punto.'],
-    videos=[],
+    videos=[('AFNypXZFLX4', 'La oración: el sujeto y el predicado', 'SmartFun')],
     mas='<p>Recorta palabras de revistas viejas y forma frases divertidas pegándolas en orden.</p>',
 )

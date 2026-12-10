@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Si admite «el» o «la», es sustantivo.', 'El adjetivo cambia con el sustantivo: rojo, roja, rojos, rojas.'],
     errores=['Escribir nombres propios en minúscula.', 'No concordar: «las casas blanco».', 'Confundir «mi» (posesivo) con «mí» (pronombre).'],
-    videos=[],
+    videos=[('5fYFTE1bKhU', 'El sustantivo para niños', 'Aprendemos con Miss Julissa')],
     mas=r'''<p>Juega en familia a «palabras encadenadas» diciendo solo sustantivos.</p>''',
 )

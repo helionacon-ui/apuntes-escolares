@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['He, she, it: ¡no te olvides de la -s!', 'at + hora · on + día.'],
     errores=['Decir *She get up.', 'Escribir los días con minúscula.', 'Decir *in Monday.'],
-    videos=[],
+    videos=[('1eGkW3JnthI', 'What time is it? Telling the time song', 'Busy Beavers - Kids Learn ABCs 123s & More')],
     mas=r'''<p>Haz tu horario semanal en inglés y pégalo en la nevera.</p>''',
 )

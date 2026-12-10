@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['¿Cómo es? → adjetivo. ¿Qué hace? → verbo.', 'Ayer, hoy, mañana.'],
     errores=['Pensar que «correr» es un nombre.', 'Mezclar ayer con «mañana iré».', 'Decir «la flor amarillo».'],
-    videos=[],
+    videos=[('7tt3EIQ3KRQ', 'Los verbos para niños', 'Smile and Learn - Español')],
     mas='<p>En la comida, di cómo es cada plato con una palabra: caliente, rico, salado…</p>',
 )

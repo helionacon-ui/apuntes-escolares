@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['a, e, i, o, u: las cinco vocales.', 'ch, ll, rr, qu, gu: parejas que suenan como una.'],
     errores=['Olvidar la ñ en el abecedario.', 'Escribir la h donde no va o quitarla donde sí va.', 'Confundir la b y la d al escribir.'],
-    videos=[],
+    videos=[('hlhWGi8Owl4', 'Aprende el abecedario con las letras de Smile and Learn', 'Smile and Learn - Español')],
     mas='<p>Haz con tu familia una lista de cosas de casa, una por cada letra del abecedario.</p>',
 )

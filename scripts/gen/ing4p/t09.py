@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Ahora mismo = am/is/are + -ing.', 'Trousers, siempre plural.'],
     errores=['Decir *She wearing (sin is).', 'Confundir weather y wear.', 'Decir *a trouser.'],
-    videos=[],
+    videos=[('rD6FRDd9Hew', "How's the weather?", 'Super Simple Songs - Kids Songs'), ('GuxXMrFR3rc', 'What are you wearing? Clothes song', 'Easy Vocabulary Song')],
     mas=r'''<p>Mira el tiempo cada mañana durante una semana y apúntalo en inglés en un calendario.</p>''',
 )

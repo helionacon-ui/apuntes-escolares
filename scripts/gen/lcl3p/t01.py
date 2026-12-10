@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Emisor «emite», receptor «recibe».', 'Por favor, gracias, perdone: las palabras formales básicas.'],
     errores=['Reírse de cómo habla otra persona.', 'Hablar igual en todas las situaciones.', 'Pensar que solo comunicamos con palabras.'],
-    videos=[],
+    videos=[('mDMD5mP807Q', 'La comunicación: emisor, receptor, mensaje, canal y código', 'Smile and Learn - Español')],
     mas=r'''<p>Haz con tu familia una lista de palabras murcianas que usáis en casa y averigua cómo se dicen en el castellano general.</p>''',
 )

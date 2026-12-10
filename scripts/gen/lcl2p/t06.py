@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Propio = mayúscula.', 'Plural: -s o -es.'],
     errores=['Escribir nombres propios con minúscula.', 'Decir «pezs» o «lápizs».', 'Confundir nombres con acciones.'],
-    videos=[],
+    videos=[('5fYFTE1bKhU', 'El sustantivo para niños', 'Aprendemos con Miss Julissa')],
     mas='<p>Escribe los nombres propios de tu familia y de tus mascotas con mayúscula.</p>',
 )

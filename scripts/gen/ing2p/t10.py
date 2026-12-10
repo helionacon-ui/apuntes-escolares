@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['It’s + tiempo.', 'I’m wearing + ropa.'],
     errores=['Decir «It’s sun» en vez de «It’s sunny».', 'Confundir cap (gorra) y coat (abrigo).', 'Decir «a trousers»: trousers va sin «a».'],
-    videos=[],
+    videos=[('rD6FRDd9Hew', "How's the weather?", 'Super Simple Songs - Kids Songs'), ('GuxXMrFR3rc', 'What are you wearing? Clothes song', 'Easy Vocabulary Song')],
     mas='<p>Haz un calendario del tiempo de una semana y dibuja el tiempo cada día con su palabra en inglés.</p>',
 )

@@ -74,6 +74,6 @@ T = dict(
     ],
     trucos=['Cuenta las sílabas: una o dos (con -y) → -er; más → more.', 'Good, better, best: apréndelos como una canción.'],
     errores=['*more bigger.', 'Escribir «that» en vez de «than».', '*gooder.'],
-    videos=[],
+    videos=[('j-ihO5w2Jik', 'Comparativos y superlativos en inglés', 'Mr. Javier English Academy')],
     mas=r'''<p>Compara tres ciudades de la Región (tamaño, playas, monumentos) y presenta tus frases. En ESO usarás as… as para decir que dos cosas son iguales.</p>''',
 )

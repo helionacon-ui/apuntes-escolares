@@ -69,6 +69,6 @@ T = dict(
     ],
     trucos=['Look! y now te avisan de que va presente continuo.', 'Mira por la ventana cada mañana y di el tiempo en inglés.'],
     errores=['Olvidar am/is/are.', '*swiming, *danceing.', 'Confundir weather (tiempo atmosférico) con time (hora).'],
-    videos=[],
+    videos=[('GuxXMrFR3rc', 'What are you wearing? Clothes song', 'Easy Vocabulary Song'), ('rD6FRDd9Hew', "How's the weather?", 'Super Simple Songs - Kids Songs')],
     mas=r'''<p>Presenta el tiempo de la semana como en la tele, con un mapa de la Región. En ESO compararás el presente simple y el continuo.</p>''',
 )

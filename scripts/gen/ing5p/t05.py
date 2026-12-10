@@ -72,6 +72,6 @@ T = dict(
     ],
     trucos=['Dibuja tu casa y escribe los nombres de las habitaciones.', 'Kitchen y chicken suenan parecido: ¡cuidado!'],
     errores=['*There is two…', 'Confundir in y on.', 'Confundir left y right.'],
-    videos=[],
+    videos=[('4HqXrSaYh9Y', 'Parts of the house: vocabulary for kids', 'Little CoCo - Learn and Play')],
     mas=r'''<p>Dibuja un mapa sencillo de tu barrio y escribe cómo ir del colegio a tu casa. En ESO describirás ciudades y compararás lugares.</p>''',
 )

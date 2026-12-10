@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Rima = mismo final.', 'Acotación = paréntesis.'],
     errores=['Leer las acotaciones en voz alta al representar.', 'Recitar sin pausas al final del verso.', 'Pensar que todos los poemas riman.'],
-    videos=[],
+    videos=[('-zX1wElrRrQ', 'La rima asonante y consonante, verso y estrofa', 'SmartFun')],
     mas=r'''<p>Aprende con tu familia un trabalenguas y una adivinanza y recítalos en clase.</p>''',
 )

@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Where’s…? — In the…', 'Bed → bedroom.'],
     errores=['Confundir kitchen y chicken (pollo).', 'Decir «in the bed room» separado y sin sentido: es bedroom.', 'Olvidar «the»: in kitchen.'],
-    videos=[],
+    videos=[('4HqXrSaYh9Y', 'Parts of the house: vocabulary for kids', 'Little CoCo - Learn and Play')],
     mas='<p>Dibuja el plano de tu casa y escribe el nombre de cada habitación en inglés.</p>',
 )

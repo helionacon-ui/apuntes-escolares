@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Una palmada, una sílaba.', 'Sin vocal no hay sílaba.'],
     errores=['Separar letras en vez de sílabas.', 'Romper las sílabas trabadas: p-la-to.', 'Olvidar sílabas al escribir palabras largas.'],
-    videos=[],
+    videos=[('5kssWqmNwp8', 'Las sílabas para niños', 'Profesor Conejo')],
     mas='<p>Busca en un cuento palabras de 1, 2, 3 y 4 sílabas y haz cuatro listas.</p>',
 )

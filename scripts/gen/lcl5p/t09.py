@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Para encontrar el lexema, busca lo que se repite en la familia.', 'Lee la palabra guía antes de pasar páginas.'],
     errores=['Agrupar palabras por parecido de letras sin relación de significado.', 'Confundir homófonas: «a ver» y «haber».', 'Buscar verbos conjugados en el diccionario.'],
-    videos=[],
+    videos=[('t8di_2Y5PAg', 'Cómo usar el diccionario', 'Clases Particulares en Ávila')],
     mas=r'''<p>Haz un cuaderno de palabras nuevas: cada vez que leas una que no conoces, apúntala con su significado. En ESO estudiarás la formación de palabras con más detalle.</p>''',
 )

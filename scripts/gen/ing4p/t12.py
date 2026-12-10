@@ -66,6 +66,6 @@ T = dict(
     ],
     trucos=['in + mes / estación.', 'Mayúscula en meses y días.'],
     errores=['Escribir *january en minúscula.', 'Decir *on May.', 'Pensar que todas las fiestas son iguales en todos los países.'],
-    videos=[],
+    videos=[('Y-Idcas93f8', 'Months of the year song', 'FreddiesVilleVideos')],
     mas=r'''<p>Haz un calendario en inglés con los cumpleaños de tu familia y las fiestas del año.</p>''',
 )

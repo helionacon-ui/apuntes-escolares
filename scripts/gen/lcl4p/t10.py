@@ -65,6 +65,6 @@ T = dict(
     ],
     trucos=['Esdrújula = siempre tilde.', 'Agudas con tilde: n, s, vocal.'],
     errores=['Escribir «arbol» sin tilde.', 'Poner n antes de b: «canbio».', 'Olvidar la mayúscula después del punto.'],
-    videos=[],
+    videos=[('817UeqYCx3Q', 'Palabras agudas, llanas y esdrújulas, y la sílaba tónica', 'SmartFun')],
     mas=r'''<p>Haz un dictado de cinco frases con tu familia y corrígelo con las reglas de este tema.</p>''',
 )

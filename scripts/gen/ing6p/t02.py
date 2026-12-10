@@ -78,6 +78,6 @@ T = dict(
     ],
     trucos=['Canta los días de la semana con una melodía que conozcas.', 'at + hora · on + día · in + mes.'],
     errores=['Escribir los meses con minúscula.', 'Confundir thirteen y thirty al escuchar.', 'Escribir «fourty».'],
-    videos=[],
+    videos=[('1eGkW3JnthI', 'What time is it? Telling the time song', 'Busy Beavers - Kids Learn ABCs 123s & More')],
     mas=r'''<p>Haz un calendario de cumpleaños de la clase en inglés. En ESO usarás las fechas y las horas para quedar y hacer planes.</p>''',
 )

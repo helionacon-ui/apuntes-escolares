@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Cambia el sujeto a plural: el verbo también cambia.', 'Pregunta «¿quién?» al verbo.'],
     errores=['Pensar que el sujeto es siempre la primera palabra.', 'Olvidar el signo de apertura ¿ o ¡.', 'Buscar sujeto en enunciados sin verbo.'],
-    videos=[],
+    videos=[('AFNypXZFLX4', 'La oración: el sujeto y el predicado', 'SmartFun')],
     mas=r'''<p>Escribe tres oraciones con el sujeto al final y pídele a alguien que lo encuentre. En ESO analizarás los complementos del verbo.</p>''',
 )

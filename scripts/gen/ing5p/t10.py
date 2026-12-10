@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['Aprende los irregulares de cinco en cinco, cantándolos.', 'Haz tarjetas: presente por un lado, pasado por el otro.'],
     errores=['*goed, *eated.', '*Did you saw?', 'Mezclar presente y pasado en la misma historia.'],
-    videos=[],
+    videos=[('7oVxxDkyMFg', 'Verbos regulares e irregulares: el past simple', 'Easy English Now')],
     mas=r'''<p>Escribe un cuento corto en inglés con dibujos para un compañero de 4.º. En ESO aprenderás el pasado continuo para describir escenas.</p>''',
 )
