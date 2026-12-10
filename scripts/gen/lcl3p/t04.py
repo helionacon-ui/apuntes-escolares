@@ -64,6 +64,6 @@ T = dict(
     ],
     trucos=['Narrar = qué pasó. Describir = cómo es. Instruir = cómo se hace.', 'Lee en voz alta para revisar.'],
     errores=['Repetir siempre «y entonces».', 'Escribir sin márgenes ni título.', 'No revisar la ortografía.'],
-    videos=[],
+    videos=[('Ympm1kZAmJU', 'La descripción para niños: personas, objetos y lugares', 'Pequetopolis')],
     mas=r'''<p>Escribe con tu familia la receta de un plato de vuestra casa y haced un recetario de la clase.</p>''',
 )

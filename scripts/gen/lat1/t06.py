@@ -70,6 +70,6 @@ T = dict(
     ],
     trucos=['Memoriza los genitivos: -ae, -i, -is, -us, -ei.', 'In + acusativo = movimiento; in + ablativo = quietud.', 'Con ciudades, sin preposición: el caso solo ya indica el lugar.'],
     errores=['Traducir in + acusativo como «en».', 'Confundir el -us de la 4.ª con el de la 2.ª (exercitus no es como dominus).', 'Poner preposición con nombres de ciudad.'],
-    videos=[],
+    videos=[('kTKRnpxFBBQ', 'Cuarta declinación', 'LatínOnline.es - Samuel González Ruiz'), ('3Qt-ZPttNoY', 'Quinta declinación', 'LatinOnline.es - Samuel González Ruiz')],
     mas=r'''<p>Escribe en latín el viaje de un legionario desde Roma hasta Carthago Nova: <i>Roma … Carthaginem Novam … per mare …</i>. Usa los cuatro complementos de lugar.</p>''',
 )

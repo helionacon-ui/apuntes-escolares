@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Principio, problema, final.', 'Quién, dónde y qué pasa.'],
     errores=['Contar el final antes del principio.', 'Olvidar decir dónde pasa.', 'Inventar un problema y no resolverlo.'],
-    videos=[],
+    videos=[('_53UbNowuP4', 'Partes del cuento: inicio, nudo y desenlace', 'Andrea De Anda')],
     mas='<p>Dibuja un cuento en tres viñetas: principio, problema y final.</p>',
 )

@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['In + Ac. = movimiento; in + Ab. = quietud.', 'Cum, sine, ex, de, ab: ablativo.', 'Ciudad sin preposición.'],
     errores=['Traducir siempre «in» por «en».', 'Confundir la cuarta (-us) con la segunda.', 'Poner preposición con nombres de ciudad.'],
-    videos=[],
+    videos=[('kTKRnpxFBBQ', 'Cuarta declinación', 'LatínOnline.es - Samuel González Ruiz'), ('3Qt-ZPttNoY', 'Quinta declinación', 'LatinOnline.es - Samuel González Ruiz')],
     mas=r'''<p>Describe en latín un viaje de Roma a Carthago Nova usando ad, ex, in y per.</p>''',
 )
