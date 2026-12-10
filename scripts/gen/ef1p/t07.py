@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Normas, equipo y respeto.', 'Ganar y perder, con alegría.'],
     errores=['Hacer trampas.', 'Burlarse del que pierde.', 'Dejar a alguien sin jugar.'],
-    videos=[],
+    videos=[('5vQuvVQhnHc', 'Deportes para niños: fútbol, voleibol, tenis y béisbol (reglas básicas)', 'Smile and Learn - Español')],
     mas='<p>Inventad en familia un juego nuevo con sus normas y jugadlo.</p>',
 )

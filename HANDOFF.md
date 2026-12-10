@@ -147,3 +147,4 @@ Seguir la Fase 1 en este orden (el usuario pidió seguir hasta terminar todas, s
 - 2026-12-10: vídeos en EF Primaria (equilibrio), Artística y Plástica (técnicas, composición) e Inglés (opinion essay, pronombres): quedan 100.
 - 2026-12-10: vídeos en EF (táctica), Artística (teatro), Lengua 1.º-2.º ESO (noticia, tradición oral) y Francés (falsos amigos): quedan 83.
 - 2026-12-10: vídeos en EF (valores del deporte), Francés (décrire) y Valores 3.º/5.º: quedan 70.
+- 2026-12-10: vídeos en EF Primaria (lanzar, saltos, deportes), Lengua 1.º-2.º (sinónimos) e Inglés 5.º-6.º (school day): quedan 56.

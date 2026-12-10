@@ -74,6 +74,6 @@ T = dict(
     ],
     trucos=['Sin balón: «pase y me muevo».', 'Mira antes de recibir.'],
     errores=['Ir todos detrás del balón.', 'No volver a defender al perderlo.', 'Quedarse parado tras pasar.'],
-    videos=[],
+    videos=[('5vQuvVQhnHc', 'Deportes para niños: fútbol, voleibol, tenis y béisbol (reglas básicas)', 'Smile and Learn - Español')],
     mas=r'''<p>Mira un partido de balonmano o de baloncesto con tu familia y fíjate en los desmarques. En ESO estudiarás sistemas de juego.</p>''',
 )

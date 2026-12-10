@@ -63,6 +63,6 @@ T = dict(
     ],
     trucos=['Igual = sinónimo. Contrario = antónimo.', '-ito, -ita, -ico, -ica: más pequeño.'],
     errores=['Confundir sinónimos y antónimos.', 'Meter en una familia palabras que solo se parecen: «pantalón» no es de «pan».', 'Ordenar solo por la primera letra cuando es la misma.'],
-    videos=[],
+    videos=[('SsPaMzs1xg0', 'Los sinónimos y antónimos para niños', 'Semillitas Inquietas')],
     mas='<p>Jugad en familia a decir contrarios lo más rápido posible: alto, bajo; día, noche…</p>',
 )

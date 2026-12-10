@@ -67,6 +67,6 @@ T = dict(
     ],
     trucos=['He, she, it: ¡la «s» se queda con ellos!', 'Usa first, then, after that y finally para ordenar.'],
     errores=['Olvidar la -s: *She play.', 'Poner -s después de doesn’t.', 'Usar «are» en preguntas con like.'],
-    videos=[],
+    videos=[('iP85R3ZNw7I', 'My school day and daily routine', 'This Story English')],
     mas=r'''<p>Escribe tu horario de clase en inglés y cuélgalo en tu habitación. En ESO aprenderás los adverbios de frecuencia y el presente continuo con más detalle.</p>''',
 )

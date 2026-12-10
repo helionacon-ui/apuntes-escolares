@@ -73,6 +73,6 @@ T = dict(
     ],
     trucos=['Pasa y muévete.', 'Balón nuestro: ataque. Balón suyo: defensa.'],
     errores=['Ir todos detrás del balón.', 'No pasar nunca.', 'Culpar a un compañero.'],
-    videos=[],
+    videos=[('5vQuvVQhnHc', 'Deportes para niños: fútbol, voleibol, tenis y béisbol (reglas básicas)', 'Smile and Learn - Español')],
     mas='<p>Juega con amigos a los diez pases en el parque y cambiad los equipos cada partida.</p>',
 )

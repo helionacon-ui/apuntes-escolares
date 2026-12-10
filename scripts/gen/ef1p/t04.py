@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Mira, brazo atrás, suelta.', 'Manos como una cesta.'],
     errores=['Cerrar los ojos al atrapar.', 'Lanzar demasiado fuerte.', 'Lanzar sin mirar si hay alguien.'],
-    videos=[],
+    videos=[('ecQQpPaN2qA', 'Educación física: lanzar y atrapar', 'Kenyo Jumpa')],
     mas='<p>Juega con tu familia a pasaros una pelota contando cuántos pases seguidos hacéis sin que caiga.</p>',
 )

@@ -62,6 +62,6 @@ T = dict(
     ],
     trucos=['Cae como un gato.', 'Giros en colchoneta.'],
     errores=['Caer con las piernas rectas.', 'Hacer volteretas sin colchoneta.', 'Saltar sin mirar si hay alguien.'],
-    videos=[],
+    videos=[('ZvB5QiH9Mdc', 'Habilidades motrices básicas: saltos y giros', 'Sor Rosa Larrabure_Académico')],
     mas='<p>Saltad a la comba en familia y contad cuántos saltos seguidos hacéis.</p>',
 )
