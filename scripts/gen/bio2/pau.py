@@ -7,6 +7,8 @@ AVISO = 'Las preguntas y las soluciones son <b>de elaboración propia</b>: sigue
 VERIFICADO = ' y los datos se han contrastado con varias fuentes'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-biologia-ebau-2026-ordinaria/1Ih4lY/'),
+    ('Examen oficial PAU 2026, julio', 'https://www.examenesdepau.com/examen/murcia-biologia-ebau-2026-extraordinaria/hNShec/'),
     ('Exámenes de Biología de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examenes/murcia/biologia/'),
     ('PAU 2026 ordinaria de Biología de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examen/murcia-biologia-ebau-2026-ordinaria/1Ih4lY/'),
     ('PAU de Biología de Murcia por años (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/biologia'),

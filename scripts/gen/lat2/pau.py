@@ -8,6 +8,7 @@ AVISO = 'Los textos están <b>adaptados</b> y las soluciones son <b>de elaboraci
 VERIFICADO = ' y la estructura se ha contrastado con los exámenes de 2025 y 2026'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-latin-ebau-2026-ordinaria/vR9EhV/'),
     ('PAU 2026 ordinaria de Latín II de Murcia (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/latin-ii/2026-ordinaria'),
     ('PAU 2025 ordinaria de Latín II de Murcia (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/latin-ii/2025-ordinaria'),
     ('Exámenes de Latín II de Murcia por años (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/latin-ii'),

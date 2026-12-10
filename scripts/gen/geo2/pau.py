@@ -9,6 +9,7 @@ AVISO = 'Las preguntas y las soluciones son <b>de elaboración propia</b>: sigue
 VERIFICADO = ' y la estructura se ha contrastado con los exámenes de 2026'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-geografia-ebau-2026-ordinaria/Qh0DWz/'),
     ('PAU 2026 ordinaria de Geografía de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examen/murcia-geografia-ebau-2026-ordinaria/Qh0DWz/'),
     ('PAU 2026 extraordinaria de Geografía de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examen/murcia-geografia-ebau-2026-extraordinaria/blrsyh/'),
     ('Valores climatológicos normales (AEMET)', 'https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos'),

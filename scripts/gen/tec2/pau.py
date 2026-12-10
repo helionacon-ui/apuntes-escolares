@@ -8,6 +8,8 @@ AVISO = 'Los enunciados y las soluciones son <b>de elaboración propia</b>: sigu
 VERIFICADO = ' y la estructura se ha contrastado con el examen de la convocatoria ordinaria de 2025'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-tecnologia-e-ingenieria-ebau-2026-ordinaria/7p10hV/'),
+    ('Examen oficial PAU 2026, julio', 'https://www.examenesdepau.com/examen/murcia-tecnologia-e-ingenieria-ebau-2026-extraordinaria/U8Df4n/'),
     ('PAU 2025 ordinaria de Tecnología e Ingeniería II de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examen/murcia-tecnologia-e-ingenieria-ebau-2025-ordinaria/FRArJt/'),
     ('Qué suele caer en Tecnología e Ingeniería II en Murcia (apren.ai)', 'https://apren.ai/selectividad-pau-3/pau-murcia-228/asignatura/tecnologia-e-ingenieria-ii-905372/que-cae'),
 ]

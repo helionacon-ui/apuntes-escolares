@@ -7,6 +7,7 @@ AVISO = 'Las preguntas, los datos y las soluciones son <b>de elaboración propia
 VERIFICADO = ', con los cálculos comprobados, y la estructura se ha contrastado con el examen de 2026'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-empresa-ebau-2026-ordinaria/dhOlEs/'),
     ('PAU 2026 ordinaria de Empresa de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examen/murcia-empresa-ebau-2026-ordinaria/dhOlEs/'),
     ('PAU 2026 extraordinaria de Empresa de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examen/murcia-empresa-ebau-2026-extraordinaria/FRrKQL/'),
     ('Exámenes de Empresa de Murcia de otros años (examenesdepau.com)', 'https://www.examenesdepau.com/examenes/murcia/empresa/'),

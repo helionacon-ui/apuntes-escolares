@@ -2,10 +2,12 @@
 soluciones propias. Resultados comprobados en scripts/verifica_fis2.py."""
 
 TITULO = 'PAU de Murcia 2025 resueltas'
-INTRO = 'Cuatro bloques (campo gravitatorio, campo electromagnético, vibraciones y ondas, y física moderna) con dos opciones, A y B. En cada bloque contestas una opción entera (2,5 puntos, normalmente dos apartados de 1,25). Todas las respuestas deben razonarse.'
+INTRO = 'En 2026 el bloque 1 (campo gravitatorio) es obligatorio y en los bloques 2, 3 y 4 eliges la opción A o la B. En 2025 eran cuatro bloques (campo gravitatorio, campo electromagnético, vibraciones y ondas, y física moderna) con dos opciones, A y B. En cada bloque contestas una opción entera (2,5 puntos, normalmente dos apartados de 1,25). Todas las respuestas deben razonarse.'
 VERIFICADO = ' y cada resultado está comprobado con Python'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-fisica-ebau-2026-ordinaria/sqSDnq/'),
+    ('Examen oficial PAU 2026, julio', 'https://www.examenesdepau.com/examen/murcia-fisica-ebau-2026-extraordinaria/WLTXMJ/'),
     ('PAU 2025 ordinaria (PDF)', 'https://webs.um.es/luisroca/miwiki/lib/exe/fetch.php?media=316_fisica_pau2025_junio.pdf'),
     ('PAU 2025 extraordinaria (PDF)', 'https://webs.um.es/luisroca/miwiki/lib/exe/fetch.php?media=316_fisica_pau2025_julio.pdf'),
     ('Exámenes y soluciones recopilados por Luis Roca (Universidad de Murcia)', 'https://webs.um.es/luisroca/miwiki/doku.php?id=ebau'),

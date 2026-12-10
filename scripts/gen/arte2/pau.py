@@ -8,6 +8,7 @@ AVISO = 'Las preguntas y las soluciones son <b>de elaboración propia</b>: sigue
 VERIFICADO = ' y la estructura se ha contrastado con los exámenes de 2025 y 2026'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-historia-del-arte-ebau-2026-ordinaria/wKeKhR/'),
     ('PAU 2025 ordinaria de Historia del Arte de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examen/murcia-historia-del-arte-ebau-2025-ordinaria/dw4Qx4/'),
     ('Exámenes de Historia del Arte de Murcia por años (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/historia-del-arte'),
     ('Colección del Museo del Prado', 'https://www.museodelprado.es/coleccion/obras-de-arte'),

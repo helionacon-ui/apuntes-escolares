@@ -7,6 +7,8 @@ AVISO = 'Los textos, las preguntas y las soluciones son <b>de elaboración propi
 VERIFICADO = ' y la métrica se ha comprobado con el medidor de versos de la guía'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-lengua-y-literatura-ebau-2026-ordinaria/m7Szzl/'),
+    ('Examen oficial PAU 2026, julio', 'https://www.examenesdepau.com/examen/murcia-lengua-y-literatura-ebau-2026-extraordinaria/uy9O3E/'),
     ('PAU de Lengua de Murcia (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/lengua-castellana'),
     ('PAU 2026 ordinaria (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/lengua-castellana/2026-ordinaria'),
 ]

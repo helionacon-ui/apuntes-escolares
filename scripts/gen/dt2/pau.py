@@ -7,6 +7,8 @@ AVISO = 'Los ejercicios y las soluciones son <b>de elaboración propia</b>: sigu
 VERIFICADO = ' y las medidas se han comprobado numéricamente'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-dibujo-tecnico-ebau-2026-ordinaria/knUPHZ/'),
+    ('Examen oficial PAU 2026, julio', 'https://www.examenesdepau.com/examen/murcia-dibujo-tecnico-ebau-2026-extraordinaria/SXBeCp/'),
     ('Exámenes de Dibujo Técnico II de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examenes/murcia/dibujo-tecnico/'),
     ('PAU 2026 ordinaria de Dibujo Técnico II de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examen/murcia-dibujo-tecnico-ebau-2026-ordinaria/knUPHZ/'),
 ]

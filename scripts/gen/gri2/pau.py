@@ -8,6 +8,7 @@ AVISO = 'Las preguntas y las soluciones son <b>de elaboración propia</b>: sigue
 VERIFICADO = ' y la estructura se ha contrastado con el examen de junio de 2025 publicado como modelo para 2026'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-griego-ebau-2026-ordinaria/hiaHss/'),
     ('Modelo de examen de Griego II para la PAU 2026 de Murcia (recursoseso.com)', 'https://www.recursoseso.com/modelo-examen-griego-ii-pau-2026-murcia/'),
     ('Textos griegos con análisis de cada palabra (Perseus Digital Library)', 'https://www.perseus.tufts.edu/hopper/'),
 ]

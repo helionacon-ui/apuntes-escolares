@@ -2,10 +2,12 @@
 palabras propias conservando los datos; soluciones propias. Resultados comprobados en scripts/verifica_mccss2.py."""
 
 TITULO = 'PAU de Murcia 2025 resueltas'
-INTRO = 'Cuatro apartados (álgebra, análisis, integrales y estadística) con dos cuestiones cada uno: en cada apartado contestas solo una. Solo se permiten las tablas estadísticas y una calculadora no programable ni gráfica.'
+INTRO = 'En 2026 el examen cambia: las dos primeras preguntas son obligatorias y en la 3 y la 4 eliges la opción A o la B; cada pregunta vale entre 2 y 3 puntos. En 2025 eran cuatro apartados (álgebra, análisis, integrales y estadística) con dos cuestiones cada uno: en cada apartado contestas solo una. Solo se permiten las tablas estadísticas y una calculadora no programable ni gráfica.'
 VERIFICADO = ' y cada resultado está comprobado con Python (SymPy)'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-matematicas-aplicadas-ebau-2026-ordinaria/8jJtrP/'),
+    ('Examen oficial PAU 2026, julio', 'https://www.examenesdepau.com/examen/murcia-matematicas-aplicadas-ebau-2026-extraordinaria/kvwQ6t/'),
     ('PAU 2025 ordinaria (PDF)', 'https://www.ebaumatematicas.com/wp-content/uploads/2025/06/2oBachCCSS_EBAU_Murcia_2025-Ordinaria.pdf'),
     ('PAU 2025 extraordinaria (PDF)', 'https://www.ebaumatematicas.com/wp-content/uploads/2025/07/2oBachCCSS_EBAU_Murcia_2025-Extraordinaria.pdf'),
     ('Exámenes anteriores (Universidad de Murcia)', 'https://um.es/web/vic-estudios/contenido/acceso/pau/ebau-materias-coordinadores/matematicas-aplicadas-a-las-ciencias-sociales-ii/examenes-anteriores'),

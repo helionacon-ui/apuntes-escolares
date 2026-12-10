@@ -8,6 +8,8 @@ AVISO = 'Las preguntas y las soluciones son <b>de elaboración propia</b>: sigue
 VERIFICADO = ' y las fechas se han contrastado con varias fuentes'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-historia-ebau-2026-ordinaria/urSbKb/'),
+    ('Examen oficial PAU 2026, julio', 'https://www.examenesdepau.com/examen/murcia-historia-ebau-2026-extraordinaria/8YbkP4/'),
     ('PAU de Historia de España de Murcia (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/historia-de-espana'),
     ('PAU 2026 ordinaria (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/historia-de-espana/2026-ordinaria'),
     ('Exámenes de Historia de España de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examenes/murcia/historia/'),

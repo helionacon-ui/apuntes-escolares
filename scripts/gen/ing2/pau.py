@@ -7,6 +7,8 @@ AVISO = 'El texto, las preguntas y las soluciones son <b>de elaboración propia<
 VERIFICADO = ' y la extensión de los textos se ha contado palabra a palabra'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-ingles-ebau-2026-ordinaria/0EzQHx/'),
+    ('Examen oficial PAU 2026, julio', 'https://www.examenesdepau.com/examen/murcia-ingles-ebau-2026-extraordinaria/uJ8WBk/'),
     ('PAU de Inglés de Murcia (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/ingles'),
     ('PAU 2025 ordinaria (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/ingles/2025-ordinaria'),
     ('Strategy sheets PAU Murcia 2025 (Macmillan Education)', 'https://www.macmillaneducation.es/wp-content/uploads/2025/03/regin_de_murcia_pau_2025_strategy_sheets-1.pdf'),

@@ -7,6 +7,8 @@ AVISO = 'Estos problemas son <b>de elaboración propia</b>: se inspiran en los t
 VERIFICADO = ' y cada resultado está comprobado con Python'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-quimica-ebau-2026-ordinaria/7MyVru/'),
+    ('Examen oficial PAU 2026, julio', 'https://www.examenesdepau.com/examen/murcia-quimica-ebau-2026-extraordinaria/iN6LNo/'),
     ('PAU 2025 ordinaria de Química (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/quimica/2025-ordinaria'),
     ('PAU 2025 extraordinaria de Química (selectividad.academy)', 'https://www.selectividad.academy/examenes/murcia/quimica/2025-extraordinaria'),
 ]

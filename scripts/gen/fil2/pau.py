@@ -8,6 +8,7 @@ AVISO = 'Las preguntas y las soluciones son <b>de elaboración propia</b>: sigue
 VERIFICADO = ' y la estructura se ha contrastado con los exámenes de 2026'
 
 FUENTES = [
+    ('Examen oficial PAU 2026, junio', 'https://www.examenesdepau.com/examen/murcia-filosofia-ebau-2026-ordinaria/ALcoWg/'),
     ('Estructura, criterios y contenidos PAU 2026 (Universidad de Murcia, PDF)', 'https://www.um.es/documents/d/estudios/pau2026-320-historia-de-la-filosofia-estructura-criterios-y-contenidos-pdf'),
     ('Antología de textos PAU 2026 (Universidad de Murcia, PDF)', 'https://www.um.es/documents/d/estudios/historia-de-la-filosofia-antologia-textos-pau-2026-y-mayores-2026-pdf'),
     ('PAU 2026 ordinaria de Filosofía de Murcia (examenesdepau.com)', 'https://www.examenesdepau.com/examen/murcia-filosofia-ebau-2026-ordinaria/ALcoWg/'),
