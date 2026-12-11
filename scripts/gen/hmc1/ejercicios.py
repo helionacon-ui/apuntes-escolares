@@ -33,7 +33,7 @@ E = {
     ],
     7: [
         vf('Causas de la Primera Guerra Mundial:', [('imperialismo', True), ('nacionalismos', True), ('sistema de alianzas', True), ('crac de 1929', False)], ['El crac es posterior.'], ['Imperialismo, nacionalismos, armamento y alianzas.']),
-        num('Año de 1917 en que… ¿en qué año entra EE. UU. en la guerra?', 1917, ['El mismo año en que sale Rusia.'], ['1917.']),
+        num('¿En qué año entra EE. UU. en la Primera Guerra Mundial?', 1917, ['El mismo año en que sale Rusia.'], ['1917.']),
         orden('Ordena.', ['Sarajevo (1914)', 'Revolución de Octubre (1917)', 'Tratado de Versalles (1919)', 'Creación de la URSS (1922)'], ['Versalles tras el armisticio.'], ['1914 → 1917 → 1919 → 1922.']),
     ],
     8: [
